@@ -10,7 +10,7 @@ The original idea was to have a website where you could go to any date in the pa
 The original idea was very hard to sustain alone. The data I have from the game mode kept changing format, there were a lot of bugs in the data I would need to manually fix for each patch, and I started to realize whenever I worked on the project I was spending most of the time fixing data instead of developing new features. (If you're curious, server/db/patchChanges.js is where I made most of my data changes). I took a step back and realized that my main use case of my website is to use it like the official hearthstone battlegrounds card library, but better in terms of filters. I didn't fully pivot from my original vision, I still support the history, but I focus on the most recent patches and the previous ones might have data errors or miss images.
 
 ## AI disclosure
-No agentic AI has been used. I can count on two human hands (not AI hands with extra fingers) the times I've used AI on this project to get info I wasn't able to find through documentation or stackoverflow.
+As of December 2026, an AI agent has been added to the project. Every commit done by AI will have [AI] at the start, and every branch where an AI implements a feature will have ai/ at the start of the branch name. Otherwise everything else is written on my own.
 
 ## Features (TODO: add images)
 * Access all the cards currently in the game
