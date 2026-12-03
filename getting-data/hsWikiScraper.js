@@ -3,31 +3,37 @@ const { getJsonFromFile, saveJsonToFile } = require('./blizzApiHandler');
 const axios = require('axios').default;
 const { getJsonMappingFile } = require('../server/db/dbManager');
 const { comparePatches } = require("./cardsComparer");
-// const { get } = require("axios");
 
- 
+ /** gets highest patch number from patches object
+  *  */ 
 function getLastPatch(patches){
-    let buildNumbersS = Object.keys(patches);
+    let buildNumbersStringArray = Object.keys(patches);
     // convert strings to numbers
-    let buildNumbers = buildNumbersS.map(Number);
+    let buildNumbers = buildNumbersStringArray.map(Number);
     return Math.max(...buildNumbers);
 }
 
+/** appends the new patches to the patches json file
+ *  */ 
 function saveNewPatches(oldPatches, newPatches){
     let updatedPatches = {...oldPatches, ...newPatches};
     saveJsonToFile("../server/patches.json", updatedPatches);
 }
 
+/** keep cards that are valid for battlegrounds (filter out other cards) */
 function keepBgCards(json){
     let mappingJson = getJsonMappingFile();
     let cardsInMapping = mappingJson.cards;
     return json.filter(card => isValidBgCard(card, cardsInMapping));
 }
 
+/** filter to know if the card is valid for BG */
 function isValidBgCard(card, cardsInMapping){
+    // either it's a card I already have in my mapping file, or we check if it's for BGs
     return cardsInMapping.hasOwnProperty(card.dbfId) || ((card.techLevel || card.set === "BATTLEGROUNDS") && card.type !== "ENCHANTMENT");
 }
 
+/** returns the bg cards for a patch from hearthstone json keeping their jsonobject format */
 async function getPatch(buildNumber) {
     try {
         let json = await getJsonFromUrl(`https://api.hearthstonejson.com/v1/${buildNumber}/enUS/cards.json`);
@@ -46,12 +52,13 @@ function getJsonFromUrl(url){
     });
 }
 
-
+/** Gets all patch titles from hs wiki Category:Patches (example is patch title "Patch 1.0.0.3140") */
 async function fetchAllPatchTitles() {
     const endpoint = "https://hearthstone.wiki.gg/api.php";
     let patches = [];
     let cmcontinue = null;
 
+    // get the patches until there are no more category members (basically loads the most patches it can, and if there are leftovers, continues)
     do {
         const params = {
             action: "query",
@@ -73,11 +80,22 @@ async function fetchAllPatchTitles() {
     return patches;
 }
 
+/** Takes patch title and returns the build number which is the last part
+ * * "Patch 1.0.0.3140" -> "3140"
+ * * "Alpha Patch" -> null
+ * @returns `string` of the build number or `null` if it doesn't respect the pattern
+ */
 function extractBuildNumber(title) {
     const match = title.match(/Patch \d+\.\d+\.\d+\.(\d+)/);
     return match ? match[1] : null;
 }
 
+/**
+ * Compares the build number of a patch with the last patch stored. 
+ * @param {string} title 
+ * @param {*} lastPatch 
+ * @returns `true` if the patch has a higher build number than the last patch stored, and `false` otherwise or if the build number of the patch is not valid.
+ */
 function isNewerPatch(title, lastPatch) {
     const build = extractBuildNumber(title);
     if (!build) return false;
@@ -85,6 +103,11 @@ function isNewerPatch(title, lastPatch) {
     return parseInt(build) > parseInt(lastPatch);
 }
 
+/**
+ * Returns the HTML of a wiki hs page corresponding to the title.
+ * @param {string} title 
+ * @returns the raw HTML
+ */
 async function fetchPatchPageHtml(title) {
     const url = `https://hearthstone.wiki.gg/api.php`;
     const response = await axios.get(url, {
@@ -98,7 +121,13 @@ async function fetchPatchPageHtml(title) {
     return response.data.parse?.text['*']; // Raw HTML of the page
 }
 
-async function getNewPatches(lastBuild) {
+/**
+ * Gets all the new patches not in the patchesObj
+ * @param {*} patchesObj
+ * @returns object with keys = lastBuildIds and values = patchData
+ */
+async function getNewPatches(patchesObj) {
+    const lastBuild = getLastPatch(patchesObj);
     const allPatches = await fetchAllPatchTitles();
 
     const filtered = allPatches.filter(patch =>
@@ -117,8 +146,16 @@ async function getNewPatches(lastBuild) {
     return newPatches;
 }
 
+/**
+ * Get patch info from a patch title
+ * @param {string} title 
+ * @returns Patch object with info of the patch
+ */
 async function getPatchFromTitle(title) {
     const url = `https://hearthstone.wiki.gg/api.php`;
+
+    // 1.5s sleep timer (source: https://stackoverflow.com/questions/951021/what-is-the-javascript-version-of-sleep)
+    await new Promise (r => setTimeout(r, 1500));
     
     // Fetch parsed HTML content of the wiki page
     const response = await axios.get(url, {
@@ -160,7 +197,7 @@ async function getPatchFromTitle(title) {
         }
     });
 
-    // Extract Patch Notes link
+    // Extract link to official patch notes
     const externalLinks = doc.querySelectorAll(".external.text");
     for (let linkElem of externalLinks) {
         if (linkElem.textContent === "Patch Notes") {
@@ -169,7 +206,7 @@ async function getPatchFromTitle(title) {
         }
     }
 
-    // Fallback to the wiki page if no external link found
+    // Fallback to the wiki page if the actual patch notes are not found
     const wikiPageUrl = `https://hearthstone.wiki.gg/wiki/${encodeURIComponent(title.replace(/ /g, "_"))}`;
     patchNotesUrl = patchNotesUrl || wikiPageUrl;
 
@@ -215,3 +252,19 @@ async function downloadManyNewestPatches() {
 
 downloadManyNewestPatches();
 
+
+
+// TODO refactor downloadManyNewestPatches
+// what I want is to do each patch in order, and that it stops if there's an issue. At each point my database should be updated instead of just doing it at the end
+// (at least for patches.json it's like that)
+
+// getTitlesNewPatches()
+// order them by build number
+// for each build number:
+    // get patch info from wiki.gg
+        // if it fails, retry in X seconds. Potentially doubling the wait whenever it fails
+    // save the patches.json with the new patch info
+    // get json object for that patch
+    // compare with previous patch
+        // download images for new and changed cards (part of comparePatches())
+        // save json and mapping
