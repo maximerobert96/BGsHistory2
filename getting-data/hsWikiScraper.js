@@ -1,12 +1,43 @@
 const { JSDOM } = require("jsdom");
 const { getJsonFromFile, saveJsonToFile } = require('./blizzApiHandler');
-const axios = require('axios').default;
+const axios = require('axios');
 const { getJsonMappingFile } = require('../server/db/dbManager');
 const { comparePatches } = require("./cardsComparer");
 
+const hsWikiApi = axios.create({
+    baseURL: "https://hearthstone.wiki.gg/api.php",
+    timeout: 5000,
+    headers: {
+        "User-Agent": "BGsHistory/1.0 (https://github.com/maximerobert96/BGsHistory2 ; maxime.robert.96@gmail.com)"
+    }
+});
+
+// adapted from axios documentation (https://axios.rest/pages/advanced/retry.html)
+hsWikiApi.interceptors.response.use(
+    (response) => response,
+    async (error) => {
+        const config = error.config;
+
+        if(error.response?.status !== 429) return Promise.reject(error);
+
+        config._retryCount = config._retryCount ?? 0;
+        if(config._retryCount >= 3) return Promise.reject(error);
+
+        config._retryCount += 1;
+
+        const retryAfterHeader = error.response.headers["retry-after"];
+        const waitMs = retryAfterHeader
+        ? parseFloat(retryAfterHeader) * 1000
+        : 1000;
+
+        await new Promise((resolve) => setTimeout(resolve, waitMs));
+        return hsWikiApi(config);
+    }
+);
+
  /** gets highest patch number from patches object
   *  */ 
-function getLastPatch(patches){
+function getLastPatchInPatchObj(patches){
     let buildNumbersStringArray = Object.keys(patches);
     // convert strings to numbers
     let buildNumbers = buildNumbersStringArray.map(Number);
@@ -14,10 +45,12 @@ function getLastPatch(patches){
 }
 
 /** appends the new patches to the patches json file
+ * @returns the updated patchesObj
  *  */ 
 function saveNewPatches(oldPatches, newPatches){
     let updatedPatches = {...oldPatches, ...newPatches};
     saveJsonToFile("../server/patches.json", updatedPatches);
+    return updatedPatches;
 }
 
 /** keep cards that are valid for battlegrounds (filter out other cards) */
@@ -54,7 +87,6 @@ function getJsonFromUrl(url){
 
 /** Gets all patch titles from hs wiki Category:Patches (example is patch title "Patch 1.0.0.3140") */
 async function fetchAllPatchTitles() {
-    const endpoint = "https://hearthstone.wiki.gg/api.php";
     let patches = [];
     let cmcontinue = null;
 
@@ -69,7 +101,8 @@ async function fetchAllPatchTitles() {
             ...(cmcontinue && { cmcontinue })
         };
 
-        const response = await axios.get(endpoint, { params });
+        const response = await hsWikiApi.get("", { params });
+
         const data = response.data;
 
         patches.push(...data.query.categorymembers);
@@ -127,7 +160,7 @@ async function fetchPatchPageHtml(title) {
  * @returns object with keys = lastBuildIds and values = patchData
  */
 async function getNewPatches(patchesObj) {
-    const lastBuild = getLastPatch(patchesObj);
+    const lastBuild = getLastPatchInPatchObj(patchesObj);
     const allPatches = await fetchAllPatchTitles();
 
     const filtered = allPatches.filter(patch =>
@@ -152,13 +185,9 @@ async function getNewPatches(patchesObj) {
  * @returns Patch object with info of the patch
  */
 async function getPatchFromTitle(title) {
-    const url = `https://hearthstone.wiki.gg/api.php`;
-
-    // 1.5s sleep timer (source: https://stackoverflow.com/questions/951021/what-is-the-javascript-version-of-sleep)
-    await new Promise (r => setTimeout(r, 1500));
     
     // Fetch parsed HTML content of the wiki page
-    const response = await axios.get(url, {
+    const response = await hsWikiApi.get("", {
         params: {
             action: 'parse',
             page: title,
@@ -220,19 +249,73 @@ async function getPatchFromTitle(title) {
     };
 }
 
-async function downloadManyNewestPatches() {
-    let patchesObj = getJsonFromFile("../server/patches.json");
-    let lastPatch = getLastPatch(patchesObj);
-    try {
-        let newPatchesObj = await getNewPatches(lastPatch);
-        let previousPatch = await getPatch(lastPatch);
-        let newPatches = Object.keys(newPatchesObj)
-            .sort((a,b) => a - b);
-        
-        for(let patch of newPatches) {
-            console.log(`Currently on patch: ${patch}`);
 
-            // TODO: try catch around that, if I can't get the patch, skip the patch, don't even put it in the patch file. Continue to next iteration
+/**
+ * Get the title of the patches since the last patch on file
+ * @param {string} lastPatch last build number on file
+ * @returns `[string]` with titles of patches like "Patch 1.0.0.53251"
+ */
+async function getTitlesNewPatches(lastPatch) {
+    const allPatches = await fetchAllPatchTitles();
+
+    const titlesNewPatches = allPatches.filter(patch =>
+        isNewerPatch(patch.title, lastPatch)
+    ).map(patch => patch.title);
+
+    return titlesNewPatches;
+
+}
+
+/**
+ * 
+ * @param {[string]} titles 
+ * @returns 
+ */
+function sortTitlesByBuildNumber(titles) {
+    titles.sort((a,b) =>
+    {
+        return parseInt(extractBuildNumber(a)) - parseInt(extractBuildNumber(b));
+    }
+        
+    );
+
+    return titles;
+}
+
+/**
+ * Finds and appends patch data to patches.json
+ * @param {*} patchesObj 
+ * @param {*} title of the patch to find data
+ * @returns the updated patchesObj
+ */
+async function updatePatchJson(patchesObj, title) {
+
+    let newPatch = {};
+
+    const patchData = await getPatchFromTitle(title);
+        if (patchData && patchData.build) {
+            newPatch[patchData.build] = patchData;
+        }
+
+    return saveNewPatches(patchesObj, newPatch);
+
+}
+
+
+async function downloadManyNewestPatches() {
+    let patchesObj = getJsonFromFile("../server/patches.json"); //TODO for later: do I really need to have patchesObj here instead of getting it in the subfunctions?
+    let lastPatch = getLastPatchInPatchObj(patchesObj);
+    
+        let titlesNewPatches = await getTitlesNewPatches(lastPatch);
+        let orderedTitles = sortTitlesByBuildNumber(titlesNewPatches);
+
+        let previousPatch = await getPatch(lastPatch); // patchObj for comparison later
+
+        for(let title of orderedTitles) {
+            console.log(`Currently on ${title}`);
+            patchesObj = updatePatchJson(patchesObj, title);
+            let patch = extractBuildNumber(title);
+
             try {
                 let currentPatch = await getPatch(patch);
                 comparePatches(previousPatch, currentPatch, patch);
@@ -242,29 +325,9 @@ async function downloadManyNewestPatches() {
             }
             
         }
-        // TODO save the patch file after I'm done with a patch, instead of waiting that I'm done with everything (so inside the loop instead of outside)
-        saveNewPatches(patchesObj, newPatchesObj);
-    } catch (error) {
-        console.error('Error: ', error.message);
-    }
+
+        
 
 }
 
 downloadManyNewestPatches();
-
-
-
-// TODO refactor downloadManyNewestPatches
-// what I want is to do each patch in order, and that it stops if there's an issue. At each point my database should be updated instead of just doing it at the end
-// (at least for patches.json it's like that)
-
-// getTitlesNewPatches()
-// order them by build number
-// for each build number:
-    // get patch info from wiki.gg
-        // if it fails, retry in X seconds. Potentially doubling the wait whenever it fails
-    // save the patches.json with the new patch info
-    // get json object for that patch
-    // compare with previous patch
-        // download images for new and changed cards (part of comparePatches())
-        // save json and mapping

@@ -1,0 +1,380 @@
+{
+  "59397": {
+    "artist": "Mike Nicholson",
+    "battlegroundsBuddyDbfId": 77817,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 59397,
+    "health": 60,
+    "heroPowerDbfId": 59399,
+    "id": "TB_BaconShop_HERO_34",
+    "name": "Patchwerk",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "75174": {
+    "artist": "Kleston Marques",
+    "battlegroundsSkinParentId": 59397,
+    "cardClass": "NEUTRAL",
+    "dbfId": 75174,
+    "health": 60,
+    "hideCost": true,
+    "id": "TB_BaconShop_HERO_34_SKIN_A",
+    "name": "Necrolord Patchwerk",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "heroPowerDbfId": 59399,
+    "rarity": "RARE"
+  },
+  "82078": {
+    "artist": "Konstantin Porubov",
+    "battlegroundsSkinParentId": 59397,
+    "cardClass": "NEUTRAL",
+    "dbfId": 82078,
+    "health": 60,
+    "hideCost": true,
+    "id": "TB_BaconShop_HERO_34_SKIN_B",
+    "name": "Gluthrider Patchwerk",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "heroPowerDbfId": 59399,
+    "rarity": "RARE"
+  },
+  "83651": {
+    "artist": "Anton Zemskov",
+    "battlegroundsSkinParentId": 59397,
+    "cardClass": "NEUTRAL",
+    "dbfId": 83651,
+    "health": 60,
+    "hideCost": true,
+    "id": "TB_BaconShop_HERO_34_SKIN_C",
+    "name": "Plushwerk",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "heroPowerDbfId": 59399,
+    "rarity": "RARE"
+  },
+  "112481": {
+    "artist": "Timur Shevtsov",
+    "battlegroundsSkinParentId": 59397,
+    "cardClass": "NEUTRAL",
+    "dbfId": 112481,
+    "health": 60,
+    "heroPowerDbfId": 59399,
+    "id": "TB_BaconShop_HERO_34_SKIN_D",
+    "name": "Humpty Patchwerk",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "113154": {
+    "artist": "Valeria Styajkina",
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 113155,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 113154,
+    "health": 5,
+    "id": "BG30_123",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "CHOOSE_ONE"
+    ],
+    "name": "Fearless Foodie",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Choose One - </b>Your <b>Blood Gems</b> give an extra +1/+1 this game; or Get 4 <b>Blood Gems</b>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "QUILBOAR"
+    ],
+    "relatedCards": [
+      113907
+    ]
+  },
+  "113155": {
+    "artist": "Valeria Styajkina",
+    "attack": 6,
+    "battlegroundsNormalDbfId": 113154,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 113155,
+    "health": 10,
+    "id": "BG30_123_G",
+    "mechanics": [
+      "CHOOSE_ONE"
+    ],
+    "name": "Fearless Foodie",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Choose One - </b>Your <b>Blood Gems</b> give an extra +2/+2 this game; or Get 8 <b>Blood Gems</b>.",
+    "type": "MINION",
+    "relatedCards": [
+      113909
+    ]
+  },
+  "115379": {
+    "artist": "Kleston Marques",
+    "battlegroundsSkinParentId": 59397,
+    "cardClass": "NEUTRAL",
+    "dbfId": 115379,
+    "health": 60,
+    "heroPowerDbfId": 59399,
+    "id": "TB_BaconShop_HERO_34_SKIN_E",
+    "name": "Shark Patchwerk",
+    "rarity": "LEGENDARY",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "120863": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120863,
+    "id": "BG32_MagicItem_700",
+    "mechanics": [
+      "AURA",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Marvelous Mushroom",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "Your Tavern spells that give stats grant an extra +{0}/+{1}. At the start of each turn, improve this.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "122479": {
+    "artist": "Grace Liu",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 122480,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 122479,
+    "health": 3,
+    "id": "BG33_111",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Carapace Raiser",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle</b>: Get a\nHaunted Carapace.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ]
+  },
+  "122480": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 122479,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 122480,
+    "health": 6,
+    "id": "BG33_111_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Carapace Raiser",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle</b>: Get 2\nHaunted Carapaces.",
+    "type": "MINION"
+  },
+  "123422": {
+    "artist": "Thomas Guedes",
+    "battlegroundsSkinParentId": 57110,
+    "cardClass": "NEUTRAL",
+    "dbfId": 123422,
+    "health": 60,
+    "hideStats": true,
+    "id": "TB_BaconShopBob_SKIN_AR",
+    "name": "Xal'atath",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "123423": {
+    "artist": "Ramzy Kamen",
+    "battlegroundsSkinParentId": 57110,
+    "cardClass": "NEUTRAL",
+    "dbfId": 123423,
+    "health": 60,
+    "hideStats": true,
+    "id": "TB_BaconShopBob_SKIN_AQ",
+    "name": "Alleria",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125865": {
+    "artist": "Sergey Tsvelykh",
+    "battlegroundsSkinParentId": 79618,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125865,
+    "health": 30,
+    "heroPowerDbfId": 79619,
+    "id": "BG22_HERO_007_SKIN_D",
+    "name": "Nerubian Queen Azshara",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "relatedCards": [
+      125866
+    ]
+  },
+  "125866": {
+    "battlegroundsSkinParentId": 89992,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125866,
+    "health": 30,
+    "heroPowerDbfId": 80007,
+    "id": "BG22_HERO_007_SKIN_Dt",
+    "name": "Nerubian Naga Queen Azshara",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125867": {
+    "artist": "Rodrigo Camilo",
+    "battlegroundsSkinParentId": 57891,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125867,
+    "health": 30,
+    "heroPowerDbfId": 57559,
+    "id": "TB_BaconShop_HERO_10_SKIN_F",
+    "name": "Darkfuse Gallywix",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125868": {
+    "armor": 10,
+    "artist": "Ramzy Kamen",
+    "battlegroundsSkinParentId": 113310,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125868,
+    "health": 30,
+    "heroPowerDbfId": 113311,
+    "id": "BG30_HERO_304_SKIN_A",
+    "name": "Aviator Marin",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125869": {
+    "armor": 10,
+    "artist": "Sergey Tsvelykh",
+    "battlegroundsSkinParentId": 125869,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125869,
+    "health": 30,
+    "heroPowerDbfId": 116924,
+    "id": "BG31_HERO_003_SKIN_A",
+    "name": "Lamplighter Nobundo",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125870": {
+    "armor": 15,
+    "battlegroundsSkinParentId": 117425,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125870,
+    "health": 30,
+    "heroPowerDbfId": 117426,
+    "id": "BG31_HERO_006_SKIN_A",
+    "name": "Arathi Othaar",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125871": {
+    "artist": "TOPDOG Entertainment",
+    "battlegroundsSkinParentId": 60214,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125871,
+    "health": 30,
+    "heroPowerDbfId": 60218,
+    "id": "TB_BaconShop_HERO_43_SKIN_H",
+    "name": "Delve Explorer Brann",
+    "rarity": "RARE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125872": {
+    "artist": "TOPDOG Entertainment",
+    "battlegroundsSkinParentId": 73940,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125872,
+    "health": 30,
+    "heroPowerDbfId": 73941,
+    "id": "BG21_HERO_000_SKIN_F",
+    "name": "Lynxrider Cariel",
+    "rarity": "RARE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125873": {
+    "artist": "Timur Shevtsov",
+    "battlegroundsSkinParentId": 66483,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125873,
+    "health": 30,
+    "heroPowerDbfId": 66484,
+    "id": "TB_BaconShop_HERO_93_SKIN_E",
+    "name": "Aerial N'Zoth",
+    "rarity": "RARE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125874": {
+    "artist": "Ramzy Kamen",
+    "battlegroundsSkinParentId": 86291,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125874,
+    "health": 30,
+    "heroPowerDbfId": 86292,
+    "id": "BG23_HERO_305_SKIN_E",
+    "name": "Candle King Togwaggle",
+    "rarity": "RARE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  },
+  "125875": {
+    "artist": "Thomas Guedes",
+    "battlegroundsSkinParentId": 80247,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125875,
+    "health": 30,
+    "heroPowerDbfId": 80248,
+    "id": "BG22_HERO_003_SKIN_E",
+    "name": "Earthen Vanndar",
+    "rarity": "RARE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  }
+}
