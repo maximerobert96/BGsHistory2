@@ -326,11 +326,9 @@ function getCardDetails(dbfId, build) {
     }
 
     let mapping = dbManager.getJsonMappingFile();
+    // Keep transient view fields out of `card` so it can be used safely as a
+    // replacement object from the admin page.
     let card = JSON.parse(JSON.stringify(entry.card));
-    card.version = entry.version;
-    if (entry.imageVersion !== undefined) {
-        card.imageVersion = entry.imageVersion;
-    }
 
     return {
         found: true,
