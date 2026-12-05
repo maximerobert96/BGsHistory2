@@ -337,7 +337,9 @@ function getPatchesAfterPatch(patchId) {
     return patches;
 }
 
-let patches = getPatchesAfterPatch(213852); // 213852 is the patch where the active cards file was last updated
+// TODO run these functions when I download the new data
+
+let patches = getPatchesAfterPatch(226642); // 226642 is the patch where the active cards file was last updated
 console.log(patches);
 
 for(let patch of patches){
