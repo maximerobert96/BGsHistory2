@@ -1,0 +1,55 @@
+.admin-changes {
+    padding: 20px;
+}
+
+.admin-header {
+    margin-bottom: 16px;
+}
+
+.admin-panel {
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.admin-results {
+    max-height: 420px;
+    overflow-y: auto;
+}
+
+.selected-card {
+    display: inline-flex;
+    align-items: center;
+    margin: 0 4px 4px 0;
+    padding: 6px 8px;
+}
+
+.selected-card-remove {
+    background: transparent;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+    margin-left: 6px;
+    padding: 0;
+}
+
+.field-row {
+    align-items: center;
+}
+
+.code-textarea,
+.card-json {
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.card-json {
+    background: #f8f9fa;
+    max-height: 350px;
+    overflow: auto;
+    padding: 8px;
+    white-space: pre-wrap;
+}

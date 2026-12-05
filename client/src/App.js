@@ -8,12 +8,14 @@ import Practice from './components/practice';
 // import PatchChangesArchive from './components/PatchChangesArchive';
 import CardPool from './components/cardPoolPage';
 import PatchChanges from './components/PatchChanges';
+import AdminChanges from './components/AdminChanges';
 
 function App() {
   return (
     <div className="App">
       <Routes>
         <Route exact path="/" element={<Practice />} />
+        <Route path="/admin/changes" element={<AdminChanges />} />
         <Route path="/:patchId/cards/" element={<MainPage  />} />
         {/* <Route path="/:patchId/putricide-pool/" element={<PutriPage  />} />
         <Route path="/:patchId/buddy-pool/" element={<BuddyPage  />} /> */}
