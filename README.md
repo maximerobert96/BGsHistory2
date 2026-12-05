@@ -30,6 +30,12 @@ As of December 2026, an AI agent has been added to the project. Every commit don
 * Automatically generate placeholder cards if they're missing. I can already generate them, but it's not automatic. Or fetch card images from patch notes (if the patch notes contain these images of the cards)
 * Probability calculators and simulations for stuff like Putricide Creations and Dark Gifts
 
+## Manual data changes
+
+The admin page at `/admin/changes` lets you search cards by name or dbfId and apply the same changes as `server/db/changeHandler.js`'s `addNewChange()`: add or update fields, remove fields, replace a card object, choose which builds are affected, and optionally update the golden version. It supports single-card and batch edits (manual selection or filter-based selection) with a preview before writing.
+
+Staged changes go to the reserved upcoming build `999999999`. Once the real build number is known, use the "Finalize upcoming" action on the admin page to rename it. Public views for the latest real build and the upcoming build are available at `/latest/cards` and `/upcoming/cards` (and their `/patch-changes` variants).
+
 ## Future of the project
 I didn't work much on this project in the last year because of my full-time job requiring more focus, my interest in Hearthstone Battlegrounds fading a bit and also other personal life changes. I still want to continue working on it, maybe with collaborators.
 
