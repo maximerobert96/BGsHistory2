@@ -30,6 +30,9 @@ function getOptimizedActiveCardsForAllPatches(){
     let activeCardsForAll = {};
     let patchesJson = dbManager.getJsonFromFile("../patches.json");
     for(let patchId in patchesJson){
+        if (parseInt(patchId) >= dbManager.UPCOMING_BUILD) {
+            continue;
+        }
         activeCardsForAll[patchId] = getOptimizedActiveCardsOfPatch(patchId);
     }
 
@@ -47,106 +50,17 @@ function createFullCardChangesFile(){
     let changesForAll = {};
     let patchesJson = dbManager.getJsonFromFile("../patches.json");
     for(let patchId in patchesJson){
+        if (parseInt(patchId) >= dbManager.UPCOMING_BUILD) {
+            continue;
+        }
         try {
-            changesForAll[patchId] = getCardChangesForAPatch(patchId);
+            changesForAll[patchId] = optimizerFunctions.getCardChangesForAPatch(patchId);
         } catch (error) {
             console.error(error.message);
         }
         
     }
     dbManager.saveJsonToFile(`./optimization/card-changes.json`, changesForAll);
-}
-
-function getCardChangesForAPatch(patchId){
-    let changesSecondPatch = dbManager.getChangesOfPatch(patchId).cardChanges;
-    let changesJson = {};
-    for(let change of changesSecondPatch) {
-        try {
-            let cardDbfId = Object.keys(change)[0];
-            let changesArray = convertToChangesArray(change);
-        
-            changesJson[cardDbfId] = changesArray;
-        } catch (error) {
-            console.error(error.message);
-        }
-        
-    }
-    
-
-    return changesJson;
-}
-
-/**
- * Types of change that can automatically be determined: change, new, returning, removal
- * @param {*} card 
- * @returns 
- */
-function convertToChangesArray(change){
-    let cardDbfId = Object.keys(change)[0];
-    let card = change[cardDbfId];
-    let changesArray = [];
-    let olderVersionExists = parseInt(card.old.version) !== parseInt(card.new.version);
-    let itIsNowAnActiveMinion = (card.changes.hasOwnProperty("isBattlegroundsPoolMinion") && card.changes.isBattlegroundsPoolMinion.new !== undefined);
-    let itIsNowAnActiveHero = (card.changes.hasOwnProperty("battlegroundsHero") && card.changes.battlegroundsHero.new !== undefined);
-    let itIsNoLongerAnActiveMinion = (card.changes.hasOwnProperty("isBattlegroundsPoolMinion") && card.changes.isBattlegroundsPoolMinion.old !== undefined);
-    let itIsNoLongerAnActiveHero = (card.changes.hasOwnProperty("battlegroundsHero") && card.changes.battlegroundsHero.old !== undefined);
-    let associatedTribes = card.new.hasOwnProperty("associatedTribes") ? card.new.associatedTribes : ["GENERAL"] ;
-    let isGolden = card.new.hasOwnProperty("battlegroundsNormalDbfId");
-    let commonFields = {associatedTribes};
-    if(isGolden) {
-        commonFields = {...commonFields, battlegroundsNormalDbfId: card.new.battlegroundsNormalDbfId};
-    }
-
-
-
-    let allChangesAreNew = true;
-    for(let field in card.changes){
-        if(card.changes[field].old !== undefined) {
-            allChangesAreNew = false;
-            break;
-        }
-    }
-
-    let allChangesAreOld = true;
-    for(let field in card.changes){
-        if(card.changes[field].new !== undefined) {
-            allChangesAreOld = false;
-            break;
-        }
-    }
-
-    // new
-    if(!olderVersionExists) {
-        let changeType = "new";
-        let newVersion = card.new.version;
-        changesArray.push({changeType, newVersion, ...commonFields});
-    }
-
-    // returning
-    if(olderVersionExists && (itIsNowAnActiveMinion || itIsNowAnActiveHero)) {
-        let changeType = "returning";
-        let newVersion = card.new.version;
-        changesArray.push({changeType, newVersion, ...commonFields});
-    }
-
-    // removal
-    if(itIsNoLongerAnActiveHero || itIsNoLongerAnActiveMinion) {
-        let changeType = "removal";
-        let oldVersion = card.old.version;
-        
-        changesArray.push({changeType, oldVersion, ...commonFields});
-    }
-
-    // change
-    if((olderVersionExists && !allChangesAreNew && !allChangesAreOld) || changesArray.length === 0){
-        let changeType = "change";
-        let changes = card.changes;
-        let oldVersion = card.old.version;
-        let newVersion = card.new.version;
-        changesArray.push({changeType, changes, oldVersion, newVersion, ...commonFields});
-    }
-
-    return changesArray;
 }
 
 // getCardChangesForAPatch();
@@ -215,7 +129,7 @@ function updateActiveCardsForPatch(patch) {
 
 function updateCardChangesForPatch(patch) {
     let cardChangesJson = dbManager.getJsonFromFile("./optimization/card-changes.json");
-    cardChangesJson[patch] = getCardChangesForAPatch(patch);
+    cardChangesJson[patch] = optimizerFunctions.getCardChangesForAPatch(patch);
     dbManager.saveJsonToFile("./optimization/card-changes.json", cardChangesJson);
 }
 
@@ -330,7 +244,7 @@ function getPatchesAfterPatch(patchId) {
     let patchesJson = dbManager.getJsonFromFile("../patches.json");
     let patches = [];
     for(let patch in patchesJson) {
-        if(parseInt(patch) > patchId) {
+        if(parseInt(patch) > patchId && parseInt(patch) < dbManager.UPCOMING_BUILD) {
             patches.push(patch);
         }
     }
@@ -339,13 +253,28 @@ function getPatchesAfterPatch(patchId) {
 
 // TODO run these functions when I download the new data
 
-let patches = getPatchesAfterPatch(226642); // 226642 is the patch where the active cards file was last updated
-console.log(patches);
+function updateRecentPatches() {
+    let patches = getPatchesAfterPatch(226642); // 226642 is the patch where the active cards file was last updated
+    console.log(patches);
 
-for(let patch of patches){
-    updateActiveCardsForPatch(patch);
-    updateCardChangesForPatch(patch);
+    for(let patch of patches){
+        updateActiveCardsForPatch(patch);
+        updateCardChangesForPatch(patch);
+    }
+}
+
+if (require.main === module) {
+    updateRecentPatches();
 }
 
 
 // createFullCardChangesFile();
+
+module.exports = {
+    updateActiveCardsForPatch,
+    updateCardChangesForPatch,
+    createFullActiveCardsFile,
+    createFullCardChangesFile,
+    getPatchesAfterPatch,
+    getOptimizedActiveCardsOfPatch
+};

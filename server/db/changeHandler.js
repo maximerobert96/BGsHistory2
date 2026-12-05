@@ -1,208 +1,324 @@
 const dbManager = require('../db/dbManager');
 
 /**
- * 
- * @param {*} build 
- * @param {*} cardId 
- * @param {*} newFields 
- * @param {*} removedFields 
- * @param {*} areReplacing 
- * @param {*} affectedBuilds "ALL_FROM_NOW", "ONLY_THIS", "RANGE" : for range [build1, build2[, "FIRST" or "RECENT" for bugfixes
- * @param {*} build2 
- * @param {*} modifyGolden 
- * @param {*} goldenText 
+ * A change context keeps the mapping file and every touched patch file in
+ * memory so a batch only reads/writes each file once.
  */
-function addNewChange(build, cardId, newFields, removedFields = [], areReplacing = false, affectedBuilds = "ALL_FROM_NOW", build2, modifyGolden = false, goldenText, goldenId) {
-    let mappingFile = dbManager.getJsonMappingFile();   
+function createChangeContext() {
+    return {
+        mappingFile: dbManager.getJsonMappingFile(),
+        patchCache: new Map(),
+        dirtyPatches: new Set(),
+        newBuilds: new Set()
+    };
+}
 
-    if(!mappingFile.cards.hasOwnProperty(cardId)) {
-        mappingFile.cards[cardId] = [];
-    }    
-    let patchesOfChange = mappingFile.cards[cardId];
-
-    // affects the latest build only
-    if(affectedBuilds === "RECENT") {
-        build = patchesOfChange[patchesOfChange.length - 1];
-    }
-
-    if(affectedBuilds === "FIRST") {
-        build = patchesOfChange[0];
-    }
-
-    patchesOfChange = addToSortedArray(patchesOfChange, build);
-    let patchesOfChangeForGolden;
-
-    if(!mappingFile.patches.hasOwnProperty(build)) {
-        mappingFile.patches[build] = [];
-        dbManager.addServerPatchToPatchesFile(build);
-    }
-    
-    let cardsAffectedByBuild = mappingFile.patches[build];
-    cardsAffectedByBuild = addToSortedArray(cardsAffectedByBuild, cardId);
-
-    if(modifyGolden) {
-        if(goldenId === undefined){
-            goldenId = getGoldenId(cardId);
+function getPatchJson(context, patch) {
+    let key = patch.toString();
+    if (!context.patchCache.has(key)) {
+        let json;
+        try {
+            json = dbManager.getJsonDBOfPatch(patch);
+        } catch (error) {
+            json = {};
         }
-        cardsAffectedByBuild = addToSortedArray(cardsAffectedByBuild, goldenId);
-        if(!mappingFile.cards.hasOwnProperty(goldenId)) {
-            mappingFile.cards[goldenId] = [];
+        context.patchCache.set(key, json);
+    }
+    return context.patchCache.get(key);
+}
+
+function markPatchDirty(context, patch) {
+    context.dirtyPatches.add(patch.toString());
+}
+
+function commitContext(context) {
+    for (let patch of context.dirtyPatches) {
+        dbManager.saveJsonDBOfPatch(context.patchCache.get(patch), patch);
+    }
+    if (context.newBuilds.size > 0) {
+        dbManager.addServerPatchesToPatchesFile(Array.from(context.newBuilds));
+    }
+    dbManager.saveJsonToFile("../mapping.json", context.mappingFile);
+}
+
+/**
+ * Works out which patches a change touches. This is shared by addNewChange and
+ * by the admin preview so both always agree.
+ *
+ * @returns {{build: any, patchesOfChange: Array, affectedPatches: Array}}
+ */
+function getPatchesToUpdate(mappingFile, build, cardId, affectedBuilds, build2) {
+    let patchesOfChange = mappingFile.cards.hasOwnProperty(cardId)
+        ? [...mappingFile.cards[cardId]]
+        : [];
+    let effectiveBuild = build;
+
+    if (affectedBuilds === "RECENT") {
+        if (patchesOfChange.length === 0) {
+            throw new Error("Cannot use RECENT: this card has no existing versions.");
         }
-        patchesOfChangeForGolden = mappingFile.cards[goldenId];
-        patchesOfChangeForGolden = addToSortedArray(patchesOfChangeForGolden, build);
+        effectiveBuild = patchesOfChange[patchesOfChange.length - 1];
     }
 
-    if(affectedBuilds === "ALL_FROM_NOW" || affectedBuilds === "FIRST"){
-        updateAllFromNow(patchesOfChange, build, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId);
+    if (affectedBuilds === "FIRST") {
+        if (patchesOfChange.length === 0) {
+            throw new Error("Cannot use FIRST: this card has no existing versions.");
+        }
+        effectiveBuild = patchesOfChange[0];
+    }
+
+    if (effectiveBuild === undefined || effectiveBuild === null) {
+        throw new Error("A build is required.");
+    }
+
+    patchesOfChange = addToSortedArray(patchesOfChange, effectiveBuild);
+
+    let affectedPatches;
+    if (affectedBuilds === "ALL_FROM_NOW" || affectedBuilds === "FIRST") {
+        affectedPatches = patchesOfChange.filter(
+            (patch) => parseInt(patch) >= parseInt(effectiveBuild)
+        );
     } else if (affectedBuilds === "ONLY_THIS" || affectedBuilds === "RECENT") {
-        updateOnlyCurrent(build, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId);
-    } else if (affectedBuilds === "RANGE" && build !== undefined && build2 !== undefined) {
-        updateRange(patchesOfChange, build, build2, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId);
+        affectedPatches = [effectiveBuild];
+    } else if (affectedBuilds === "RANGE") {
+        if (build2 === undefined || build2 === null) {
+            throw new Error("RANGE requires a second build (build2).");
+        }
+        let build1Num = parseInt(effectiveBuild);
+        let build2Num = parseInt(build2);
+        let rangeStart = Math.min(build1Num, build2Num);
+        let rangeEnd = Math.max(build1Num, build2Num);
+        affectedPatches = patchesOfChange.filter((patch) => {
+            let patchNum = parseInt(patch);
+            return patchNum >= rangeStart && patchNum < rangeEnd;
+        });
     } else {
-        throw new Error("this shouldn't happen");
+        throw new Error(`Invalid affectedBuilds value: ${affectedBuilds}`);
     }
 
-    // mappingFile = removeUnnecessaryChanges(mappingFile, build, cardId, goldenId);
+    return {
+        build: effectiveBuild,
+        patchesOfChange,
+        affectedPatches
+    };
+}
+
+/**
+ * Resolves the golden version of a card, either from the provided goldenId or
+ * from the regular card's battlegroundsPremiumDbfId.
+ */
+function resolveGoldenId(mappingFile, cardId, goldenId, getPatch) {
+    if (goldenId !== undefined && goldenId !== null) {
+        return goldenId;
+    }
+
+    let patchesOfChange = mappingFile.cards[cardId];
+    if (!patchesOfChange || patchesOfChange.length === 0) {
+        throw new Error("No golden id could be found: the card has no existing versions.");
+    }
+
+    let firstPatch = patchesOfChange[0];
+    let cardObj = getPatch(firstPatch)[cardId];
+    if (!cardObj || !cardObj.hasOwnProperty("battlegroundsPremiumDbfId")) {
+        throw new Error("No golden id could be found for this card.");
+    }
+
+    return cardObj.battlegroundsPremiumDbfId;
+}
+
+/**
+ * Applies one change to a context without writing anything yet.
+ */
+function applyChangeToContext(context, build, cardId, newFields, removedFields = [], areReplacing = false, affectedBuilds = "ALL_FROM_NOW", build2, modifyGolden = false, goldenText, goldenId) {
+    let mappingFile = context.mappingFile;
+    let plan = getPatchesToUpdate(mappingFile, build, cardId, affectedBuilds, build2);
+    let patchesOfChange = plan.patchesOfChange;
+    let effectiveBuild = plan.build;
+    let affectedPatches = plan.affectedPatches;
+    let patchesOfChangeForGolden;
+    let resolvedGoldenId;
+
+    if (modifyGolden) {
+        resolvedGoldenId = resolveGoldenId(
+            mappingFile,
+            cardId,
+            goldenId,
+            (patch) => getPatchJson(context, patch)
+        );
+        patchesOfChangeForGolden = mappingFile.cards.hasOwnProperty(resolvedGoldenId)
+            ? [...mappingFile.cards[resolvedGoldenId]]
+            : [];
+        patchesOfChangeForGolden = addToSortedArray(patchesOfChangeForGolden, effectiveBuild);
+    }
+
+    if (!mappingFile.patches.hasOwnProperty(effectiveBuild)) {
+        mappingFile.patches[effectiveBuild] = [];
+        context.newBuilds.add(effectiveBuild);
+    }
+
+    let cardsAffectedByBuild = addToSortedArray(
+        [...mappingFile.patches[effectiveBuild]],
+        cardId
+    );
+
+    if (modifyGolden) {
+        cardsAffectedByBuild = addToSortedArray(cardsAffectedByBuild, resolvedGoldenId);
+    }
+
+    let errors = [];
+    for (let currentPatch of affectedPatches) {
+        try {
+            updateFieldsToCurrentCard(
+                context,
+                currentPatch,
+                cardId,
+                newFields,
+                removedFields,
+                areReplacing,
+                modifyGolden,
+                goldenText,
+                resolvedGoldenId
+            );
+        } catch (error) {
+            errors.push({ patch: currentPatch, message: error.message });
+            console.error(
+                `card id: ${cardId}, current patch: ${currentPatch}, error: ${error.message}`
+            );
+        }
+    }
 
     mappingFile.cards[cardId] = patchesOfChange;
-    mappingFile.patches[build] = cardsAffectedByBuild;
-    if(modifyGolden) {
-        mappingFile.cards[goldenId] = patchesOfChangeForGolden;
-    } 
-    dbManager.saveJsonToFile("../mapping.json", mappingFile);
-    
-    
-    /*
-    Do the changes. Verify the cards. Remove unnecessary changes.
-
-    tests:
-        Modify a card for all versions since the current one. The cardId already exists, the build already exists. (example: murloc tribe to old murkeye)
-        Add a change to only one patch. The patch already exists. (example: changing tavern tier of boogeymonster)
-        Further changing a card that is already being changed by a patch
-        Add a change that doesn't change anything to the card, and when you compare the previous version to the current one, you realize there's no need for a new version
-        Same thing, but it was a valid change at first, and now that we modified the change, it's back to the previous version
-        Add a new card
-        Change associated tribes of micro mummy until patch with dual-tribes
-        Remove field isBattlegroundsHero from brann bronzebeard in one of the first few patches (when brann was removed)
-    */
-}
-
-
-
-function removeUnnecessaryChanges(mappingFile, build, cardId, goldenId) {
-    // TODO remove duplicate cards, changes that didn't change anything, etc.
-}
-
-function getGoldenId(cardId) {
-    let mappingJson = dbManager.getJsonMappingFile();
-    let firstPatch = mappingJson.cards[cardId][0];
-    let firstPatchJson = dbManager.getJsonDBOfPatch(firstPatch);
-    let cardObj = firstPatchJson[cardId];
-    let goldenId = undefined;
-    if(cardObj.hasOwnProperty("battlegroundsPremiumDbfId")) {
-        goldenId = cardObj.battlegroundsPremiumDbfId;
-    } else {
-        throw new Error("No golden id could be found");
+    mappingFile.patches[effectiveBuild] = cardsAffectedByBuild;
+    if (modifyGolden) {
+        mappingFile.cards[resolvedGoldenId] = patchesOfChangeForGolden;
     }
-    return goldenId;
+
+    return {
+        build: effectiveBuild,
+        cardId: cardId,
+        goldenId: modifyGolden ? resolvedGoldenId : undefined,
+        affectedPatches: affectedPatches,
+        errors: errors
+    };
+}
+
+/**
+ * Public entry point used by the existing scripts.
+ */
+function addNewChange(build, cardId, newFields, removedFields = [], areReplacing = false, affectedBuilds = "ALL_FROM_NOW", build2, modifyGolden = false, goldenText, goldenId) {
+    let context = createChangeContext();
+    let result = applyChangeToContext(
+        context,
+        build,
+        cardId,
+        newFields,
+        removedFields,
+        areReplacing,
+        affectedBuilds,
+        build2,
+        modifyGolden,
+        goldenText,
+        goldenId
+    );
+    commitContext(context);
+    return result;
+}
+
+/**
+ * Batch version. It shares one mapping/patch context across all cards and
+ * writes every touched file once at the end. If a card fails, nothing is
+ * written, so a batch is all-or-nothing.
+ */
+function addNewChanges(cardIds, build, newFields, removedFields = [], areReplacing = false, affectedBuilds = "ALL_FROM_NOW", build2, modifyGolden = false, goldenText, goldenId) {
+    let context = createChangeContext();
+    let results = [];
+
+    for (let cardId of cardIds) {
+        let result = applyChangeToContext(
+            context,
+            build,
+            cardId,
+            newFields,
+            removedFields,
+            areReplacing,
+            affectedBuilds,
+            build2,
+            modifyGolden,
+            goldenText,
+            goldenId
+        );
+        results.push(result);
+
+        if (result.errors.length > 0) {
+            let details = result.errors
+                .map((error) => `patch ${error.patch}: ${error.message}`)
+                .join("; ");
+            throw new Error(`Card ${cardId} failed: ${details}`);
+        }
+    }
+
+    commitContext(context);
+    return results;
 }
 
 function addToSortedArray(sortedArray, entry) {
-    if(!(sortedArray.includes(entry) || sortedArray.includes(entry.toString()))) {
+    let includesEntry = sortedArray.some(
+        (value) => value == entry || value.toString() === entry.toString()
+    );
+    if (!includesEntry) {
         sortedArray.push(entry);
-        sortedArray = sortedArray.sort((a,b) => a - b);
+        sortedArray = sortedArray.sort((a, b) => a - b);
     }
     return sortedArray;
 }
 
-function updateAllFromNow(patchesOfChange, build, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId) {
-    for(let currentPatch of patchesOfChange) {
-        if(currentPatch < build) {
-            continue;
-        }
-        try {
-            updateFieldsToCurrentCard(currentPatch, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId);
-        } catch (error) {
-            console.error(`card id: ${cardId}, current patch: ${currentPatch}`);
-        }
-        
-
-    }
-}
-
-/**
- * Second build is not included in the range. [build1,build2[
- * @param {*} patchesOfChange 
- * @param {*} build 
- * @param {*} build2 
- * @param {*} cardId 
- * @param {*} newFields 
- */
-function updateRange(patchesOfChange, build, build2, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId) {
-    if(build > build2) {
-        let buildtemp = build;
-        build = build2;
-        build2 = buildtemp;
-    }
-    for(let currentPatch of patchesOfChange) {
-        if(currentPatch < build || currentPatch >= build2) {
-            continue;
-        }
-        updateFieldsToCurrentCard(currentPatch, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId);
-
-    }
-}
-
-function updateOnlyCurrent(build, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId) {
-    updateFieldsToCurrentCard(build, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId);
-}
-
-function updateFieldsToCurrentCard(currentPatch, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId){
-    let currentDb;
-    try{
-        currentDb = dbManager.getJsonDBOfPatch(currentPatch);
-    } catch(e) {
-        currentDb = {};
-    }
-    let previousVersionObj = getPreviousPatchCardObj(currentPatch, cardId);
+function updateFieldsToCurrentCard(context, currentPatch, cardId, newFields, removedFields, areReplacing, modifyGolden, goldenText, goldenId) {
+    let currentDb = getPatchJson(context, currentPatch);
+    let previousVersionObj = getPreviousPatchCardObj(context, currentPatch, cardId);
     let goldenVersionObj = {};
-    
-    if(!currentDb.hasOwnProperty(cardId)) {
-        currentDb[cardId] = previousVersionObj;
+
+    if (!currentDb.hasOwnProperty(cardId)) {
+        currentDb[cardId] = previousVersionObj || {};
     }
-    let currentVersionObj = currentDb[cardId];
-    
-    if(modifyGolden) {
-        goldenVersionObj = getGoldenVersionObj(currentDb, currentPatch, currentVersionObj, cardId, goldenId);
+    let currentVersionObj = currentDb[cardId] || {};
+
+    if (modifyGolden) {
+        goldenVersionObj = getGoldenVersionObj(
+            context,
+            currentDb,
+            currentPatch,
+            currentVersionObj,
+            cardId,
+            goldenId
+        );
     }
+
     currentVersionObj = addFieldsToCard(currentVersionObj, newFields, areReplacing);
     currentVersionObj = deleteFieldsToCard(currentVersionObj, removedFields);
 
-    if(modifyGolden) {
+    if (modifyGolden) {
         let newFieldsForGolden = transformFieldsToGolden(newFields, goldenText, cardId);
-        goldenVersionObj = addFieldsToCard(goldenVersionObj, newFieldsForGolden);
+        goldenVersionObj = addFieldsToCard(goldenVersionObj, newFieldsForGolden, false);
         goldenVersionObj = deleteFieldsToCard(goldenVersionObj, removedFields);
         currentDb[goldenId] = goldenVersionObj;
     }
+
     currentDb[cardId] = currentVersionObj;
+    markPatchDirty(context, currentPatch);
+}
 
-    dbManager.saveJsonDBOfPatch(currentDb, currentPatch);
-
-    // let newVersion = {[currentPatch]: [currentVersionObj, goldenVersionObj]};
-    // console.log(JSON.stringify(newVersion));
-} 
-
-
-function getGoldenVersionObj(currentDb, currentPatch, regularCardObj, cardId, goldenId) {
+function getGoldenVersionObj(context, currentDb, currentPatch, regularCardObj, cardId, goldenId) {
     let goldenVersionObj;
-    let previousGoldenVersion = getPreviousPatchCardObj(currentPatch, goldenId);
-    if(currentDb.hasOwnProperty(goldenId)) {
+    if (currentDb.hasOwnProperty(goldenId)) {
         goldenVersionObj = currentDb[goldenId];
-    } else if (Object.keys(previousGoldenVersion).length) {
-        goldenVersionObj = previousGoldenVersion;
     } else {
-        goldenVersionObj = transformFieldsToGolden(regularCardObj, undefined, cardId);
-        goldenVersionObj.dbfId = goldenId;
+        let previousGoldenVersion = getPreviousPatchCardObj(context, currentPatch, goldenId);
+        if (Object.keys(previousGoldenVersion).length > 0) {
+            goldenVersionObj = previousGoldenVersion;
+        } else {
+            goldenVersionObj = transformFieldsToGolden(regularCardObj, undefined, cardId);
+            goldenVersionObj.dbfId = goldenId;
+        }
     }
     return goldenVersionObj;
 }
@@ -210,14 +326,14 @@ function getGoldenVersionObj(currentDb, currentPatch, regularCardObj, cardId, go
 function transformFieldsToGolden(newFields, goldenText, regularCardId) {
     let goldenNewFields = {...newFields};
     goldenNewFields.battlegroundsNormalDbfId = regularCardId;
-    for(let field in goldenNewFields) {
-        if(field === "attack" || field === "health") {
+    for (let field in goldenNewFields) {
+        if (field === "attack" || field === "health") {
             goldenNewFields[field] = 2 * goldenNewFields[field];
         }
-        if(field === "text" && goldenText !== undefined) {
+        if (field === "text" && goldenText !== undefined) {
             goldenNewFields[field] = goldenText;
         }
-        if(isNotGoldenField(field)) {
+        if (isNotGoldenField(field)) {
             delete goldenNewFields[field];
         }
     }
@@ -229,36 +345,73 @@ function isNotGoldenField(field) {
 }
 
 function addFieldsToCard(card, newFields, areReplacing) {
-    if(areReplacing) {
-        card = newFields;
+    if (areReplacing) {
+        card = newFields === undefined ? {} : JSON.parse(JSON.stringify(newFields));
     } else {
-        for(let field in newFields) {
+        if (card === undefined || card === null) {
+            card = {};
+        }
+        if (newFields === undefined || newFields === null) {
+            newFields = {};
+        }
+        for (let field in newFields) {
             card[field] = newFields[field];
         }
     }
-    
+
     return card;
 }
 
 function deleteFieldsToCard(card, removedFields) {
-    for(let field of removedFields) {
+    if (!removedFields) {
+        return card;
+    }
+    for (let field of removedFields) {
         delete card[field];
     }
     return card;
 }
 
-function getPreviousPatchCardObj(currentPatch, cardId) {
-    let mappingJson = dbManager.getJsonMappingFile();
-    let previousPatch = dbManager.getPreviousPatchIdOfCard(currentPatch, cardId, mappingJson);
-    if(previousPatch === undefined) {
-        return {};
-    } else {
-        let jsonDB = dbManager.getJsonDBOfPatch(previousPatch);
-        return jsonDB[cardId];
+function getPreviousPatchCardObj(context, currentPatch, cardId) {
+    let currentDb = getPatchJson(context, currentPatch);
+    if (currentDb[cardId]) {
+        return currentDb[cardId];
     }
+
+    let mappingJson = context.mappingFile;
+    let versions = mappingJson.cards.hasOwnProperty(cardId)
+        ? mappingJson.cards[cardId]
+        : [];
+    let previousPatch;
+    for (let patch of versions) {
+        if (parseInt(patch) >= parseInt(currentPatch)) {
+            break;
+        }
+        previousPatch = patch;
+    }
+
+    if (previousPatch === undefined) {
+        return {};
+    }
+
+    let previousDb = getPatchJson(context, previousPatch);
+    let previousCard = previousDb[cardId];
+    if (!previousCard) {
+        return {};
+    }
+
+    // The previous patch may also be modified by this batch, so copy it before
+    // using it as the base for the current version.
+    return JSON.parse(JSON.stringify(previousCard));
 }
 
-
-
-
-module.exports = { addNewChange };
+module.exports = {
+    addNewChange,
+    addNewChanges,
+    createChangeContext,
+    getPatchJson,
+    commitContext,
+    getPatchesToUpdate,
+    resolveGoldenId,
+    transformFieldsToGolden
+};

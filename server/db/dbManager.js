@@ -3,6 +3,9 @@ const poolManager = require("./poolManager");
 const path = require('path');
 const { generateCard } = require('../generate/generatePhImage');
 
+// Reserved build number used to stage changes before the real build is known.
+// It must stay numeric so the change handler's build comparisons keep working.
+const UPCOMING_BUILD = 999999999;
 
 function isActiveCard( currentCard ) {
     return (currentCard.hasOwnProperty("battlegroundsHero") && currentCard["battlegroundsHero"] == true)
@@ -13,10 +16,28 @@ function isActiveCard( currentCard ) {
 
 function getMostRecentPatch() {
     let mappingJson = getJsonMappingFile();
-    let patchesOfMapping = Object.keys(mappingJson.patches);
-    let mostRecentPatch = patchesOfMapping[patchesOfMapping.length - 1];
+    let patchesOfMapping = Object.keys(mappingJson.patches)
+        .filter((patch) => parseInt(patch) < UPCOMING_BUILD);
 
-    return mostRecentPatch;
+    return patchesOfMapping[patchesOfMapping.length - 1];
+}
+
+/**
+ * Resolves the public build aliases "latest" and "upcoming" to real build ids.
+ * Any other value is returned unchanged so existing numeric ids keep working.
+ */
+function resolvePatchId(patchId) {
+    if (patchId === undefined || patchId === null || patchId === "latest") {
+        return getMostRecentPatch();
+    }
+    if (typeof patchId === "string" && patchId.toLowerCase() === "upcoming") {
+        return UPCOMING_BUILD;
+    }
+    return patchId;
+}
+
+function isUpcomingPatch(patchId) {
+    return parseInt(patchId) === UPCOMING_BUILD;
 }
 
 function getActiveCardsOfRecentPatch() {
@@ -35,21 +56,32 @@ function findMostRecentVersionLowerThanRef(referencePatch, patchesOfCardChange) 
 }
 
 function getActiveCardsOfPatch(patchId, tribes) {
+    let resolvedPatchId = resolvePatchId(patchId);
     let mappingJson = getJsonFromFile("../mapping.json");
     let cards = mappingJson.cards;
     let activeCards = [];
-    let patchIdNum = parseInt(patchId);
+    let patchIdNum = parseInt(resolvedPatchId);
+    let patchCache = new Map();
+
+    function readPatch(patch) {
+        if (!patchCache.has(patch)) {
+            patchCache.set(patch, getJsonFromFile(`../patches/enUS/${patch}.json`));
+        }
+        return patchCache.get(patch);
+    }
+
     for(let cardId in cards) {
         let patchesOfCardChange = cards[cardId];
         if(patchIdNum >= patchesOfCardChange[0]) {
             let highestPatch = findMostRecentVersionLowerThanRef(patchIdNum, patchesOfCardChange);
-            let jsonHighestPatch = getJsonFromFile(`../patches/enUS/${highestPatch}.json`);
+            let jsonHighestPatch = readPatch(highestPatch);
             if(tribes) {
                 jsonHighestPatch = keepCardsFromTribes(jsonHighestPatch, tribes);
             }
             let mostRecentVersionCard = jsonHighestPatch[cardId];
             if(mostRecentVersionCard && isActiveCard(mostRecentVersionCard)){
                 mostRecentVersionCard["version"] = highestPatch;
+                addImageVersion(mostRecentVersionCard, highestPatch, patchesOfCardChange);
                 activeCards.push(mostRecentVersionCard);
             }
 
@@ -57,6 +89,23 @@ function getActiveCardsOfPatch(patchId, tribes) {
     }
     
     return activeCards;
+}
+
+/**
+ * Cards changed in the reserved upcoming build have no images of their own.
+ * Point the image to the previous real version of the card instead.
+ */
+function addImageVersion(card, version, patchesOfCardChange) {
+    if (!isUpcomingPatch(version)) {
+        return card;
+    }
+    let previousPatch = patchesOfCardChange
+        .filter((patch) => parseInt(patch) < UPCOMING_BUILD)
+        .pop();
+    if (previousPatch !== undefined) {
+        card["imageVersion"] = previousPatch;
+    }
+    return card;
 }
 
 function getJsonFromFile(file) {
@@ -85,10 +134,9 @@ function keepSpecificFields( cardObj ) {
 }
 
 function getCardById( cardId, patch ) {
-    if(patch === undefined) {
-        patch = getMostRecentPatch();
-    }
-    let patchOfCurrentVersion = getPreviousOrEqualPatchIdOfCard(patch, cardId, getJsonMappingFile());
+    patch = resolvePatchId(patch);
+    let mappingJson = getJsonMappingFile();
+    let patchOfCurrentVersion = getPreviousOrEqualPatchIdOfCard(patch, cardId, mappingJson);
     let jsonDB = getJsonDBOfPatch(patchOfCurrentVersion);
     let currentCard = jsonDB[cardId];
     if(!currentCard) {
@@ -96,6 +144,7 @@ function getCardById( cardId, patch ) {
     }
     // currentCard = formatFields(currentCard, jsonDB);
     currentCard["version"] = patchOfCurrentVersion;
+    addImageVersion(currentCard, patchOfCurrentVersion, mappingJson.cards[cardId] || []);
 
     return currentCard;
 }
@@ -205,10 +254,19 @@ function absolutePath(relativePath){
 
 
 function getChangesOfPatch(patchId) {
+    patchId = resolvePatchId(patchId);
     let mappingJson = getJsonMappingFile();
-    let idsChangesOfPatch = mappingJson.patches[patchId];
-    let currentPatchJson = getJsonDBOfPatch(patchId);
+    let idsChangesOfPatch = mappingJson.patches[patchId] || [];
+    let currentPatchJson;
+    try {
+        currentPatchJson = getJsonDBOfPatch(patchId);
+    } catch (error) {
+        currentPatchJson = {};
+    }
     let patchInfo = getJsonFromFile("../patches.json")[patchId];
+    if (isUpcomingPatch(patchId) && !patchInfo) {
+        patchInfo = {build: patchId, patchNumber: "Upcoming", releaseDate: "", patchNotes: "", serverSide: true};
+    }
     let cardsChanged = {"patchInfo": patchInfo, "cardChanges": []};
 
     for(let id of idsChangesOfPatch) {
@@ -217,10 +275,13 @@ function getChangesOfPatch(patchId) {
         let previousPatchId = getPreviousPatchIdOfCard(patchId, id, mappingJson);
         let newVersion = currentPatchJson[id];
         let oldVersion;
-        if(previousPatchId.toString() === patchId.toString()) {
+        if(previousPatchId === undefined || previousPatchId.toString() === patchId.toString()) {
             oldVersion = {};
         } else {
             oldVersion = getJsonDBOfPatch(previousPatchId)[id];
+        }
+        if (!newVersion) {
+            continue;
         }
         currentChange[id].changes = getChangesBetweenVersions(newVersion, oldVersion);
         newVersion.version = patchId;
@@ -317,10 +378,22 @@ function getCardChangesOfId(cardId) {
     return cardChangesObj;
 }
 
+function addServerPatchesToPatchesFile(builds) {
+    let patches = getJsonFromFile("../patches.json");
+    let hasChanges = false;
+    for (let build of builds) {
+        if (!patches.hasOwnProperty(build)) {
+            patches[build] = {build: build, patchNotes: "", releaseDate: "", serverSide: true};
+            hasChanges = true;
+        }
+    }
+    if (hasChanges) {
+        saveJsonToFile("../patches.json", patches);
+    }
+}
+
 function addServerPatchToPatchesFile(build) {
-    let patches = getJsonFromFile("./patches.json");
-    patches[build] = {build: build, patchNotes: "", releaseDate: "", serverSide: true};
-    saveJsonToFile("./patches.json", patches);
+    addServerPatchesToPatchesFile([build]);
 }
 
 function saveJsonToFile(filename, jsonObj) {
@@ -360,7 +433,8 @@ function getPatchIdsInRange(oldestPatchId, newestPatchId){
         throw Error("getPatchIdsInRange should have at least one argument.");
     }
     let mappingJson = getJsonMappingFile();
-    let patchesOfMapping = Object.keys(mappingJson.patches);
+    let patchesOfMapping = Object.keys(mappingJson.patches)
+        .filter((patch) => parseInt(patch) < UPCOMING_BUILD);
 
     if(newestPatchId === undefined){
         newestPatchId = patchesOfMapping[patchesOfMapping.length - 1];
@@ -381,5 +455,9 @@ function getPatchIdsInRange(oldestPatchId, newestPatchId){
 }
 
 module.exports = { 
-    getActiveCards: getActiveCardsOfRecentPatch, getActiveCardsOfPatch, getCardById, getCardsOfPool, getChangesOfPatch, getCardChangesOfId, getJsonDBOfPatch, getJsonMappingFile, getPreviousPatchIdOfCard: getPreviousOrEqualPatchIdOfCard, addServerPatchToPatchesFile, saveJsonToFile, absolutePath, getJsonFromFile, saveJsonDBOfPatch, generatePlaceholder, getPatchIdsInRange
+    UPCOMING_BUILD,
+    isUpcomingPatch,
+    resolvePatchId,
+    getMostRecentPatch,
+    getActiveCards: getActiveCardsOfRecentPatch, getActiveCardsOfPatch, getCardById, getCardsOfPool, getChangesOfPatch, getCardChangesOfId, getJsonDBOfPatch, getJsonMappingFile, getPreviousPatchIdOfCard: getPreviousOrEqualPatchIdOfCard, addServerPatchToPatchesFile, addServerPatchesToPatchesFile, saveJsonToFile, absolutePath, getJsonFromFile, saveJsonDBOfPatch, generatePlaceholder, getPatchIdsInRange
 }
