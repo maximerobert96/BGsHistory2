@@ -50,6 +50,7 @@ function getLastPatchInPatchObj(patches){
 function saveNewPatches(oldPatches, newPatches){
     let updatedPatches = {...oldPatches, ...newPatches};
     saveJsonToFile("../server/patches.json", updatedPatches);
+    console.log(`in saveNewPatches: ${Object.keys(updatedPatches).length}`);
     return updatedPatches;
 }
 
@@ -293,9 +294,12 @@ async function updatePatchJson(patchesObj, title) {
     let newPatch = {};
 
     const patchData = await getPatchFromTitle(title);
-        if (patchData && patchData.build) {
-            newPatch[patchData.build] = patchData;
-        }
+        
+    if (patchData && patchData.build) {
+        newPatch[patchData.build] = patchData;
+    }
+
+    console.log(`in updatePatchJson: ${Object.keys(patchesObj).length}`);
 
     return saveNewPatches(patchesObj, newPatch);
 
@@ -306,27 +310,25 @@ async function downloadManyNewestPatches() {
     let patchesObj = getJsonFromFile("../server/patches.json"); //TODO for later: do I really need to have patchesObj here instead of getting it in the subfunctions?
     let lastPatch = getLastPatchInPatchObj(patchesObj);
     
-        let titlesNewPatches = await getTitlesNewPatches(lastPatch);
-        let orderedTitles = sortTitlesByBuildNumber(titlesNewPatches);
+    let titlesNewPatches = await getTitlesNewPatches(lastPatch);
+    let orderedTitles = sortTitlesByBuildNumber(titlesNewPatches);
 
-        let previousPatch = await getPatch(lastPatch); // patchObj for comparison later
+    let previousPatch = await getPatch(lastPatch); // patchObj for comparison later
 
-        for(let title of orderedTitles) {
-            console.log(`Currently on ${title}`);
-            patchesObj = updatePatchJson(patchesObj, title);
-            let patch = extractBuildNumber(title);
 
-            try {
-                let currentPatch = await getPatch(patch);
-                comparePatches(previousPatch, currentPatch, patch);
-                previousPatch = currentPatch;
-            } catch (error) {
-                console.error(`Error with patch ${patch}, skipping to the next one. ${error}`);
-            }
-            
+    for(let title of orderedTitles) {
+        patchesObj = await updatePatchJson(patchesObj, title);
+        let patch = extractBuildNumber(title);
+
+        try {
+            let currentPatch = await getPatch(patch);
+            comparePatches(previousPatch, currentPatch, patch);
+            previousPatch = currentPatch;
+        } catch (error) {
+            console.error(`Error with patch ${patch}, skipping to the next one. ${error}`);
         }
 
-        
+    }
 
 }
 
