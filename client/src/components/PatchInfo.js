@@ -29,8 +29,8 @@ export default function PatchInfo({ patchId }){
     }
     return (
     <>
-        <h1>Patch {patchInfo.patchNumber}</h1>
-        <h2>Released on {patchInfo.releaseDate}</h2>
+        <h1>{patchInfo.patchNumber === "Upcoming" ? "Upcoming changes" : `Patch ${patchInfo.patchNumber}`}</h1>
+        {patchInfo.releaseDate && (<h2>Released on {patchInfo.releaseDate}</h2>)}
         {patchInfo.patchNotes && (<h3><a href={patchInfo.patchNotes}>Patch Notes</a></h3>)}
         
     </>

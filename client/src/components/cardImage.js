@@ -5,7 +5,8 @@ const CardImage = ({ card, className, handleClick }) => {
   const [imageSrc, setImageSrc] = useState(null);
 
   useEffect( () => {
-      setImageSrc(`/cards/en_US/${card.version}/${card.dbfId}.png`);
+      let imageVersion = card.imageVersion || card.version;
+      setImageSrc(`/cards/en_US/${imageVersion}/${card.dbfId}.png`);
   }, [card]);
 
   if(handleClick === undefined) {
@@ -16,7 +17,14 @@ const CardImage = ({ card, className, handleClick }) => {
       //   alt={card.name}
       //   className={className}
       // />
-      <Image src={`${imageSrc}`} fluid rounded alt={card.name} className={className} />
+      <Image
+        src={`${imageSrc}`}
+        fluid
+        rounded
+        alt={card.name}
+        className={className}
+        onError={(e) => { e.target.onerror = null; e.target.src = "/icons/placeholder.png"; }}
+      />
     );
   }
   return (
@@ -36,6 +44,7 @@ const CardImage = ({ card, className, handleClick }) => {
       onClick={() => handleClick(card)}
       style={{ cursor: "pointer"}}
       className={className}
+      onError={(e) => { e.target.onerror = null; e.target.src = "/icons/placeholder.png"; }}
       />
   );
 };

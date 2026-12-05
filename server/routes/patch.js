@@ -20,8 +20,21 @@ patchRoutes.route("/patch2/:id").get(function(req,res) {
 
 patchRoutes.route("/patch-info/:id").get(function(req,res) {
     let patchId = req.params.id;
+    if (patchId.toString().toLowerCase() === "upcoming") {
+        res.json({
+            build: dbManager.UPCOMING_BUILD,
+            patchNumber: "Upcoming",
+            releaseDate: "",
+            patchNotes: "",
+            serverSide: true
+        });
+        return;
+    }
+    if (patchId.toString().toLowerCase() === "latest") {
+        patchId = dbManager.getMostRecentPatch();
+    }
     let patchInfo = dbManager.getJsonFromFile("../patches.json")[patchId];
-    res.json(patchInfo);
+    res.json(patchInfo || {});
 });
 
 
