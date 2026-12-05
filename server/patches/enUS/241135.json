@@ -1,0 +1,3184 @@
+{
+  "60630": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 60667,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 60630,
+    "elite": true,
+    "health": 12,
+    "id": "BGS_041",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Kalecgos, Arcane Aspect",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you trigger a <b>Battlecry</b>,\ngive your Dragons +2/+2.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "60667": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 60630,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 60667,
+    "elite": true,
+    "health": 24,
+    "id": "TB_BaconUps_109",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Kalecgos, Arcane Aspect",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you trigger a <b>Battlecry</b>,\ngive your Dragons +4/+4.",
+    "type": "MINION"
+  },
+  "66495": {
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 66495,
+    "id": "BGS_Treasures_034",
+    "name": "Repeat Customer",
+    "set": "BATTLEGROUNDS",
+    "text": "Return a friendly non-Golden minion to your hand. Give it +6/+6.",
+    "type": "SPELL",
+    "battlegroundsDarkmoonPrizeTurn": 3,
+    "techLevel": 3
+  },
+  "80756": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 80774,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 80756,
+    "health": 8,
+    "id": "BG23_018",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Darkgaze Elder",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you spend 8 Gold,\nthis plays two <b>Blood Gem</b>\non all your Quilboar.\n<i>(8 Gold left!)</i>",
+    "type": "MINION",
+    "relatedCards": [
+      92260,
+      70136
+    ],
+    "associatedTribes": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "80774": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 80756,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 80774,
+    "health": 16,
+    "id": "BG23_018_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Darkgaze Elder",
+    "race": "QUILBOAR",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you spend 8 Gold,\nthis plays four <b>Blood Gems</b>\non all your Quilboar.\n<i>(8 Gold left!)</i>",
+    "type": "MINION",
+    "races": [
+      "QUILBOAR"
+    ],
+    "relatedCards": [
+      70136
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "92398": {
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 92423,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92398,
+    "elite": true,
+    "health": 8,
+    "id": "BG24_005",
+    "mechanics": [
+      "REBORN"
+    ],
+    "name": "Sinrunner Blanchy",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Reborn</b>. This is <b>Reborn</b> with full stats and <b>Bonus Keywords</b>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "classes": [
+      "DEATHKNIGHT",
+      "HUNTER"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "92423": {
+    "attack": 16,
+    "battlegroundsNormalDbfId": 92398,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 92423,
+    "elite": true,
+    "health": 16,
+    "id": "BG24_005_G",
+    "mechanics": [
+      "REBORN"
+    ],
+    "name": "Sinrunner Blanchy",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Reborn</b>. This is <b>Reborn</b> with full stats and <b>Bonus Keywords</b>.",
+    "type": "MINION",
+    "classes": [
+      "DEATHKNIGHT",
+      "HUNTER"
+    ]
+  },
+  "95261": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 95262,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 95261,
+    "health": 2,
+    "id": "BG25_008",
+    "mechanics": [
+      "AURA",
+      "InvisibleDeathrattle"
+    ],
+    "name": "Eternal Knight",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]Has +4/+2 for each friendly\nEternal Knight that died this\n  game <i>(wherever this is)</i>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "95262": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 95261,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 95262,
+    "health": 4,
+    "id": "BG25_008_G",
+    "mechanics": [
+      "AURA",
+      "InvisibleDeathrattle"
+    ],
+    "name": "Eternal Knight",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]Has +8/+4 for each friendly\nEternal Knight that died this\n  game <i>(wherever this is)</i>.",
+    "type": "MINION"
+  },
+  "98886": {
+    "artist": "Angelo Bortolini",
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 98887,
+    "cardClass": "DEMONHUNTER",
+    "cost": 0,
+    "dbfId": 98886,
+    "health": 2,
+    "id": "BG26_502",
+    "mechanics": [
+      "BACON_SPELLCRAFT_ID",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Deep Blue Crooner",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Spellcraft:</b> Give a minion +2/+2 until next turn. Improve your future Deep Blues.",
+    "type": "MINION",
+    "associatedTribes": [
+      "NAGA"
+    ],
+    "relatedCards": [
+      98916
+    ],
+    "isBattlegroundsPoolMinion": true,
+    "battlegroundsRelatedCard": 98916
+  },
+  "98887": {
+    "artist": "Angelo Bortolini",
+    "attack": 4,
+    "battlegroundsNormalDbfId": 98886,
+    "cardClass": "DEMONHUNTER",
+    "cost": 0,
+    "dbfId": 98887,
+    "health": 4,
+    "id": "BG26_502_G",
+    "mechanics": [
+      "BACON_SPELLCRAFT_ID",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Deep Blue Crooner",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Spellcraft:</b> Give a minion +4/+4 until next turn. Improve your future Deep Blues.",
+    "type": "MINION",
+    "relatedCards": [
+      98918
+    ],
+    "battlegroundsRelatedCard": 98918
+  },
+  "98889": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 98890,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 98889,
+    "health": 6,
+    "id": "BG26_810",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Gunpowder Courier",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever you spend 6 Gold,\ngive your Pirates +2 Attack.\n<i>(6 Gold left!)</i>",
+    "type": "MINION",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "collectionText": "[x]Whenever you spend 6 Gold,\ngive your Pirates +{2}/+{3}.\n<i>({0} Gold left!)</i>"
+  },
+  "98890": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 98889,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 98890,
+    "health": 12,
+    "id": "BG26_810_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Gunpowder Courier",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever you spend 6 Gold,\ngive your Pirates +2 Attack\ntwice. <i>(6 Gold left!)</i>",
+    "type": "MINION",
+    "collectionText": "[x]Whenever you spend 6 Gold,\ngive your Pirates +{2}/+{3}\ntwice. <i>({0} Gold left!)</i>"
+  },
+  "98916": {
+    "artist": "Angelo Bortolini",
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 98916,
+    "id": "BG26_502t",
+    "name": "Deep Blues",
+    "set": "BATTLEGROUNDS",
+    "text": "Give a minion +2/+2 until next turn. Improve your future Deep Blues.",
+    "type": "SPELL",
+    "spellSchool": "SPELLCRAFT"
+  },
+  "98918": {
+    "artist": "Angelo Bortolini",
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 98918,
+    "id": "BG26_502_Gt",
+    "name": "Deep Blues",
+    "set": "BATTLEGROUNDS",
+    "text": "Give a minion +4/+4 until next turn. Improve your future Deep Blues.",
+    "type": "SPELL",
+    "spellSchool": "SPELLCRAFT"
+  },
+  "105276": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 105276,
+    "id": "BG28_886",
+    "name": "Staff of Enrichment",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 3,
+    "text": "Give minions in the Tavern +2/+2\nthis game.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsPoolSpell": true
+  },
+  "107937": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 107938,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 107937,
+    "health": 8,
+    "id": "BG29_806",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Iridescent Skyblazer",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever a friendly Beast\ntakes damage, give a\nfriendly Beast other than it\n+3/+2 permanently.",
+    "type": "MINION",
+    "associatedTribes": [
+      "BEAST"
+    ],
+    "artist": "Monika Palosz",
+    "isBattlegroundsPoolMinion": true
+  },
+  "107938": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 107937,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 107938,
+    "health": 16,
+    "id": "BG29_806_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Iridescent Skyblazer",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever a friendly Beast\ntakes damage, give a\nfriendly Beast other than it\n+6/+4 permanently.",
+    "type": "MINION"
+  },
+  "107939": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 107940,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 107939,
+    "health": 5,
+    "id": "BG28_707",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Living Azerite",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "Whenever you cast a Tavern spell, give Elementals in the Tavern +3/+2 this game.",
+    "type": "MINION",
+    "associatedTribes": [
+      "ELEMENTAL"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "107940": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 107939,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 107940,
+    "health": 10,
+    "id": "BG28_707_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Living Azerite",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "Whenever you cast a Tavern spell, give Elementals in the Tavern +3/+2 this game twice.",
+    "type": "MINION"
+  },
+  "108922": {
+    "artist": "Ware Lee",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 108930,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 108922,
+    "health": 6,
+    "id": "BG27_556",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Diremuck Forager",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>Start of Combat:</b> When you have space, summon the highest-Attack Murloc from your hand\nfor this combat only.",
+    "type": "MINION",
+    "associatedTribes": [
+      "MURLOC"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "108930": {
+    "artist": "Ware Lee",
+    "attack": 10,
+    "battlegroundsNormalDbfId": 108922,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 108930,
+    "health": 12,
+    "id": "BG27_556_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Diremuck Forager",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>Start of Combat:</b> When you have space, summon the two highest-Attack Murlocs from your hand\nfor this combat only.",
+    "type": "MINION"
+  },
+  "110967": {
+    "cardClass": "NEUTRAL",
+    "collectionText": "[x]Whenever you summon\na minion, give it <b>Divine\nShield</b>. <i>({0} left!)</i>",
+    "cost": 3,
+    "dbfId": 110967,
+    "id": "BG30_MagicItem_886",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Reinforced Shield",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Whenever you summon\na minion, give it <b>Divine\nShield</b>. <i>(5 times per\ncombat.)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "UNDEAD"
+    ]
+  },
+  "110975": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 110975,
+    "id": "BG30_MagicItem_868",
+    "mechanics": [
+      "AURA"
+    ],
+    "name": "Rewinder Portrait",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Get a Soul Rewinder\nand a Wrath Weaver.\nYour Soul Rewinders\nalso gain Attack.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "DEMON"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "DEMON"
+    ],
+    "battlegroundsRelatedCard": 100949
+  },
+  "110985": {
+    "artist": "Gabriel Lopes",
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 110985,
+    "id": "BG30_MagicItem_900",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Dragonwing Glider",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "Whenever you play a card, give a friendly Dragon +3/+1.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "DRAGON"
+    ],
+    "relatedCards": [
+      115223
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "DRAGON"
+    ]
+  },
+  "110993": {
+    "artist": "Vika Yarova",
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 110993,
+    "id": "BG30_MagicItem_924",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Booty Bay Brew",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "Whenever you spend Gold, give a friendly Pirate +3/+2.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "relatedCards": [
+      115245
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ]
+  },
+  "111401": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 111401,
+    "id": "BG30_MagicItem_902",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Holy Mallet",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]<b>Start of Combat:</b> Give\nyour left and right-most\nminions <b>Divine Shield</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "DRAGON"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "DRAGON"
+    ]
+  },
+  "111408": {
+    "artist": "Vlad Botos",
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 111408,
+    "id": "BG30_MagicItem_931",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lucky Tabby",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "After 6 friendly minions die, get a random Beast. <i>(6 left!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "BEAST"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "BEAST"
+    ]
+  },
+  "111499": {
+    "artist": "Ramzy Kamen",
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 111499,
+    "id": "BG30_MagicItem_951",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lava Lamp",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "After you sell 5 minions, get a random Elemental. <i>(5 left!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "ELEMENTAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "ELEMENTAL"
+    ]
+  },
+  "111514": {
+    "artist": "Inès (Ourka) Rotzinger",
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 111514,
+    "id": "BG30_MagicItem_411",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Hoggy Bank",
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP",
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]<b>Start of Combat:</b>\nGive your Quilboar\n\"<b>Deathrattle:</b> Get 2\n<b>Blood Gems</b>.\"",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "QUILBOAR"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "QUILBOAR"
+    ]
+  },
+  "111557": {
+    "artist": "Marta Vives Poch",
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 111557,
+    "id": "BG30_MagicItem_917",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Rusty Trident",
+    "referencedTags": [
+      "DEATHRATTLE",
+      "BACON_SPELLCRAFT_ID"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]<b>Start of Combat:</b> Give your\nNaga \"<b>Deathrattle:</b> Get a\nrandom <b>Spellcraft</b> spell.\"",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "NAGA"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ]
+  },
+  "111664": {
+    "artist": "Marta Vives Poch",
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 111664,
+    "id": "BG30_MagicItem_422",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lorewalker Scroll",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Whenever you cast a\nspell on a minion,\ngive it +2/+2.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "NAGA",
+      "QUILBOAR"
+    ],
+    "relatedCards": [
+      117416
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ]
+  },
+  "111976": {
+    "artist": "Kevin Sidharta",
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 111976,
+    "id": "BG30_MagicItem_978",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Blingtron's Sunglasses",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]After you summon a Mech\nin combat, give a friendly\nMech <b>Divine Shield</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "MECHANICAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ]
+  },
+  "112009": {
+    "artist": "Vika Yarova",
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 112009,
+    "id": "BG30_MagicItem_986",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Peacebloom Candle",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "The first 3 Tavern spells you buy each turn are free. <i>(3 left!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "112011": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 112011,
+    "id": "BG30_MagicItem_987",
+    "mechanics": [
+      "AURA",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Balladist Portrait",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Get a Lovesick Balladist.\nAt the start of each turn,\nget another. Your Lovesick\n  Balladists also give Attack.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ],
+    "battlegroundsRelatedCard": 99011
+  },
+  "112073": {
+    "artist": "Joseph Weston",
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 112073,
+    "id": "BG30_MagicItem_427",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Tiger Carving",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Whenever a friendly minion\ntakes damage, give a\nrandom friendly minion\n+2 Attack permanently.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "BEAST"
+    ],
+    "relatedCards": [
+      115231
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "BEAST"
+    ]
+  },
+  "112080": {
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 112080,
+    "id": "BG30_MagicItem_437",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Staff of the Scourge",
+    "referencedTags": [
+      "REBORN"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "<b>Avenge (5):</b> Give a random friendly Undead <b>Reborn</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "UNDEAD"
+    ]
+  },
+  "112850": {
+    "artist": "Marta Vives Poch",
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 112850,
+    "id": "BG30_MagicItem_981",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "The Eye of Dalaran",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Whenever a friendly\nminion with no type dies,\nget a random Tavern spell.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "114212": {
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 114212,
+    "id": "BG30_MagicItem_828",
+    "mechanics": [
+      "AURA"
+    ],
+    "name": "Shaker Portrait",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Get a Zesty Shaker. Your\nZesty Shakers give an\nextra copy of the spell.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "NAGA"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ],
+    "battlegroundsRelatedCard": 99054
+  },
+  "114379": {
+    "artist": "Alex Horley Orlandelli",
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 114380,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 114379,
+    "health": 10,
+    "id": "BG30_129",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Catacomb Crasher",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you would summon\na minion that doesn't fit in your\nwarband, give your minions\n+2/+2 permanently.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "114380": {
+    "artist": "Vlad Botos",
+    "attack": 8,
+    "battlegroundsNormalDbfId": 114379,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 114380,
+    "health": 20,
+    "id": "BG30_129_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Catacomb Crasher",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you would summon\na minion that doesn't fit in your\nwarband, give your minions\n+4/+4 permanently.",
+    "type": "MINION"
+  },
+  "115223": {
+    "artist": "Gabriel Lopes",
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 115223,
+    "id": "BG30_MagicItem_900t",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Dragonwing Glider",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "Whenever you play a card, give a friendly Dragon +6/+4.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "DRAGON"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "DRAGON"
+    ]
+  },
+  "115245": {
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 115245,
+    "id": "BG30_MagicItem_924t",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Booty Bay Brew",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "Whenever you spend Gold, give a friendly Pirate +5/+6.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ]
+  },
+  "115253": {
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 115253,
+    "id": "BG30_MagicItem_410t2",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Quilligraphy Set",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "<b>Avenge (4):</b> Your <b>Blood Gems</b> give an extra +1/+1 this game.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "QUILBOAR"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "115666": {
+    "artist": "Kevin Sidharta",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 115667,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 115666,
+    "health": 6,
+    "id": "BG31_171",
+    "name": "Moonsteel Juggernaut",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\nget two 4/4 <b>Magnetic</b>\nSatellites and improve\nthis.",
+    "type": "MINION",
+    "associatedTribes": [
+      "MECHANICAL"
+    ],
+    "relatedCards": [
+      116244
+    ],
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "115667": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 115666,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 115667,
+    "health": 12,
+    "id": "BG31_171_G",
+    "name": "Moonsteel Juggernaut",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\nget two 8/8 <b>Magnetic</b>\nSatellites and improve\nthis.",
+    "type": "MINION",
+    "relatedCards": [
+      116245
+    ],
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "115708": {
+    "artist": "Angelo Bortolini",
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 115709,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 115708,
+    "health": 4,
+    "id": "BG31_824",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Dual-Wield Corsair",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]Whenever you spend 5 Gold,\ngive two friendly Pirates\n+3/+4. <i>(5 Gold left!)</i>",
+    "type": "MINION",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "115709": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 115708,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 115709,
+    "health": 8,
+    "id": "BG31_824_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Dual-Wield Corsair",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]Whenever you spend 5 Gold,\ngive two friendly Pirates\n+3/+4 twice.\n<i>(5 Gold left!)</i>",
+    "type": "MINION"
+  },
+  "116244": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 116245,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 116244,
+    "health": 4,
+    "id": "BG31_171t",
+    "mechanics": [
+      "MAGNETIC"
+    ],
+    "name": "Satellite",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>Magnetic</b>",
+    "type": "MINION"
+  },
+  "116245": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 116244,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 116245,
+    "health": 8,
+    "id": "BG31_171_Gt",
+    "mechanics": [
+      "MAGNETIC"
+    ],
+    "name": "Satellite",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "<b>Magnetic</b>",
+    "type": "MINION"
+  },
+  "117416": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 117416,
+    "id": "BG30_MagicItem_422t",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lorewalker Scroll",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Whenever you cast a\nspell on a minion,\ngive it +8/+8.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "NAGA",
+      "QUILBOAR"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ]
+  },
+  "117797": {
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 117797,
+    "id": "BG30_MagicItem_919",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Nazjatar Postcard",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "After you play a Naga, get a random <b>Spellcraft</b> spell.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "NAGA"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ],
+    "referencedTags": [
+      "BACON_SPELLCRAFT_ID"
+    ]
+  },
+  "117858": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 117858,
+    "id": "BG30_MagicItem_944",
+    "name": "Redeemer Portrait",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "Get a Nalaa the Redeemer. Your Nalaa the Redeemers give an extra +2/+2.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsRelatedCard": 104468
+  },
+  "117860": {
+    "artist": "Eva Widermann",
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 117860,
+    "id": "BG30_MagicItem_707",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Tickatus Sticker",
+    "referencedTags": [
+      "DISCOVER"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]<b>Discover</b> a Tier 3 Darkmoon\nPrize. At the start of every\nthree turns, repeat this.\n<i>(3 turns left!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "120137": {
+    "artist": "Stu Harrington",
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 120137,
+    "id": "BG32_MagicItem_360",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Baleful Incense",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "<b>Start of Combat:</b> Give your left- and right-most Undead <b>Reborn</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "UNDEAD"
+    ]
+  },
+  "120145": {
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 120145,
+    "id": "BG32_MagicItem_807",
+    "name": "Curator Sticker",
+    "referencedTags": [
+      "VENOMOUS"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "Get a Golden Mishmash and a 10/10 Amalgam with <b>Venomous</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsRelatedCard": 77838
+  },
+  "120154": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120154,
+    "id": "BG32_MagicItem_817",
+    "name": "Rendle Sticker",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Steal the highest-Tier\ncard from the Tavern.\nAt the end of each turn,\nrepeat this.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "120617": {
+    "artist": "Anna Perci",
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120617,
+    "id": "BG32_MagicItem_931",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Azsharan Statuette",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Get 3 random <b>Spellcraft</b>\nspells. At the start of\neach turn, get 3 more.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ],
+    "referencedTags": [
+      "BACON_SPELLCRAFT_ID"
+    ]
+  },
+  "120619": {
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 120619,
+    "id": "BG32_MagicItem_922",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Charming Panpipes",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]At the end of each turn,\ngive your left-most minion\n+2/+2. After you cast\na spell, improve this.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ]
+  },
+  "120662": {
+    "artist": "Valeria Styajkina",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 120663,
+    "cardClass": "WARLOCK",
+    "cost": 0,
+    "dbfId": 120662,
+    "health": 3,
+    "id": "BG32_891",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Shadowdancer",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Get a Staff\nof Enrichment.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DEMON"
+    ],
+    "battlegroundsRelatedCard": 105276
+  },
+  "120663": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 120662,
+    "cardClass": "WARLOCK",
+    "cost": 0,
+    "dbfId": 120663,
+    "health": 6,
+    "id": "BG32_891_G",
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Shadowdancer",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Get 2 Staffs\nof Enrichment.",
+    "type": "MINION",
+    "battlegroundsRelatedCard": 105276
+  },
+  "120799": {
+    "artist": "BOSi Studio",
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120799,
+    "id": "BG32_MagicItem_806",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Battlecruiser Portrait",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Get an 12/12 Battlecruiser.\nWhenever the Tavern is\n<b>Refreshed</b>, add a\nBattlecruiser Upgrade to it.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ],
+    "battlegroundsRelatedCard": 118684,
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ]
+  },
+  "120866": {
+    "cardClass": "NEUTRAL",
+    "collectionText": "[x]Get a Dr. Boom's Monster.\nAt the start of every {1} turns,\nget another. <i>(Next turn!)</i>",
+    "cost": 2,
+    "dbfId": 120866,
+    "id": "BG32_MagicItem_172",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Boom's Monster Portrait",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Get a Dr. Boom's Monster.\nAt the start of every turn,\nget another.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ],
+    "battlegroundsRelatedCard": 115676
+  },
+  "120868": {
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 120868,
+    "id": "BG32_MagicItem_954",
+    "name": "Auric Offering",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]At the end of each turn,\ngive your left-most minion\n+4/+3. Repeat for each\nfriendly Golden minion.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ],
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "120942": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120942,
+    "id": "BG32_MagicItem_301",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bassgill Portrait",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Get a Bassgill.\nAfter you summon a\nMurloc in combat,\ngive it <b>Divine Shield</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "MURLOC"
+    ],
+    "battlegroundsRelatedCard": 98926
+  },
+  "121033": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 121033,
+    "id": "BG32_MagicItem_822",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bazaar Sticker",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]One Tavern spell each turn\ncosts Health instead of\nGold to buy. <i>(1 left!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "DEMON"
+    ]
+  },
+  "121038": {
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 121038,
+    "id": "BG32_MagicItem_808t",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bloodbound Earrings",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]After you cast 5 spells,\nthis plays two <b>Blood Gems</b>\non all your minions.\n<i>(5 left!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "121041": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 121041,
+    "id": "BG32_MagicItem_270t",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Wicked Tome",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]<b>Avenge (4):</b> Your Tavern\nspells give an extra\n+1/+1 this game.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "UNDEAD"
+    ]
+  },
+  "121120": {
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 121120,
+    "id": "BG32_MagicItem_271",
+    "name": "Ornate Clock",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Gain 3 Gold.\nBuy your Greater <b>Trinket</b>\nnext turn instead\nof Turn 9.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "121121": {
+    "artist": "Stu Harrington",
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 121121,
+    "id": "BG32_MagicItem_276",
+    "name": "Enigmatic Headstone",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "At the end of each turn, your Undead have\n+2 Attack this game <i>(wherever they are)</i>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "UNDEAD"
+    ],
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "121132": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 121132,
+    "id": "BG32_MagicItem_284",
+    "name": "Aggem Sticker",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]At the end of your turn,\nthis plays 5 <b>Blood Gems</b>\non a friendly minion of\neach type.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "121140": {
+    "artist": "Ira Fidler",
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 121140,
+    "id": "BG32_MagicItem_893",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bluegill Flippers",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]After you cast a Tavern\nspell, give the left-most\nminion in your hand\n+4/+4.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "battlegroundsAssociatedRaces": [
+      "MURLOC"
+    ]
+  },
+  "126169": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 126170,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 126169,
+    "health": 1,
+    "id": "BG34_856",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Waveling",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Deathrattle:</b> After the Tavern\nis <b>Refreshed</b> this game,\ngive a random minion\nin it +3/+3.",
+    "type": "MINION",
+    "associatedTribes": [
+      "ELEMENTAL"
+    ]
+  },
+  "126170": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 126169,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 126170,
+    "health": 2,
+    "id": "BG34_856_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Waveling",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Deathrattle:</b> After the Tavern\nis <b>Refreshed</b> this game,\ngive a random minion\nin it +3/+3 twice.",
+    "type": "MINION"
+  },
+  "126175": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 126176,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 126175,
+    "health": 4,
+    "id": "BG34_865",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "En-Djinn Blazer",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Battlecry:</b> After the Tavern\nis <b>Refreshed</b> this game,\ngive a random minion\nin it +7/+7.",
+    "type": "MINION",
+    "associatedTribes": [
+      "ELEMENTAL"
+    ]
+  },
+  "126176": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 126175,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 126176,
+    "health": 8,
+    "id": "BG34_865_G",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "En-Djinn Blazer",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Battlecry:</b> After the Tavern\nis <b>Refreshed</b> this game,\ngive a random minion\nin it +7/+7 twice.",
+    "type": "MINION"
+  },
+  "126631": {
+    "artist": "James Ryman",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 126632,
+    "battlegroundsRelatedCard": 109230,
+    "classes": [
+      "WARRIOR",
+      "DEMONHUNTER"
+    ],
+    "cost": 0,
+    "dbfId": 126631,
+    "health": 10,
+    "id": "BG34_921",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Ring Bearer",
+    "race": "NAGA",
+    "races": [
+      "NAGA",
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever a friendly minion\nattacks, cast Shiny Ring.",
+    "type": "MINION",
+    "associatedTribes": [
+      "NAGA",
+      "DRAGON"
+    ]
+  },
+  "126632": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 126631,
+    "battlegroundsRelatedCard": 109230,
+    "classes": [
+      "WARRIOR",
+      "DEMONHUNTER"
+    ],
+    "cost": 0,
+    "dbfId": 126632,
+    "health": 20,
+    "id": "BG34_921_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Ring Bearer",
+    "race": "NAGA",
+    "races": [
+      "NAGA",
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever a friendly minion\nattacks, cast Shiny Ring\ntwice.",
+    "type": "MINION"
+  },
+  "126713": {
+    "artist": "Inès Rotzinger",
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 126725,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 126713,
+    "health": 6,
+    "id": "BG34_635t",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Black Chromadrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry:</b> Your Tavern spells give an extra +1 Health this game.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ]
+  },
+  "126715": {
+    "artist": "Inès Rotzinger",
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 126729,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 126715,
+    "health": 5,
+    "id": "BG34_636t",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Green Chromadrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry:</b> Give your other Dragons +2/+4.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ]
+  },
+  "126717": {
+    "artist": "Inès Rotzinger",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 126727,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 126717,
+    "health": 3,
+    "id": "BG34_637t",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Bronze Chromadrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry:</b> Give your other Dragons +4/+2.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ]
+  },
+  "126718": {
+    "artist": "Inès Rotzinger",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 126728,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 126718,
+    "health": 4,
+    "id": "BG34_638t",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Red Chromadrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry:</b> Your Tavern spells give an extra +1 Attack this game.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ]
+  },
+  "126725": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 126713,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 126725,
+    "health": 12,
+    "id": "BG34_635_Gt",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Black Chromadrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry:</b> Your Tavern spells give an extra +2 Health this game.",
+    "type": "MINION"
+  },
+  "126727": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 126717,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 126727,
+    "health": 6,
+    "id": "BG34_637_Gt",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Bronze Chromadrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry:</b> Give your other Dragons +8/+4.",
+    "type": "MINION"
+  },
+  "126728": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 126718,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 126728,
+    "health": 8,
+    "id": "BG34_638_Gt",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Red Chromadrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry:</b> Your Tavern spells give an extra +2 Attack this game.",
+    "type": "MINION"
+  },
+  "126729": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 126715,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 126729,
+    "health": 10,
+    "id": "BG34_636_Gt",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Green Chromadrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry:</b> Give your other Dragons +4/+8.",
+    "type": "MINION"
+  },
+  "126733": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 126734,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 126733,
+    "health": 10,
+    "id": "BG34_692",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Forsaken Weaver",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]After you cast a Tavern\nspell, your Undead have\n+2 Attack this game\n<i>(wherever they are)</i>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ]
+  },
+  "126734": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 126733,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 126734,
+    "health": 20,
+    "id": "BG34_692_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Forsaken Weaver",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]After you cast a Tavern\nspell, your Undead have\n+4 Attack this game\n<i>(wherever they are)</i>.",
+    "type": "MINION"
+  },
+  "126909": {
+    "battlegroundsAssociatedRaces": [
+      "ELEMENTAL"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 126909,
+    "id": "BG34_444",
+    "isBattlegroundsPoolSpell": true,
+    "name": "Easterly Winds",
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "[x]After the Tavern\nis <b>Refreshed</b> this game,\ngive a random minion\nin it +6/+6.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "127236": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 127237,
+    "battlegroundsRelatedCard": 126741,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 127236,
+    "health": 3,
+    "id": "BG34_731",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Twilight Broodmother",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Deathrattle:</b> Summon 2\nTwilight Hatchlings.\nGive them <b>Taunt</b>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ]
+  },
+  "127237": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 127236,
+    "battlegroundsRelatedCard": 126741,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 127237,
+    "health": 6,
+    "id": "BG34_731_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Twilight Broodmother",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Deathrattle:</b> Summon 4\nTwilight Hatchlings.\nGive them <b>Taunt</b>.",
+    "type": "MINION"
+  },
+  "127447": {
+    "artist": "Grace Liu",
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 127448,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 1,
+    "dbfId": 127447,
+    "health": 1,
+    "id": "BG34_Giant_330",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Radio Star",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle:</b> Get a copy of\nthe enemy minion that killed\nthis with full Health\nand enchantments.",
+    "type": "MINION"
+  },
+  "127448": {
+    "artist": "Grace Liu",
+    "attack": 2,
+    "battlegroundsNormalDbfId": 127447,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 1,
+    "dbfId": 127448,
+    "health": 2,
+    "id": "BG34_Giant_330_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Radio Star",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle:</b> Get 2 copies of\nthe enemy minion that killed\nthis with full Health\nand enchantments.",
+    "type": "MINION"
+  },
+  "129263": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 129264,
+    "battlegroundsRelatedCard": 95261,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 129263,
+    "health": 8,
+    "id": "BG34_403",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Eternal Tycoon",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Avenge (5):</b> Summon an Eternal Knight. It attacks immediately.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ]
+  },
+  "129264": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 129263,
+    "battlegroundsRelatedCard": 95262,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 129264,
+    "health": 16,
+    "id": "BG34_403_G",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Eternal Tycoon",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Avenge (5):</b> Summon a\n  Golden Eternal Knight.\n   It attacks immediately.",
+    "type": "MINION"
+  },
+  "130078": {
+    "artist": "Ira Fidler",
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 130082,
+    "cardClass": "WARLOCK",
+    "cost": 0,
+    "dbfId": 130078,
+    "health": 7,
+    "id": "BG35_152",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Void Pup Trainer",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Battlecry:</b> Give minions in\nthe Tavern from Tier 3\nand below +3/+3\nthis game.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DEMON"
+    ]
+  },
+  "130082": {
+    "attack": 14,
+    "battlegroundsNormalDbfId": 130078,
+    "cardClass": "WARLOCK",
+    "cost": 0,
+    "dbfId": 130082,
+    "health": 14,
+    "id": "BG35_152_G",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Void Pup Trainer",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Battlecry:</b> Give minions in\nthe Tavern from Tier 3\nand below +6/+6\nthis game.",
+    "type": "MINION"
+  },
+  "130151": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 130152,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 130151,
+    "health": 7,
+    "id": "BG35_434",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Hired Ritualist",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "Once per turn, after a <b>Blood Gem</b> is played on this, gain 2 Gold.",
+    "type": "MINION",
+    "associatedTribes": [
+      "QUILBOAR"
+    ]
+  },
+  "130152": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 130151,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 130152,
+    "health": 14,
+    "id": "BG35_434_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Hired Ritualist",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "Once per turn, after a <b>Blood Gem</b> is played on this, gain 4 Gold.",
+    "type": "MINION"
+  },
+  "130153": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 130154,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 130153,
+    "health": 7,
+    "id": "BG35_433",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ],
+    "name": "Redtusk Thornraiser",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "At the end of your turn, get a <b>Blood Gem</b> that also gives a Quilboar <b>Reborn</b>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "QUILBOAR"
+    ]
+  },
+  "130154": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 130153,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 130154,
+    "health": 14,
+    "id": "BG35_433_G",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ],
+    "name": "Redtusk Thornraiser",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "At the end of your turn, get 2 <b>Blood Gems</b> that also give a Quilboar <b>Reborn</b>.",
+    "type": "MINION"
+  },
+  "130701": {
+    "artist": "TOPDOG Entertainment",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 130702,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 130701,
+    "health": 6,
+    "id": "BG35_700",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Ship Jumper",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]<b>Rally:</b> Summon a Sky Pirate\nwith this minion's Attack to\nattack the target first.",
+    "type": "MINION",
+    "associatedTribes": [
+      "PIRATE"
+    ]
+  },
+  "130702": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 130701,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 130702,
+    "health": 12,
+    "id": "BG35_700_G",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Ship Jumper",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]<b>Rally:</b> Summon a Sky Pirate\nwith double this minion's\nAttack to attack the\ntarget first.",
+    "type": "MINION"
+  },
+  "130711": {
+    "artist": "Grace Liu",
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 130712,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 130711,
+    "health": 8,
+    "id": "BG35_602",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lurking Leviathan",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "Whenever you summon a Beast, give it +2 Attack and improve this permanently.",
+    "type": "MINION",
+    "associatedTribes": [
+      "BEAST"
+    ]
+  },
+  "130712": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 130711,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 130712,
+    "health": 16,
+    "id": "BG35_602_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lurking Leviathan",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "Whenever you summon a Beast, give it +4 Attack and improve this permanently.",
+    "type": "MINION"
+  },
+  "130713": {
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ],
+    "cost": 2,
+    "dbfId": 130713,
+    "id": "BG35_922",
+    "isBattlegroundsPoolSpell": true,
+    "name": "Queen's Command",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 5,
+    "text": "Give your minions +2/+3. Give all your Naga another +2/+3.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "130833": {
+    "artist": "Anna Perci",
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 130833,
+    "id": "BG35_MagicItem_815",
+    "name": "Magician's Top Hat",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "Get two minions each from Tiers 1, 2, and 3.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130839": {
+    "artist": "Florent Mounier",
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 130839,
+    "id": "BG35_MagicItem_821",
+    "name": "Kaleidoscope",
+    "referencedTags": [
+      "DISCOVER"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]<b>Discover</b> a Tier 7 minion.\nLock it in your hand for\n2 |4 (turn, turns).",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "relatedCards": [
+      131309
+    ]
+  },
+  "130865": {
+    "artist": "Grace Liu",
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 130865,
+    "id": "BG35_MagicItem_923",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bewitched Ribbon",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Whenever you cast a spell,\ngive your minions +1/+1\npermanently.\n<i>(+3/+2 while in combat!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130874": {
+    "artist": "Todd Harris",
+    "battlegroundsAssociatedRaces": [
+      "ELEMENTAL"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 130874,
+    "id": "BG35_MagicItem_862",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Upstart Embers",
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]After the Tavern is\n<b>Refreshed</b>, double the\nstats of its highest-Health\nminion.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130875": {
+    "artist": "Joseph Weston",
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 130875,
+    "id": "BG35_MagicItem_300",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Copper Coil",
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Whenever you <b>Magnetize</b>\na minion, give it +1/+1\nand improve this.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "relatedCards": [
+      130878
+    ]
+  },
+  "130878": {
+    "artist": "Joseph Weston",
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 130878,
+    "id": "BG35_MagicItem_300t",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Copper Coil",
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Whenever you <b>Magnetize</b>\na minion, give it +3/+3\nand improve this.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130880": {
+    "artist": "Arthur Bozonnet",
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 130880,
+    "id": "BG35_MagicItem_302",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Stormcoil Sticker",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "After 7 friendly minions die, get a random Mech. <i>(7 left!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130889": {
+    "artist": "Grace Liu",
+    "battlegroundsAssociatedRaces": [
+      "ELEMENTAL"
+    ],
+    "cardClass": "NEUTRAL",
+    "collectionText": "[x]After you play an\nElemental, get a random\nTavern spell. <i>({0} left!)</i>",
+    "cost": 2,
+    "dbfId": 130889,
+    "id": "BG35_MagicItem_851",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Water Wheel",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "After you play an Elemental, get a random Tavern spell. <i>(Twice per turn.)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130890": {
+    "artist": "Ian Ameling",
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 130890,
+    "id": "BG35_MagicItem_890",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Sunken Anchor",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "Get 2 random <b>Bounties</b>. At the start of each turn, repeat this.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130891": {
+    "artist": "Ivo Campelo da Silva",
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ],
+    "battlegroundsRelatedCard": 122520,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 130891,
+    "id": "BG35_MagicItem_712",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Privateer Portrait",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Get a Proud Privateer and\n2 random <b>Bounties</b>.\nAt the start of each turn,\nget another 2 <b>Bounties</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130892": {
+    "artist": "Grace Liu",
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 130892,
+    "id": "BG35_MagicItem_710",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Miniature Ship",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "After you cast a Tavern spell, give your Pirates +2/+2.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130894": {
+    "artist": "Tanamaes Leejierasaes",
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 130894,
+    "id": "BG35_MagicItem_713",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Trusty Crowbar",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "Whenever you get a Pirate, give your left-most minion +12/+12.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130897": {
+    "artist": "TOPDOG Entertainment",
+    "battlegroundsAssociatedRaces": [
+      "BEAST"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 130897,
+    "id": "BG35_MagicItem_702",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Stegodon Portrait",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Get a Stomping Stegodon.\n<b>Start of Combat:</b> Give\nyour two left-most Beasts\n<b>Divine Shield</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130898": {
+    "artist": "Kevin Sidharta",
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ],
+    "cardClass": "NEUTRAL",
+    "collectionText": "[x]Once you cast {1} spells,\nyour Tavern spells give\nan extra +{2}/+{4}. <i>(Done!)</i>",
+    "cost": 0,
+    "dbfId": 130898,
+    "id": "BG35_MagicItem_920",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bubble Crown",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Once you cast 10 spells,\nyour Tavern spells give\nan extra +5/+5. <i>(10 left!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130904": {
+    "artist": "Inès Rotzinger",
+    "battlegroundsAssociatedRaces": [
+      "QUILBOAR"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 130904,
+    "id": "BG35_MagicItem_434",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Jewelry Box",
+    "referencedTags": [
+      "DIVINE_SHIELD",
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "Get 2 <b>Blood Gems</b> that give a Quilboar <b>Taunt</b>, <b>Divine Shield</b>, or <b>Reborn</b>. At the start of each turn, repeat this.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "130908": {
+    "battlegroundsAssociatedRaces": [
+      "BEAST"
+    ],
+    "battlegroundsRelatedCard": 130909,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 130908,
+    "id": "BG35_MagicItem_872",
+    "mechanics": [
+      "BACON_SPELLCRAFT_ID",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Ophidian Staff",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "<b>Spellcraft:</b> Give a Beast +2/+2 and <b>Reborn</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true,
+    "relatedCards": [
+      130909
+    ]
+  },
+  "130909": {
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 130909,
+    "id": "BG35_MagicItem_872t",
+    "name": "Ophidian Staff",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "SPELLCRAFT",
+    "text": "Give a Beast +2/+2 and <b>Reborn</b>.",
+    "type": "SPELL"
+  },
+  "130980": {
+    "artist": "Marta Vives Poch",
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 130980,
+    "id": "BG35_MagicItem_921",
+    "mechanics": [
+      "AURA"
+    ],
+    "name": "Cowrie Necklace",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "Tavern spells that give stats cost (2) less.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "131139": {
+    "artist": "Kevin Sidharta",
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ],
+    "battlegroundsRelatedCard": 98713,
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 131139,
+    "id": "BG35_MagicItem_741",
+    "name": "Beatboxer Portrait",
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "Get a Polarizing Beatboxer and 1 random <b>Magnetic</b> Mech.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "131141": {
+    "artist": "TOPDOG Entertainment",
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 131141,
+    "id": "BG35_MagicItem_743",
+    "mechanics": [
+      "AURA",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Electrode Attractor",
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP",
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]<b>Magnetic</b> Mechs cost (2).\nThe Tavern offers an\nextra one whenever it is\n<b>Refreshed</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "131145": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 131146,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 131145,
+    "health": 3,
+    "id": "BG35_140",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Mama Mrrglton",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Battlecry:</b> Give your other\nMurlocs +2 Attack.\n<i>(Improved by each Mrrglton\n    you played this game!)</i>",
+    "type": "MINION",
+    "associatedTribes": [
+      "MURLOC"
+    ]
+  },
+  "131146": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 131145,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 131146,
+    "health": 6,
+    "id": "BG35_140_G",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Mama Mrrglton",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Battlecry:</b> Give your other\nMurlocs +4 Attack.\n<i>(Improved by each Mrrglton\n    you played this game!)</i>",
+    "type": "MINION"
+  },
+  "131147": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 131148,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 131147,
+    "health": 5,
+    "id": "BG35_141",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Papa Mrrglton",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Battlecry:</b> Give your other\nMurlocs +2 Health.\n<i>(Improved by each Mrrglton\n    you played this game!)</i>",
+    "type": "MINION",
+    "associatedTribes": [
+      "MURLOC"
+    ]
+  },
+  "131148": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 131147,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 131148,
+    "health": 10,
+    "id": "BG35_141_G",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Papa Mrrglton",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Battlecry:</b> Give your other\nMurlocs +4 Health.\n<i>(Improved by each Mrrglton\n    you played this game!)</i>",
+    "type": "MINION"
+  },
+  "131153": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 131153,
+    "id": "BG35_952",
+    "isBattlegroundsPoolSpell": true,
+    "name": "Back to Back",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "[x]Give a minion +4/+4.\nYour future Back to Backs\ngive an extra +4/+4.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "131277": {
+    "battlegroundsAssociatedRaces": [
+      "DEMON"
+    ],
+    "battlegroundsRelatedCard": 130076,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 131277,
+    "id": "BG35_MagicItem_151t",
+    "mechanics": [
+      "AURA"
+    ],
+    "name": "Defiler Portrait",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]Get a Woodland Defiler.\n<b>Fodders</b> in the Tavern\nhave +5/+5.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "131280": {
+    "artist": "Angelo Bortolini",
+    "battlegroundsAssociatedRaces": [
+      "DEMON"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 131280,
+    "id": "BG35_MagicItem_152",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Demonic Tapestry",
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]After you <b>Refresh</b> 3 times,\nthe highest-Tier minion in the\nTavern costs Health instead\nof Gold to buy. <i>(3 left!)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "131296": {
+    "artist": "Eva Widermann",
+    "battlegroundsAssociatedRaces": [
+      "MURLOC"
+    ],
+    "battlegroundsRelatedCard": 131145,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 131296,
+    "id": "BG35_MagicItem_309",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Errgl Sticker",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "LESSER_TRINKET",
+    "text": "[x]Get a Mama Mrrglton\nor a Papa Mrrglton.\nAt the start of each turn,\nrepeat this.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "131303": {
+    "artist": "Anna Perci",
+    "battlegroundsAssociatedRaces": [
+      "MURLOC"
+    ],
+    "battlegroundsRelatedCard": 122285,
+    "cardClass": "NEUTRAL",
+    "collectionText": "[x]After you buy a Tavern\nspell, get a 1/1 Murloc\nand teach it that spell.\n<i>({0} left!)</i>",
+    "cost": 3,
+    "dbfId": 131303,
+    "id": "BG35_MagicItem_750",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Magicfin Sticker",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "[x]After you buy a Tavern\nspell, get a 1/1 Murloc\nand teach it that spell.\n<i>(2 times per turn.)</i>",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  },
+  "131305": {
+    "artist": "Anton Zemskov",
+    "battlegroundsAssociatedRaces": [
+      "MURLOC"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 6,
+    "dbfId": 131305,
+    "id": "BG35_MagicItem_752",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ],
+    "name": "Young Murk-Eye Sticker",
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "GREATER_TRINKET",
+    "text": "At the end of each turn, trigger all friendly <b>Battlecries</b>.",
+    "type": "BATTLEGROUND_TRINKET",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsTrinket": true
+  }
+}

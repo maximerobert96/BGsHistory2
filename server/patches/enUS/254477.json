@@ -1,0 +1,123 @@
+{
+  "43121": {
+    "artist": "Steve Prescott",
+    "attack": 2,
+    "cardClass": "WARLOCK",
+    "collectible": true,
+    "cost": 2,
+    "dbfId": 43121,
+    "flavor": "Fortunately he has an even number of fingers.",
+    "health": 4,
+    "id": "LOOT_013",
+    "mechanics": [
+      "BATTLECRY",
+      "TAUNT"
+    ],
+    "name": "Vulgar Homunculus",
+    "race": "DEMON",
+    "rarity": "COMMON",
+    "set": "LOOTAPALOOZA",
+    "text": "<b>Taunt</b>\n<b>Battlecry:</b>& Deal 2 damage to your hero.",
+    "type": "MINION",
+    "races": [
+      "DEMON"
+    ],
+    "techLevel": 1,
+    "battlegroundsPremiumDbfId": 63778,
+    "associatedTribes": [
+      "DEMON"
+    ]
+  },
+  "56112": {
+    "artist": "Mike Sass",
+    "attack": 2,
+    "cardClass": "WARLOCK",
+    "collectible": true,
+    "cost": 1,
+    "dbfId": 56112,
+    "flavor": "Putting the \"r\" in fiend.",
+    "health": 1,
+    "id": "YOD_026",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Fiendish Servant",
+    "race": "DEMON",
+    "rarity": "COMMON",
+    "set": "YEAR_OF_THE_DRAGON",
+    "techLevel": 1,
+    "text": "[x]<b>Deathrattle:</b>& Give this\nminion's Attack to a random\nfriendly minion.",
+    "type": "MINION",
+    "races": [
+      "DEMON"
+    ],
+    "battlegroundsPremiumDbfId": 60671
+  },
+  "117060": {
+    "artist": "Steve Prescott",
+    "attack": 2,
+    "cardClass": "WARLOCK",
+    "collectible": true,
+    "cost": 2,
+    "countAsCopyOfDbfId": 43121,
+    "dbfId": 117060,
+    "flavor": "Fortunately he has an even number of fingers.",
+    "health": 4,
+    "howToEarn": "Unlocked with Warlock class.",
+    "howToEarnGolden": "Unlocked after winning 50 games as Warlock.",
+    "id": "CORE_LOOT_013",
+    "mechanics": [
+      "BATTLECRY",
+      "TAUNT"
+    ],
+    "name": "Vulgar Homunculus",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "rarity": "COMMON",
+    "set": "CORE",
+    "techLevel": 1,
+    "text": "<b>Taunt</b>\n<b>Battlecry:</b>& Deal 2 damage to your hero.",
+    "type": "MINION"
+  },
+  "117061": {
+    "artist": "Mike Sass",
+    "attack": 2,
+    "cardClass": "WARLOCK",
+    "collectible": true,
+    "cost": 1,
+    "countAsCopyOfDbfId": 56112,
+    "dbfId": 117061,
+    "flavor": "Putting the \"r\" in fiend.",
+    "health": 1,
+    "howToEarn": "Unlocked with Warlock class.",
+    "howToEarnGolden": "Unlocked after winning 50 games as Warlock.",
+    "id": "CORE_YOD_026",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Fiendish Servant",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "rarity": "COMMON",
+    "set": "CORE",
+    "techLevel": 1,
+    "text": "[x]<b>Deathrattle:</b>& Give this\nminion's Attack to a random\nfriendly minion.",
+    "type": "MINION"
+  },
+  "133335": {
+    "battlegroundsSkinParentId": 57110,
+    "cardClass": "NEUTRAL",
+    "dbfId": 133335,
+    "health": 30,
+    "hideStats": true,
+    "id": "TB_BaconShopBob_SKIN_CA",
+    "name": "Vereesa Windrunner",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  }
+}

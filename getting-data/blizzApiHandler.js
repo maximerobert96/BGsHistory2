@@ -158,11 +158,11 @@ async function downloadImagesFromBlizzAPIForCardId(dbfId, patchId, isGolden, hsJ
       }
       downloadImagesFromBlizzAPI(images, dbfId, patchId);
     } catch (error) {
-      // console.error(`Card ${dbfId} failed to be downloaded. ${error.message} Trying with hs-json.`);
+      console.error(`Card ${dbfId} failed to be downloaded. ${error.message} Trying with hs-json.`);
       try {
         downloadImagesOfOneCardFromHSJson(dbfId, hsJsonId, patchId)
       } catch (error) {
-        // console.error(`Still couldn't download card ${dbfId}.`)-
+        console.error(`Still couldn't download card ${dbfId}.`);
       }
       
     }

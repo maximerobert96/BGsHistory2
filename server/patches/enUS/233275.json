@@ -1,0 +1,35 @@
+{
+  "102108": {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 102109,
+    "cardClass": "NEUTRAL",
+    "cost": 5,
+    "dbfId": 102108,
+    "health": 8,
+    "id": "BG26_173",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "[BGTEMPLATE] VFX Dummy",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "type": "MINION"
+  },
+  "125688": {
+    "artist": "Thunder Fire Studio",
+    "battlegroundsSkinParentId": 57110,
+    "cardClass": "NEUTRAL",
+    "dbfId": 125688,
+    "health": 30,
+    "hideStats": true,
+    "id": "TB_BaconShopBob_SKIN_BJ",
+    "name": "Chihu Wrathion",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  }
+}

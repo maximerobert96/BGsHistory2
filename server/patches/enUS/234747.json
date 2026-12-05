@@ -1,0 +1,4578 @@
+{
+  "57946": {
+    "armor": 15,
+    "artist": "Aaron Su",
+    "battlegroundsBuddyDbfId": 77805,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 57946,
+    "health": 30,
+    "heroPowerDbfId": 57949,
+    "id": "TB_BaconShop_HERO_17",
+    "name": "Millificent Manastorm",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "MECHANICAL"
+    ],
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ]
+  },
+  "57947": {
+    "armor": 18,
+    "artist": "James Ryman",
+    "battlegroundsBuddyDbfId": 77815,
+    "cardClass": "NEUTRAL",
+    "dbfId": 57947,
+    "health": 30,
+    "heroPowerDbfId": 62243,
+    "id": "TB_BaconShop_HERO_18",
+    "name": "Patches the Pirate",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "battlegroundsHero": true,
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ]
+  },
+  "58435": {
+    "armor": 7,
+    "artist": "Alex Horley Orlandelli",
+    "battlegroundsBuddyDbfId": 77724,
+    "cardClass": "NEUTRAL",
+    "dbfId": 58435,
+    "health": 30,
+    "heroPowerDbfId": 57945,
+    "id": "TB_BaconShop_HERO_27",
+    "name": "Sindragosa",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsHero": true
+  },
+  "59203": {
+    "armor": 16,
+    "artist": "Wei Wang",
+    "battlegroundsBuddyDbfId": 77837,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 59203,
+    "health": 30,
+    "heroPowerDbfId": 59201,
+    "id": "TB_BaconShop_HERO_33",
+    "name": "The Curator",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "59807": {
+    "armor": 15,
+    "artist": "Alex Horley Orlandelli",
+    "battlegroundsBuddyDbfId": 77798,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 59807,
+    "health": 30,
+    "heroPowerDbfId": 59808,
+    "id": "TB_BaconShop_HERO_37",
+    "name": "Lord Jaraxxus",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "DEMON"
+    ],
+    "battlegroundsAssociatedRaces": [
+      "DEMON"
+    ]
+  },
+  "60367": {
+    "armor": 14,
+    "artist": "J. Axer",
+    "battlegroundsBuddyDbfId": 77835,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 60367,
+    "health": 30,
+    "heroPowerDbfId": 63162,
+    "id": "TB_BaconShop_HERO_50",
+    "name": "Tess Greymane",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "60372": {
+    "armor": 7,
+    "artist": "Arthur Bozonnet",
+    "battlegroundsBuddyDbfId": 77786,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 60372,
+    "health": 30,
+    "heroPowerDbfId": 60448,
+    "id": "TB_BaconShop_HERO_55",
+    "name": "Fungalmancer Flurgl",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "MURLOC"
+    ],
+    "battlegroundsAssociatedRaces": [
+      "MURLOC"
+    ]
+  },
+  "62230": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 62231,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 62230,
+    "health": 4,
+    "id": "BGS_078",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Monstrous Macaw",
+    "race": "BEAST",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Rally:</b> Trigger your\nleft-most <b>Deathrattle</b>\n  <i>(except this minion's)</i>.",
+    "type": "MINION",
+    "races": [
+      "BEAST"
+    ],
+    "isBattlegroundsPoolMinion": true,
+    "associatedTribes": [
+      "BEAST"
+    ]
+  },
+  "62231": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 62230,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 62231,
+    "health": 8,
+    "id": "TB_BaconUps_135",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Monstrous Macaw",
+    "race": "BEAST",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "text": "[x]<b>Rally:</b> Trigger your left-most\n<b>Deathrattle</b> twice\n<i>(except this minion's)</i>.",
+    "type": "MINION",
+    "races": [
+      "BEAST"
+    ],
+    "techLevel": 4
+  },
+  "64400": {
+    "armor": 15,
+    "artist": "Konstantin Turovec",
+    "battlegroundsBuddyDbfId": 77823,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 64400,
+    "health": 30,
+    "heroPowerDbfId": 122960,
+    "id": "TB_BaconShop_HERO_75",
+    "name": "Rakanishu",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "64475": {
+    "armor": 15,
+    "artist": "James Ryman",
+    "battlegroundsBuddyDbfId": 77780,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 64475,
+    "health": 30,
+    "heroPowerDbfId": 64476,
+    "id": "TB_BaconShop_HERO_78",
+    "name": "Chenvaala",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "ELEMENTAL"
+    ],
+    "battlegroundsAssociatedRaces": [
+      "ELEMENTAL"
+    ]
+  },
+  "64480": {
+    "armor": 14,
+    "artist": "Ivan Fomin",
+    "battlegroundsBuddyDbfId": 77829,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 64480,
+    "health": 30,
+    "heroPowerDbfId": 64481,
+    "id": "TB_BaconShop_HERO_90",
+    "name": "Silas Darkmoon",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "70173": {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 70174,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 70173,
+    "health": 7,
+    "id": "BG20_104",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Bonker",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>Rally:</b> This plays 2 <b>Blood Gems</b> on all your other minions.",
+    "type": "MINION",
+    "relatedCards": [
+      70136
+    ],
+    "associatedTribes": [
+      "QUILBOAR"
+    ],
+    "isBattlegroundsPoolMinion": true,
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "70174": {
+    "attack": 4,
+    "battlegroundsNormalDbfId": 70173,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 70174,
+    "health": 14,
+    "id": "BG20_104_G",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Bonker",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>Rally:</b> This plays 4 <b>Blood Gems</b> on all your other minions.",
+    "type": "MINION",
+    "relatedCards": [
+      70136
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "74631": {
+    "armor": 14,
+    "artist": "Zoltan Boros",
+    "battlegroundsBuddyDbfId": 77796,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 74631,
+    "health": 30,
+    "heroPowerDbfId": 104875,
+    "id": "BG20_HERO_280",
+    "name": "Kurtrus Ashfallen",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "74646": {
+    "armor": 12,
+    "artist": "BOSi Studio",
+    "battlegroundsBuddyDbfId": 77878,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 74646,
+    "health": 30,
+    "heroPowerDbfId": 77911,
+    "id": "BG20_HERO_282",
+    "name": "Tamsin Roame",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77780": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 77781,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 77780,
+    "health": 4,
+    "id": "TB_BaconShop_HERO_78_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Snow Elemental",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]The Tavern offers an extra\n<b>Frozen</b> Elemental\n whenever it is <b>Refreshed</b>.",
+    "type": "MINION",
+    "heroDbfId": "64475",
+    "associatedTribes": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ]
+  },
+  "77781": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 77780,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 77781,
+    "health": 8,
+    "id": "TB_BaconShop_HERO_78_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Snow Elemental",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]The Tavern offers 2 extra\n<b>Frozen</b> Elementals\n whenever it is <b>Refreshed</b>.",
+    "type": "MINION",
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ]
+  },
+  "77784": {
+    "attack": 0,
+    "battlegroundsPremiumDbfId": 77785,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77784,
+    "health": 3,
+    "id": "TB_BaconShop_HERO_43_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Brann's Epic Egg",
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Taunt</b>\n <b>Deathrattle:</b> Summon\nand get a random\n<b>Battlecry</b> minion.",
+    "type": "MINION",
+    "heroDbfId": "60214",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77785": {
+    "attack": 0,
+    "battlegroundsNormalDbfId": 77784,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77785,
+    "health": 6,
+    "id": "TB_BaconShop_HERO_43_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Brann's Epic Egg",
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Taunt</b>\n <b>Deathrattle:</b> Summon\nand get 2 random\n<b>Battlecry</b> minions.",
+    "type": "MINION"
+  },
+  "77807": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 77808,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 77807,
+    "elite": true,
+    "health": 4,
+    "id": "TB_BaconShop_HERO_70_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lil' K.T.",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]At the start of your turn,\nget a plain minion from\nyour lowest-Health\nopponent's warband.",
+    "type": "MINION",
+    "heroDbfId": "63319",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77808": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 77807,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 77808,
+    "elite": true,
+    "health": 8,
+    "id": "TB_BaconShop_HERO_70_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lil' K.T.",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]At the start of your turn,\nget 2 plain minions from\nyour lowest-Health\nopponent's warband.",
+    "type": "MINION"
+  },
+  "79618": {
+    "armor": 15,
+    "artist": "Alex Garner",
+    "battlegroundsBuddyDbfId": 77894,
+    "cardClass": "NEUTRAL",
+    "dbfId": 79618,
+    "health": 30,
+    "heroPowerDbfId": 79619,
+    "id": "BG22_HERO_007",
+    "name": "Queen Azshara",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "NAGA"
+    ],
+    "relatedCards": [
+      89992
+    ],
+    "battlegroundsHero": true,
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ]
+  },
+  "82110": {
+    "armor": 10,
+    "artist": "Alex Stone",
+    "battlegroundsBuddyDbfId": 77890,
+    "cardClass": "NEUTRAL",
+    "dbfId": 82110,
+    "health": 30,
+    "heroPowerDbfId": 82114,
+    "id": "BG22_HERO_305",
+    "name": "Onyxia",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsHero": true,
+    "battlegroundsAssociatedRaces": [
+      "BEAST",
+      "UNDEAD"
+    ]
+  },
+  "90403": {
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 90403,
+    "id": "BG23_HERO_303p2",
+    "name": "Detective for Hire",
+    "set": "BATTLEGROUNDS",
+    "text": "[x]Look at 2 minions.\nGuess which one your next\nopponent had last combat\nfor a Tavern Coin.",
+    "type": "HERO_POWER",
+    "heroDbfId": "84867"
+  },
+  "97186": {
+    "armor": 10,
+    "artist": "Alex Horley Orlandelli",
+    "battlegroundsBuddyDbfId": 98690,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 97186,
+    "health": 30,
+    "heroPowerDbfId": 122959,
+    "id": "TB_BaconShop_HERO_702",
+    "name": "The Jailer",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsAssociatedRaces": [
+      "UNDEAD"
+    ]
+  },
+  "97535": {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 97536,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 97535,
+    "elite": true,
+    "health": 1,
+    "id": "BG25_032",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Peggy Sturdybone",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever a card is added to\nyour hand, give another\nfriendly Pirate +2/+1.",
+    "type": "MINION",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "97536": {
+    "attack": 4,
+    "battlegroundsNormalDbfId": 97535,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 97536,
+    "elite": true,
+    "health": 2,
+    "id": "BG25_032_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Peggy Sturdybone",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever a card is added to\nyour hand, give another\nfriendly Pirate +4/+2.",
+    "type": "MINION"
+  },
+  "98588": {
+    "artist": "Vlad Botos",
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 98591,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 98588,
+    "health": 6,
+    "id": "BG26_152",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ],
+    "name": "Utility Drone",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\ngive your minions +4/+4\nfor each <b>Magnetization</b>\nthey have.",
+    "type": "MINION",
+    "associatedTribes": [
+      "MECHANICAL"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "98591": {
+    "artist": "Vlad Botos",
+    "attack": 8,
+    "battlegroundsNormalDbfId": 98588,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 98591,
+    "health": 12,
+    "id": "BG26_152_G",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ],
+    "name": "Utility Drone",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\ngive your minions +8/+8\nfor each <b>Magnetization</b>\nthey have.",
+    "type": "MINION"
+  },
+  "98713": {
+    "artist": "Kevin Sidharta",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 98718,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 98713,
+    "health": 10,
+    "id": "BG26_149",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Polarizing Beatboxer",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 7,
+    "text": "Whenever you <b>Magnetize</b> another minion, it also <b>Magnetizes</b> to this.",
+    "type": "MINION",
+    "associatedTribes": [
+      "MECHANICAL"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "98718": {
+    "artist": "Kevin Sidharta",
+    "attack": 10,
+    "battlegroundsNormalDbfId": 98713,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 98718,
+    "health": 20,
+    "id": "BG26_149_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Polarizing Beatboxer",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 7,
+    "text": "[x]Whenever you <b>Magnetize</b>\nanother minion, it also\n <b>Magnetizes</b> to this twice.",
+    "type": "MINION"
+  },
+  "98930": {
+    "artist": "Anton Zemskov & Timur Shevtsov",
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 98934,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 98930,
+    "health": 3,
+    "id": "BG26_159",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Moon-Bacon Jazzer",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]<b>Battlecry:</b> Your <b>Blood\nGems</b> give an extra\n+1 Health this game.",
+    "type": "MINION",
+    "associatedTribes": [
+      "QUILBOAR"
+    ],
+    "relatedCards": [
+      70136
+    ],
+    "isBattlegroundsPoolMinion": true,
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "98934": {
+    "artist": "Anton Zemskov & Timur Shevtsov",
+    "attack": 4,
+    "battlegroundsNormalDbfId": 98930,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 98934,
+    "health": 6,
+    "id": "BG26_159_G",
+    "mechanics": [
+      "BATTLECRY"
+    ],
+    "name": "Moon-Bacon Jazzer",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]<b>Battlecry:</b> Your <b>Blood\nGems</b> give an extra\n+2 Health this game.",
+    "type": "MINION",
+    "relatedCards": [
+      70136
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "99014": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 99015,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 99014,
+    "health": 3,
+    "id": "BG26_815",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Underhanded Dealer",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you gain Gold, gain +1/+2.",
+    "type": "MINION",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "99015": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 99014,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 99015,
+    "health": 6,
+    "id": "BG26_815_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Underhanded Dealer",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you gain Gold, gain +2/+4.",
+    "type": "MINION"
+  },
+  "101345": {
+    "armor": 8,
+    "artist": "Edgar Hidalgo",
+    "battlegroundsBuddyDbfId": 101349,
+    "cardClass": "NEUTRAL",
+    "dbfId": 101345,
+    "flavor": "I Am Murloc... but they're not in this lobby.",
+    "health": 30,
+    "heroPowerDbfId": 101346,
+    "id": "BG25_HERO_105",
+    "name": "E.T.C., Band Manager",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsHero": true
+  },
+  "103500": {
+    "armor": 17,
+    "artist": "Rafael Zanchetin",
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 103500,
+    "health": 30,
+    "heroPowerDbfId": 103501,
+    "id": "BG26_HERO_102",
+    "name": "Inge, the Iron Hymn",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "rarity": "FREE",
+    "battlegroundsBuddyDbfId": 113627
+  },
+  "103698": {
+    "artist": "Joseph Weston",
+    "attack": 10,
+    "battlegroundsPremiumDbfId": 103699,
+    "cardClass": "WARLOCK",
+    "cost": 2,
+    "dbfId": 103698,
+    "health": 10,
+    "id": "BG27_016",
+    "isBattlegroundsPoolMinion": true,
+    "name": "Champion of Sargeras",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 7,
+    "text": "[x]<b>Battlecry and Deathrattle:</b>\nMinions in the Tavern have\n+5/+5 this game.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DEMON"
+    ],
+    "mechanics": [
+      "BATTLECRY",
+      "DEATHRATTLE"
+    ]
+  },
+  "103699": {
+    "artist": "Joseph Weston",
+    "attack": 20,
+    "battlegroundsNormalDbfId": 103698,
+    "cardClass": "WARLOCK",
+    "cost": 0,
+    "dbfId": 103699,
+    "health": 20,
+    "id": "BG27_016_G",
+    "name": "Champion of Sargeras",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 7,
+    "text": "[x]<b>Battlecry and Deathrattle:</b>\nMinions in the Tavern have\n+10/+10 this game.",
+    "type": "MINION",
+    "mechanics": [
+      "BATTLECRY",
+      "DEATHRATTLE"
+    ]
+  },
+  "106512": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 106513,
+    "cardClass": "DEMONHUNTER",
+    "cost": 0,
+    "dbfId": 106512,
+    "elite": true,
+    "health": 5,
+    "id": "BG27_083",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ],
+    "name": "Slitherspear, Lord of Gains",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\ngive your other Naga +2/+1.\n<i>(Improved by each different\n     spell you've cast this turn!)</i>   ",
+    "type": "MINION",
+    "associatedTribes": [
+      "NAGA"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "106513": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 106512,
+    "cardClass": "DEMONHUNTER",
+    "cost": 0,
+    "dbfId": 106513,
+    "elite": true,
+    "health": 10,
+    "id": "BG27_083_G",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ],
+    "name": "Slitherspear, Lord of Gains",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\ngive your other Naga +4/+2.\n<i>(Improved by each different\n     spell you've cast this turn!)</i>   ",
+    "type": "MINION"
+  },
+  "108909": {
+    "artist": "Ludo Lullabi",
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 108910,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 108909,
+    "health": 1,
+    "id": "BG27_084",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "CHOOSE_ONE"
+    ],
+    "name": "Sprightly Scarab",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "referencedTags": [
+      "WINDFURY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Choose One -</b> Give a Beast\n+1/+1 and <b>Reborn</b>;\nor +4 Attack and <b>Windfury</b>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "BEAST"
+    ],
+    "relatedCards": [
+      108911
+    ]
+  },
+  "113629": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 113630,
+    "cardClass": "HUNTER",
+    "collectionText": "[x]At the end of every 2\nturns, get a plain copy of the\nleft-most card in your hand.\n<i>(End of this turn!)</i>",
+    "cost": 0,
+    "dbfId": 113629,
+    "elite": true,
+    "health": 6,
+    "id": "BG26_HERO_104_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "END_OF_TURN_TRIGGER",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Akali, Rock Rhino",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]At the end of every 2\n turns, get a plain copy of the\nleft-most card in your hand.\n<i>(2 turns left!)</i>",
+    "type": "MINION",
+    "heroDbfId": 99033,
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "artist": "Alex Horley Orlandelli"
+  },
+  "113630": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 113629,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 113630,
+    "elite": true,
+    "health": 12,
+    "id": "BG26_HERO_104_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ],
+    "name": "Akali, Rock Rhino",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "At the end of every turn, get a plain copy of the left-most card in your hand.",
+    "type": "MINION"
+  },
+  "118509": {
+    "armor": 12,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 118509,
+    "health": 30,
+    "heroPowerDbfId": 118681,
+    "id": "BG31_HERO_801",
+    "name": "Jim Raynor",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "artist": "Alex Horley Orlandelli",
+    "battlegroundsBuddyDbfId": 122369,
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ]
+  },
+  "119992": {
+    "artist": "Ivo Campelo da Silva",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 119993,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 119992,
+    "health": 3,
+    "id": "BG32_234",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Dastardly Drust",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever you get a Pirate,\ngive your minions +2/+1.\nGive Golden ones\n+4/+2 instead.",
+    "type": "MINION",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "119993": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 119992,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 119993,
+    "health": 6,
+    "id": "BG32_234_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Dastardly Drust",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever you get a Pirate,\ngive your minions +4/+2.\nGive Golden ones\n+8/+4 instead.",
+    "type": "MINION"
+  },
+  "120259": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120259,
+    "id": "BG31_HERO_801pta",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Hyperflight Rotors",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 1,
+    "text": "Give your Battlecruiser +6 Attack.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120260": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120260,
+    "id": "BG31_HERO_801ptb",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Smart Servos",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 1,
+    "text": "Give your Battlecruiser +6 Health.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120261": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120261,
+    "id": "BG31_HERO_801ptc",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Yamato Cannon",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 1,
+    "text": "[x]Give your Battlecruiser\n\"<b>Start of Combat:</b> Deal\n3 damage to the highest-\nHealth enemy minion.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120262": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120262,
+    "id": "BG31_HERO_801ptd",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Advanced Ballistics",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 1,
+    "text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +2 Attack.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "referencedTags": [
+      "BACON_RALLY"
+    ]
+  },
+  "120285": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120285,
+    "id": "BG31_HERO_801pta2",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Hyperflight Rotors",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 2,
+    "text": "Give your Battlecruiser +8 Attack.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120286": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120286,
+    "id": "BG31_HERO_801pta3",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Hyperflight Rotors",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 3,
+    "text": "Give your Battlecruiser +11 Attack.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120287": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120287,
+    "id": "BG31_HERO_801pta4",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Hyperflight Rotors",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 4,
+    "text": "Give your Battlecruiser +15 Attack.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120288": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120288,
+    "id": "BG31_HERO_801pta5",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Hyperflight Rotors",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 5,
+    "text": "Give your Battlecruiser +20 Attack.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120289": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120289,
+    "id": "BG31_HERO_801pta6",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Hyperflight Rotors",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 6,
+    "text": "Give your Battlecruiser +28 Attack.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120290": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120290,
+    "id": "BG31_HERO_801pta7",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Hyperflight Rotors",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 7,
+    "text": "Give your Battlecruiser +40 Attack.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120291": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120291,
+    "id": "BG31_HERO_801ptb2",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Smart Servos",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 2,
+    "text": "Give your Battlecruiser +8 Health.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120292": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120292,
+    "id": "BG31_HERO_801ptb3",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Smart Servos",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 3,
+    "text": "Give your Battlecruiser +11 Health.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120293": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120293,
+    "id": "BG31_HERO_801ptb4",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Smart Servos",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 4,
+    "text": "Give your Battlecruiser +15 Health.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120294": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120294,
+    "id": "BG31_HERO_801ptb5",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Smart Servos",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 5,
+    "text": "Give your Battlecruiser +20 Health.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120295": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120295,
+    "id": "BG31_HERO_801ptb6",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Smart Servos",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 6,
+    "text": "Give your Battlecruiser +28 Health.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120296": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 120296,
+    "id": "BG31_HERO_801ptb7",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Smart Servos",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 7,
+    "text": "Give your Battlecruiser +40 Health.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120297": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120297,
+    "id": "BG31_HERO_801ptc2",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Yamato Cannon",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 2,
+    "text": "[x]Give your Battlecruiser\n\"<b>Start of Combat:</b> Deal\n6 damage to the highest-\nHealth enemy minion.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120298": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120298,
+    "id": "BG31_HERO_801ptc3",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Yamato Cannon",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 3,
+    "text": "[x]Give your Battlecruiser\n\"<b>Start of Combat:</b> Deal\n9 damage to the highest-\nHealth enemy minion.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120309": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120309,
+    "id": "BG31_HERO_801ptc4",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Yamato Cannon",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 4,
+    "text": "[x]Give your Battlecruiser\n\"<b>Start of Combat:</b> Deal\n18 damage to the highest-\nHealth enemy minion.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120310": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120310,
+    "id": "BG31_HERO_801ptc5",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Yamato Cannon",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 5,
+    "text": "[x]Give your Battlecruiser\n\"<b>Start of Combat:</b> Deal\n24 damage to the highest-\nHealth enemy minion.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120311": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120311,
+    "id": "BG31_HERO_801ptc6",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Yamato Cannon",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 6,
+    "text": "[x]Give your Battlecruiser\n\"<b>Start of Combat:</b> Deal\n30 damage to the highest-\nHealth enemy minion.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120312": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120312,
+    "id": "BG31_HERO_801ptc7",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Yamato Cannon",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 7,
+    "text": "[x]Give your Battlecruiser\n\"<b>Start of Combat:</b> Deal\n40 damage to the highest-\nHealth enemy minion.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120313": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120313,
+    "id": "BG31_HERO_801ptd2",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Advanced Ballistics",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 2,
+    "text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +3 Attack.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "referencedTags": [
+      "BACON_RALLY"
+    ]
+  },
+  "120314": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120314,
+    "id": "BG31_HERO_801ptd3",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Advanced Ballistics",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 3,
+    "text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +4 Attack.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "referencedTags": [
+      "BACON_RALLY"
+    ]
+  },
+  "120315": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120315,
+    "id": "BG31_HERO_801ptd4",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Advanced Ballistics",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 4,
+    "text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +5 Attack.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "referencedTags": [
+      "BACON_RALLY"
+    ]
+  },
+  "120316": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120316,
+    "id": "BG31_HERO_801ptd5",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Advanced Ballistics",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 5,
+    "text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +6 Attack.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "referencedTags": [
+      "BACON_RALLY"
+    ]
+  },
+  "120317": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120317,
+    "id": "BG31_HERO_801ptd6",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Advanced Ballistics",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 6,
+    "text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +8 Attack.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "referencedTags": [
+      "BACON_RALLY"
+    ]
+  },
+  "120318": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120318,
+    "id": "BG31_HERO_801ptd7",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Advanced Ballistics",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 7,
+    "text": "[x]Give your Battlecruiser\n\"<b>Rally:</b> Give your other\nminions +10 Attack.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "referencedTags": [
+      "BACON_RALLY"
+    ]
+  },
+  "120320": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120320,
+    "id": "BG31_HERO_801pte3",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Caduceus Reactor",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 3,
+    "text": "[x]Give your Battlecruiser\n\"<b>Deathrattle:</b> Give your\nleft-most minion\n+4/+4.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120321": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120321,
+    "id": "BG31_HERO_801pte4",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Caduceus Reactor",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 4,
+    "text": "[x]Give your Battlecruiser\n\"<b>Deathrattle:</b> Give your\nleft-most minion\n+7/+7.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120322": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120322,
+    "id": "BG31_HERO_801pte5",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Caduceus Reactor",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 5,
+    "text": "[x]Give your Battlecruiser\n\"<b>Deathrattle:</b> Give your\nleft-most minion\n+10/+10.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120323": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120323,
+    "id": "BG31_HERO_801pte6",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Caduceus Reactor",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 6,
+    "text": "[x]Give your Battlecruiser\n\"<b>Deathrattle:</b> Give your\nleft-most minion\n+15/+15.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "120324": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120324,
+    "id": "BG31_HERO_801pte7",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Caduceus Reactor",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "UPGRADE",
+    "techLevel": 7,
+    "text": "[x]Give your Battlecruiser\n\"<b>Deathrattle:</b> Give your\nleft-most minion\n+25/+25.\"",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "122479": {
+    "artist": "Grace Liu",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 122480,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 122479,
+    "health": 3,
+    "id": "BG33_111",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Carapace Raiser",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle</b>: Get a\nHaunted Carapace.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "battlegroundsRelatedCard": 122489,
+    "isBattlegroundsPoolMinion": true
+  },
+  "122480": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 122479,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 122480,
+    "health": 6,
+    "id": "BG33_111_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Carapace Raiser",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle</b>: Get 2\nHaunted Carapaces.",
+    "type": "MINION",
+    "battlegroundsRelatedCard": 122489
+  },
+  "122564": {
+    "artist": "TOPDOG Entertainment",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 122565,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 122564,
+    "health": 5,
+    "id": "BG33_884",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bloodsnout Warlord",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever a friendly <b>Rally</b>\nminion attacks, this plays\n3 <b>Blood Gems</b> on all\nyour minions.",
+    "type": "MINION",
+    "associatedTribes": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_RALLY",
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "122565": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 122564,
+    "cardClass": "DRUID",
+    "cost": 0,
+    "dbfId": 122565,
+    "health": 10,
+    "id": "BG33_884_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bloodsnout Warlord",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever a friendly <b>Rally</b>\nminion attacks, this plays\n6 <b>Blood Gems</b> on all\nyour minions.",
+    "type": "MINION",
+    "referencedTags": [
+      "BACON_RALLY",
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "122925": {
+    "armor": 20,
+    "artist": "Max Grecke",
+    "cardClass": "NEUTRAL",
+    "dbfId": 122925,
+    "health": 30,
+    "heroPowerDbfId": 122926,
+    "id": "BG33_HERO_001",
+    "name": "Loh, the Living Legend",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsBuddyDbfId": 123075,
+    "battlegroundsAssociatedRaces": [
+      "QUILBOAR"
+    ]
+  },
+  "122959": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 122959,
+    "id": "TB_BaconShop_HP_702t",
+    "name": "Rune of Damnation",
+    "set": "BATTLEGROUNDS",
+    "text": "Destroy a friendly Undead to get a random Undead.\n<i>(Unlocks at Tier 2.)</i>",
+    "type": "HERO_POWER"
+  },
+  "122960": {
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 122960,
+    "hideCost": true,
+    "id": "TB_BaconShop_HP_085t",
+    "mechanics": [
+      "AURA",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Tavern Lighting",
+    "set": "BATTLEGROUNDS",
+    "text": "[x]Your Tavern spells give an\nextra +1/+1. At the start\nof every 4 turns, improve\nthis. <i>(4 turns left!)</i>",
+    "type": "HERO_POWER"
+  },
+  "126171": {
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 126172,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 126171,
+    "health": 8,
+    "id": "BG34_857",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Acid Rainfall",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]After you <b>Refresh</b> 5 times,\ngain the stats of the\nright-most minion in the\nTavern. <i>(5 left!)</i>",
+    "type": "MINION",
+    "associatedTribes": [
+      "ELEMENTAL"
+    ]
+  },
+  "126172": {
+    "attack": 16,
+    "battlegroundsNormalDbfId": 126171,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 126172,
+    "health": 16,
+    "id": "BG34_857_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Acid Rainfall",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]After you <b>Refresh</b> 5 times,\ngain double the stats of the\nright-most minion in the\nTavern. <i>(5 left!)</i>",
+    "type": "MINION"
+  },
+  "126238": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 127351,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "cost": 1,
+    "dbfId": 126238,
+    "health": 4,
+    "id": "BG34_Giant_002",
+    "name": "Timewarped Relaxer",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After you sell a Quilboar,\nthis plays 3 <b>Blood Gems</b> on\na random friendly minion.",
+    "type": "MINION",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ]
+  },
+  "126267": {
+    "battlegroundsRelatedCard": 57562,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 126267,
+    "id": "BG34_HeroPowerSpell_006",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Power of George",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Casts When Bought</b>\nMake 'Boon of Light'\nyour second Hero Power.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "126286": {
+    "artist": "Miki Neves",
+    "attack": 9,
+    "battlegroundsPremiumDbfId": 127330,
+    "battlegroundsTimewarpCard": 1,
+    "classes": [
+      "WARLOCK",
+      "DEMONHUNTER"
+    ],
+    "cost": 2,
+    "dbfId": 126286,
+    "health": 9,
+    "id": "BG34_Giant_008",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Seer",
+    "race": "DEMON",
+    "races": [
+      "DEMON",
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "One Tavern spell each turn costs (0). <i>(1 left!)</i>",
+    "type": "MINION"
+  },
+  "126351": {
+    "artist": "Tanamaes Leejierasaes",
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 127343,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 1,
+    "dbfId": 126351,
+    "health": 7,
+    "id": "BG34_Giant_017",
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Timewarped Scourfin",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b><b>Taunt</b>.</b> <b>Deathrattle:</b> Give a\nrandom minion in your hand\n+7/+7 and summon it for\nthis combat only.",
+    "type": "MINION"
+  },
+  "126491": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 127356,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 2,
+    "dbfId": 126491,
+    "health": 6,
+    "id": "BG34_Giant_024",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Jelly Belly",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After a friendly minion is\n<b>Reborn</b>, give your minions\n+2/+2 permanently.",
+    "type": "MINION"
+  },
+  "126513": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 127326,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "HUNTER",
+    "cost": 2,
+    "dbfId": 126513,
+    "health": 3,
+    "id": "BG34_Giant_031",
+    "mechanics": [
+      "DEATHRATTLE",
+      "REBORN",
+      "TAUNT"
+    ],
+    "name": "Timewarped Leapfrogger",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Taunt</b>, <b>Reborn</b>\n<b>Deathrattle:</b> Give a friendly\nBeast +1/+1 and\nthis <b>Deathrattle</b>.",
+    "type": "MINION"
+  },
+  "126514": {
+    "attack": 10,
+    "battlegroundsAssociatedRaces": [
+      "ELEMENTAL"
+    ],
+    "battlegroundsPremiumDbfId": 127377,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 126514,
+    "elite": true,
+    "health": 10,
+    "id": "BG34_Giant_032",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Nomi",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "After you play an Elemental, give minions in the Tavern +4/+3 this game.",
+    "type": "MINION"
+  },
+  "126516": {
+    "attack": 10,
+    "battlegroundsPremiumDbfId": 127396,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 2,
+    "dbfId": 126516,
+    "health": 6,
+    "id": "BG34_Giant_034",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Geist",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Deathrattle:</b> Your Tavern spells give an extra +2/+1 this game.",
+    "type": "MINION"
+  },
+  "126521": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 127359,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 126521,
+    "elite": true,
+    "health": 7,
+    "id": "BG34_Giant_038",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Elise",
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you <b>Refresh</b> 5 times, make the highest-Tier minion in the Tavern Golden. <i>(5 left!)</i>",
+    "type": "MINION"
+  },
+  "126524": {
+    "artist": "Kleston Marques",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 127371,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARRIOR",
+    "cost": 1,
+    "dbfId": 126524,
+    "health": 9,
+    "id": "BG34_Giant_041",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Timewarped Greenskeeper",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "BATTLECRY",
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Rally:</b> Trigger your\nright-most <b>Battlecry</b> and\n<b>Deathrattle</b>.",
+    "type": "MINION"
+  },
+  "126537": {
+    "armor": 12,
+    "artist": "Ivan Fomin",
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 126537,
+    "health": 30,
+    "heroPowerDbfId": 126538,
+    "id": "BG34_HERO_001",
+    "name": "Time Twister Chromie",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "126558": {
+    "artist": "Joseph Weston",
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 127364,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARLOCK",
+    "cost": 2,
+    "dbfId": 126558,
+    "health": 13,
+    "id": "BG34_PreMadeChamp_011",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Overfiend",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you buy a card,\ngive your Demons\n+4/+4.",
+    "type": "MINION"
+  },
+  "126568": {
+    "artist": "Todd Harris",
+    "attack": 11,
+    "battlegroundsPremiumDbfId": 127373,
+    "battlegroundsRelatedCard": 64077,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 1,
+    "dbfId": 126568,
+    "health": 9,
+    "id": "BG34_PreMadeChamp_031",
+    "mechanics": [
+      "AVENGE",
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Stormcloud",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle and Avenge (3):</b>\nGet a Tavern Tempest.",
+    "type": "MINION"
+  },
+  "126569": {
+    "artist": "Alex Horley Orlandelli",
+    "attack": 13,
+    "battlegroundsPremiumDbfId": 127379,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 1,
+    "dbfId": 126569,
+    "health": 7,
+    "id": "BG34_PreMadeChamp_038",
+    "name": "Timewarped Steamer",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "At the end of your turn, get one of each <b>Magnetic</b> Volumizer.",
+    "type": "MINION",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "126577": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 127385,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEMONHUNTER",
+    "cost": 1,
+    "dbfId": 126577,
+    "health": 14,
+    "id": "BG34_PreMadeChamp_058",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Siren",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you play a Naga, give\nall your Naga +3/+5.",
+    "type": "MINION"
+  },
+  "126754": {
+    "attack": 3,
+    "battlegroundsAssociatedRaces": [
+      "DRAGON"
+    ],
+    "battlegroundsPremiumDbfId": 127334,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 126754,
+    "health": 8,
+    "id": "BG34_Giant_064",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Whelp Smuggler",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever a friendly\nminion gains Attack,\ngive it +3 Health.",
+    "type": "MINION"
+  },
+  "126761": {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 127355,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 1,
+    "dbfId": 126761,
+    "health": 9,
+    "id": "BG34_Giant_081",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Deathswarmer",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever this takes\ndamage, your Undead have\n+1 Attack this game\n<i>(wherever they are)</i>.",
+    "type": "MINION"
+  },
+  "126762": {
+    "artist": "Vlad Botos",
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 127354,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 2,
+    "dbfId": 126762,
+    "health": 7,
+    "id": "BG34_Giant_082",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Timewarped Recycler",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Avenge (4):</b> Increase your maximum Gold by (1).",
+    "type": "MINION"
+  },
+  "126820": {
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 126821,
+    "battlegroundsRelatedCard": 126826,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 126820,
+    "health": 5,
+    "id": "BG34_173",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BACON_RALLY",
+      "DEATHRATTLE"
+    ],
+    "name": "Apexis Guardian",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]<b>Deathrattle and Rally:</b>\n<b>Magnetize</b> a random\n<b>Magnetic</b> Volumizer to\n    another friendly Mech.",
+    "type": "MINION",
+    "associatedTribes": [
+      "MECHANICAL"
+    ]
+  },
+  "126821": {
+    "attack": 14,
+    "battlegroundsNormalDbfId": 126820,
+    "battlegroundsRelatedCard": 126826,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 126821,
+    "health": 10,
+    "id": "BG34_173_G",
+    "mechanics": [
+      "BACON_RALLY",
+      "DEATHRATTLE"
+    ],
+    "name": "Apexis Guardian",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]<b>Deathrattle and Rally:</b>\n<b>Magnetize</b> a random\n<b>Magnetic</b> Volumizer to 2\n  other friendly Mechs.",
+    "type": "MINION"
+  },
+  "126974": {
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 127392,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "cost": 1,
+    "dbfId": 126974,
+    "health": 14,
+    "id": "BG34_Giant_102",
+    "mechanics": [
+      "BACON_RALLY",
+      "WINDFURY"
+    ],
+    "name": "Timewarped Bonker",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Windfury</b>\n<b>Rally:</b> This plays 2\npermanent <b>Blood Gems</b> on\n   all your other minions.",
+    "type": "MINION"
+  },
+  "127096": {
+    "artist": "Anton Zemskov & Timur Shevtsov",
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 127352,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "collectionText": "[x]Whenever this takes damage,\nyour <b>Blood Gems</b> give an\nextra +{1} Attack this game.\n<i>({0} left!)</i>",
+    "cost": 1,
+    "dbfId": 127096,
+    "health": 8,
+    "id": "BG34_Giant_069",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Piper",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever this takes damage,\nyour <b>Blood Gems</b> give an\nextra +1 Attack this game.\n<i>(3 times per combat.)</i>",
+    "type": "MINION"
+  },
+  "127109": {
+    "artist": "Slawomir Maniak",
+    "attack": 12,
+    "battlegroundsPremiumDbfId": 127110,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 127109,
+    "elite": true,
+    "health": 12,
+    "id": "BG34_320",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "The Last One Standing",
+    "race": "ALL",
+    "races": [
+      "ALL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 7,
+    "text": "<b>Rally:</b> Give a friendly minion of each type +12/+12 permanently.",
+    "type": "MINION",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "127110": {
+    "attack": 24,
+    "battlegroundsNormalDbfId": 127109,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 127110,
+    "elite": true,
+    "health": 24,
+    "id": "BG34_320_G",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "The Last One Standing",
+    "race": "ALL",
+    "races": [
+      "ALL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 7,
+    "text": "<b>Rally:</b> Give a friendly minion of each type +24/+24 permanently.",
+    "type": "MINION"
+  },
+  "127113": {
+    "attack": 16,
+    "battlegroundsPremiumDbfId": 127114,
+    "cardClass": "HUNTER",
+    "collectionText": "[x]After you summon a minion\nin combat, give it this\nminion's maximum stats.\n<i>({0} left!)</i>",
+    "cost": 0,
+    "dbfId": 127113,
+    "health": 32,
+    "id": "BG34_322",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Stalwart Kodo",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 7,
+    "text": "[x]After you summon a minion\nin combat, give it this\nminion's maximum stats.\n<i>(3 times per combat.)</i>",
+    "type": "MINION",
+    "associatedTribes": [
+      "BEAST"
+    ]
+  },
+  "127114": {
+    "attack": 32,
+    "battlegroundsNormalDbfId": 127113,
+    "cardClass": "HUNTER",
+    "collectionText": "[x]After you summon a minion\nin combat, give it double this\nminion's maximum stats.\n<i>({0} left!)</i>",
+    "cost": 0,
+    "dbfId": 127114,
+    "health": 64,
+    "id": "BG34_322_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Stalwart Kodo",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 7,
+    "text": "[x]After you summon a minion\nin combat, give it double this\nminion's maximum stats.\n<i>(3 times per combat.)</i>",
+    "type": "MINION"
+  },
+  "127127": {
+    "artist": "Kevin Sidharta",
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 127339,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 1,
+    "dbfId": 127127,
+    "health": 7,
+    "id": "BG34_Giant_068",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Timewarped Guard",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Divine Shield</b>\n<b>Rally:</b> Give a different\nfriendly minion <b>Divine\nShield</b> permanently.",
+    "type": "MINION"
+  },
+  "127128": {
+    "artist": "Tanamaes Leejierasaes",
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 127341,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 2,
+    "dbfId": 127128,
+    "health": 4,
+    "id": "BG34_Giant_071",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Bassgill",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Deathrattle:</b> Summon the\nhighest-Health minion from\nyour hand and give it <b>Divine\n     Shield</b> for this combat only.  ",
+    "type": "MINION"
+  },
+  "127133": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 127369,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARRIOR",
+    "cost": 2,
+    "dbfId": 127133,
+    "health": 6,
+    "id": "BG34_Giant_088",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Promo-Drake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Start of Combat:</b> Give\nyour minions +5/+5.\nAt the end of your turn,\nimprove this.",
+    "type": "MINION"
+  },
+  "127168": {
+    "attack": 12,
+    "battlegroundsPremiumDbfId": 127399,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 127168,
+    "elite": true,
+    "health": 12,
+    "id": "BG34_Giant_205",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Nalaa",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you cast a spell,\ngive a friendly minion\nof each type +4/+3.",
+    "type": "MINION"
+  },
+  "127225": {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 127226,
+    "cardClass": "DEMONHUNTER",
+    "cost": 0,
+    "dbfId": 127225,
+    "health": 3,
+    "id": "BG34_929",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Profound Thinker",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "referencedTags": [
+      "BACON_SPELLCRAFT_ID"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Rally:</b> Get a random\n<b>Spellcraft</b> spell. This casts\na copy of it <i>(targets this\nif possible)</i>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "NAGA"
+    ]
+  },
+  "127226": {
+    "attack": 4,
+    "battlegroundsNormalDbfId": 127225,
+    "cardClass": "DEMONHUNTER",
+    "cost": 0,
+    "dbfId": 127226,
+    "health": 6,
+    "id": "BG34_929_G",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Profound Thinker",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "referencedTags": [
+      "BACON_SPELLCRAFT_ID"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Rally:</b> Get 2 random\n<b>Spellcraft</b> spells. This casts\ncopies of them <i>(targets\nthis if possible)</i>.",
+    "type": "MINION"
+  },
+  "127229": {
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 127230,
+    "battlegroundsRelatedCard": 98916,
+    "cardClass": "DEMONHUNTER",
+    "collectionText": "[x]Whenever a friendly Naga\n attacks, this casts Deep\nBlues on it for +{1}/+{2}.\n<i>({0} left!)</i>",
+    "cost": 0,
+    "dbfId": 127229,
+    "health": 8,
+    "id": "BG34_931",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bluesy Siren",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever a friendly Naga\nattacks, this casts Deep\nBlues for +2/+3 on it.\n   <i>(3 times per combat.)</i>",
+    "type": "MINION",
+    "associatedTribes": [
+      "NAGA"
+    ]
+  },
+  "127230": {
+    "attack": 16,
+    "battlegroundsNormalDbfId": 127229,
+    "battlegroundsRelatedCard": 98916,
+    "cardClass": "DEMONHUNTER",
+    "collectionText": "[x]Whenever a friendly Naga\n attacks, this casts Deep\nBlues on it for +{1}/+{2}\ntwice. <i>({0} left!)</i>",
+    "cost": 0,
+    "dbfId": 127230,
+    "health": 16,
+    "id": "BG34_931_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Bluesy Siren",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever a friendly Naga\nattacks, this casts Deep Blues\nfor +4/+6 on it twice.\n   <i>(3 times per combat.)</i>",
+    "type": "MINION"
+  },
+  "127236": {
+    "attack": 7,
+    "battlegroundsPremiumDbfId": 127237,
+    "battlegroundsRelatedCard": 126741,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 127236,
+    "health": 4,
+    "id": "BG34_731",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Twilight Broodmother",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle:</b> Summon 2\nTwilight Hatchlings.\nGive them <b>Taunt</b>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ]
+  },
+  "127237": {
+    "attack": 14,
+    "battlegroundsNormalDbfId": 127236,
+    "battlegroundsRelatedCard": 126741,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 127237,
+    "health": 8,
+    "id": "BG34_731_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Twilight Broodmother",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle:</b> Summon 4\nTwilight Hatchlings.\nGive them <b>Taunt</b>.",
+    "type": "MINION"
+  },
+  "127238": {
+    "attack": 14,
+    "battlegroundsPremiumDbfId": 127239,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 127238,
+    "health": 5,
+    "id": "BG34_732",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Stuntdrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Avenge (3):</b> Give this minion's Attack to two different friendly minions.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ]
+  },
+  "127239": {
+    "attack": 28,
+    "battlegroundsNormalDbfId": 127238,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 127239,
+    "health": 10,
+    "id": "BG34_732_G",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Stuntdrake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Avenge (3):</b> Give this minion's Attack to two different friendly minions, twice.",
+    "type": "MINION"
+  },
+  "127246": {
+    "artist": "Greg Staples",
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 127428,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 1,
+    "dbfId": 127246,
+    "elite": true,
+    "health": 8,
+    "id": "BG34_Giant_580",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Ragnaros",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Start of Combat:</b> Deal this minion's Attack to the highest-Health enemy minion.",
+    "type": "MINION"
+  },
+  "127326": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 126513,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "HUNTER",
+    "cost": 2,
+    "dbfId": 127326,
+    "health": 6,
+    "id": "BG34_Giant_031_G",
+    "mechanics": [
+      "DEATHRATTLE",
+      "REBORN",
+      "TAUNT"
+    ],
+    "name": "Timewarped Leapfrogger",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Taunt</b>, <b>Reborn</b>\n<b>Deathrattle:</b> Give a friendly\nBeast +2/+2 and\nthis <b>Deathrattle</b>.",
+    "type": "MINION"
+  },
+  "127330": {
+    "attack": 18,
+    "battlegroundsNormalDbfId": 126286,
+    "battlegroundsTimewarpCard": 1,
+    "classes": [
+      "WARLOCK",
+      "DEMONHUNTER"
+    ],
+    "cost": 2,
+    "dbfId": 127330,
+    "health": 18,
+    "id": "BG34_Giant_008_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Seer",
+    "race": "DEMON",
+    "races": [
+      "DEMON",
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "Two Tavern spells each turn cost (0). <i>(2 left!)</i>",
+    "type": "MINION"
+  },
+  "127334": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 126754,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 127334,
+    "health": 16,
+    "id": "BG34_Giant_064_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Whelp Smuggler",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever a friendly\nminion gains Attack,\ngive it +6 Health.",
+    "type": "MINION"
+  },
+  "127336": {
+    "attack": 16,
+    "battlegroundsNormalDbfId": 126757,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 2,
+    "dbfId": 127336,
+    "health": 16,
+    "id": "BG34_Giant_067_G",
+    "name": "Timewarped Sellemental",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]At the end of your turn,\nget 2 Sellementals.",
+    "type": "MINION",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "127339": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 127127,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 1,
+    "dbfId": 127339,
+    "health": 14,
+    "id": "BG34_Giant_068_G",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Timewarped Guard",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Divine Shield</b>\n<b>Rally:</b> Give 2 different\nfriendly minions <b>Divine\nShield</b> permanently.",
+    "type": "MINION"
+  },
+  "127341": {
+    "attack": 14,
+    "battlegroundsNormalDbfId": 127128,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 2,
+    "dbfId": 127341,
+    "health": 8,
+    "id": "BG34_Giant_071_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Bassgill",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Deathrattle:</b> Summon the 2\nhighest-Health minions from\nyour hand and give them <b>Divine\n     Shield</b> for this combat only.  ",
+    "type": "MINION"
+  },
+  "127343": {
+    "attack": 14,
+    "battlegroundsNormalDbfId": 126351,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 1,
+    "dbfId": 127343,
+    "health": 14,
+    "id": "BG34_Giant_017_G",
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Timewarped Scourfin",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b><b>Taunt</b>.</b> <b>Deathrattle:</b> Give a\nrandom minion in your hand\n+14/+14 and summon it for\nthis combat only.",
+    "type": "MINION"
+  },
+  "127351": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 126238,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "cost": 1,
+    "dbfId": 127351,
+    "health": 8,
+    "id": "BG34_Giant_002_G",
+    "name": "Timewarped Relaxer",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After you sell a Quilboar,\nthis plays 6 <b>Blood Gems</b> on\na random friendly minion.",
+    "type": "MINION",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ]
+  },
+  "127352": {
+    "attack": 4,
+    "battlegroundsNormalDbfId": 127096,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "collectionText": "[x]Whenever this takes damage,\nyour <b>Blood Gems</b> give an\nextra +{1} Attack this game.\n<i>({0} left!)</i>",
+    "cost": 1,
+    "dbfId": 127352,
+    "health": 16,
+    "id": "BG34_Giant_069_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Piper",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever this takes damage,\nyour <b>Blood Gems</b> give an\nextra +2 Attack this game.\n<i>(3 times per combat.)</i>",
+    "type": "MINION"
+  },
+  "127354": {
+    "attack": 4,
+    "battlegroundsNormalDbfId": 126762,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 2,
+    "dbfId": 127354,
+    "health": 14,
+    "id": "BG34_Giant_082_G",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Timewarped Recycler",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Avenge (4):</b> Increase your maximum Gold by (2).",
+    "type": "MINION"
+  },
+  "127355": {
+    "attack": 2,
+    "battlegroundsNormalDbfId": 126761,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 1,
+    "dbfId": 127355,
+    "health": 18,
+    "id": "BG34_Giant_081_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Deathswarmer",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever this takes\ndamage, your Undead have\n+2 Attack this game\n<i>(wherever they are)</i>.",
+    "type": "MINION"
+  },
+  "127356": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 126491,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 2,
+    "dbfId": 127356,
+    "health": 12,
+    "id": "BG34_Giant_024_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Jelly Belly",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After a friendly minion is\n<b>Reborn</b>, give your minions\n+4/+4 permanently.",
+    "type": "MINION"
+  },
+  "127359": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 126521,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 127359,
+    "elite": true,
+    "health": 14,
+    "id": "BG34_Giant_038_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Elise",
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you <b>Refresh</b> 5 times, make the two highest-Tier minions in the Tavern Golden. <i>(5 left!)</i>",
+    "type": "MINION"
+  },
+  "127364": {
+    "attack": 14,
+    "battlegroundsNormalDbfId": 126558,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARLOCK",
+    "cost": 2,
+    "dbfId": 127364,
+    "health": 26,
+    "id": "BG34_PreMadeChamp_011_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Overfiend",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you buy a card,\ngive your Demons\n+8/+8.",
+    "type": "MINION"
+  },
+  "127369": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 127133,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARRIOR",
+    "cost": 2,
+    "dbfId": 127369,
+    "health": 12,
+    "id": "BG34_Giant_088_G",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Promo-Drake",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Start of Combat:</b> Give\nyour minions +10/+10.\nAt the end of your turn,\nimprove this.",
+    "type": "MINION"
+  },
+  "127371": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 126524,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARRIOR",
+    "cost": 1,
+    "dbfId": 127371,
+    "health": 18,
+    "id": "BG34_Giant_041_G",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Timewarped Greenskeeper",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "referencedTags": [
+      "BATTLECRY",
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Rally:</b> Trigger your\nright-most <b>Battlecry</b> and\n<b>Deathrattle</b> twice.",
+    "type": "MINION"
+  },
+  "127373": {
+    "attack": 22,
+    "battlegroundsNormalDbfId": 126568,
+    "battlegroundsRelatedCard": 64077,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 1,
+    "dbfId": 127373,
+    "health": 18,
+    "id": "BG34_PreMadeChamp_031_G",
+    "mechanics": [
+      "AVENGE",
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Stormcloud",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle and Avenge (3):</b>\nGet 2 Tavern Tempests.",
+    "type": "MINION"
+  },
+  "127377": {
+    "attack": 20,
+    "battlegroundsNormalDbfId": 126514,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 127377,
+    "elite": true,
+    "health": 20,
+    "id": "BG34_Giant_032_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Nomi",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "After you play an Elemental, give minions in the Tavern +8/+6 this game.",
+    "type": "MINION"
+  },
+  "127379": {
+    "attack": 26,
+    "battlegroundsNormalDbfId": 126569,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 1,
+    "dbfId": 127379,
+    "health": 14,
+    "id": "BG34_PreMadeChamp_038_G",
+    "name": "Timewarped Steamer",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "At the end of your turn, get two of each <b>Magnetic</b> Volumizer.",
+    "type": "MINION",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "127385": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 126577,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEMONHUNTER",
+    "cost": 1,
+    "dbfId": 127385,
+    "health": 28,
+    "id": "BG34_PreMadeChamp_058_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Siren",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you play a Naga, give\nall your Naga +6/+10.",
+    "type": "MINION"
+  },
+  "127392": {
+    "attack": 14,
+    "battlegroundsNormalDbfId": 126974,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "cost": 1,
+    "dbfId": 127392,
+    "health": 28,
+    "id": "BG34_Giant_102_G",
+    "mechanics": [
+      "BACON_RALLY",
+      "WINDFURY"
+    ],
+    "name": "Timewarped Bonker",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Windfury</b>\n<b>Rally:</b> This plays 4\npermanent <b>Blood Gems</b> on\n   all your other minions.",
+    "type": "MINION"
+  },
+  "127396": {
+    "attack": 20,
+    "battlegroundsNormalDbfId": 126516,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 2,
+    "dbfId": 127396,
+    "health": 12,
+    "id": "BG34_Giant_034_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Geist",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Deathrattle:</b> Your Tavern spells give an extra +4/+2 this game.",
+    "type": "MINION"
+  },
+  "127399": {
+    "attack": 24,
+    "battlegroundsNormalDbfId": 127168,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 127399,
+    "elite": true,
+    "health": 24,
+    "id": "BG34_Giant_205_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Nalaa",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you cast a spell,\ngive a friendly minion\nof each type +8/+6.",
+    "type": "MINION"
+  },
+  "127428": {
+    "artist": "Greg Staples",
+    "attack": 16,
+    "battlegroundsNormalDbfId": 127246,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 1,
+    "dbfId": 127428,
+    "elite": true,
+    "health": 16,
+    "id": "BG34_Giant_580_G",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Ragnaros",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Start of Combat:</b> Deal double this minion's Attack to the highest-Health enemy minion.",
+    "type": "MINION"
+  },
+  "127430": {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 127432,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "cost": 1,
+    "dbfId": 127430,
+    "health": 9,
+    "id": "BG34_Giant_305",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Timewarped Geomancer",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Avenge (5):</b> Get a\n<b>Blood Gem</b>. Your <b>Blood Gems</b> give an extra +1/+1 this game.",
+    "type": "MINION"
+  },
+  "127431": {
+    "artist": "Anton Zemskov & Timur Shevtsov",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 127433,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "cost": 2,
+    "dbfId": 127431,
+    "health": 3,
+    "id": "BG34_Giant_306",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Jazzer",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Deathrattle:</b> Your\n<b>Blood Gems</b> give an extra\n+2 Health this game.",
+    "type": "MINION"
+  },
+  "127432": {
+    "attack": 4,
+    "battlegroundsNormalDbfId": 127430,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "cost": 1,
+    "dbfId": 127432,
+    "health": 18,
+    "id": "BG34_Giant_305_G",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Timewarped Geomancer",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Avenge (5):</b> Get a\n<b>Blood Gem</b>. Your <b>Blood Gems</b> give an extra +2/+2 this game.",
+    "type": "MINION"
+  },
+  "127433": {
+    "artist": "Anton Zemskov & Timur Shevtsov",
+    "attack": 10,
+    "battlegroundsNormalDbfId": 127431,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DRUID",
+    "cost": 2,
+    "dbfId": 127433,
+    "health": 6,
+    "id": "BG34_Giant_306_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Jazzer",
+    "race": "QUILBOAR",
+    "races": [
+      "QUILBOAR"
+    ],
+    "referencedTags": [
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Deathrattle:</b> Your\n<b>Blood Gems</b> give an extra\n+4 Health this game.",
+    "type": "MINION"
+  },
+  "127446": {
+    "artist": "Chris Rahn",
+    "attack": 10,
+    "battlegroundsPremiumDbfId": 127566,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 2,
+    "dbfId": 127446,
+    "health": 10,
+    "id": "BG34_Giant_332",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Embalmer",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "Give a friendly Undead <b>Reborn</b>.",
+    "techLevel": 3,
+    "text": "[x]One minion you summon\neach turn gains <b>Reborn</b>.\n<i>(1 left!)</i>",
+    "type": "MINION"
+  },
+  "127490": {
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 127491,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 127490,
+    "health": 4,
+    "id": "BG34_111",
+    "mechanics": [
+      "DEATHRATTLE",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Sepulchral Sergeant",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Deathrattle:</b> Give your other\nminions +2 Health.\n<i>(Improves permanently\n   after this gains Attack!)</i>",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ]
+  },
+  "127492": {
+    "artist": "Kevin Sidharta",
+    "attack": 13,
+    "battlegroundsPremiumDbfId": 127493,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 127492,
+    "health": 12,
+    "id": "BG34_177",
+    "mechanics": [
+      "AURA"
+    ],
+    "name": "Double Demolisher",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 7,
+    "text": "Your <b><b>Magnetization</b>s</b> happen twice.",
+    "type": "MINION",
+    "associatedTribes": [
+      "MECHANICAL"
+    ]
+  },
+  "127498": {
+    "artist": "Tanamaes Leejierasaes",
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 127500,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 2,
+    "dbfId": 127498,
+    "health": 8,
+    "id": "BG34_Giant_321",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Mrrrglr",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Start of Combat:</b> Give\nadjacent Murlocs the stats\nof all the minions in\nyour hand.",
+    "type": "MINION"
+  },
+  "127500": {
+    "artist": "Tanamaes Leejierasaes",
+    "attack": 16,
+    "battlegroundsNormalDbfId": 127498,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 2,
+    "dbfId": 127500,
+    "health": 16,
+    "id": "BG34_Giant_321_G",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Mrrrglr",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Start of Combat:</b> Give\nadjacent Murlocs the stats\nof all the minions in\nyour hand twice.",
+    "type": "MINION"
+  },
+  "127515": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 127529,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARRIOR",
+    "cost": 1,
+    "dbfId": 127515,
+    "health": 6,
+    "id": "BG34_Giant_091",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Red Whelp",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Start of Combat:</b> Deal 3\ndamage to two random\nenemy minions. <i>(Improves\n       after you play a Dragon!)</i>   ",
+    "type": "MINION"
+  },
+  "127562": {
+    "artist": "Kleston Marques",
+    "attack": 10,
+    "battlegroundsPremiumDbfId": 127563,
+    "battlegroundsRelatedCard": 110406,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEMONHUNTER",
+    "cost": 2,
+    "dbfId": 127562,
+    "health": 6,
+    "id": "BG34_Giant_304",
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Timewarped Sapper",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "referencedTags": [
+      "BACON_SPELLCRAFT_ID"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Get a\nSpitescale Special.",
+    "type": "MINION"
+  },
+  "127563": {
+    "attack": 20,
+    "battlegroundsNormalDbfId": 127562,
+    "battlegroundsRelatedCard": 110406,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEMONHUNTER",
+    "cost": 2,
+    "dbfId": 127563,
+    "health": 12,
+    "id": "BG34_Giant_304_G",
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Timewarped Sapper",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "referencedTags": [
+      "BACON_SPELLCRAFT_ID"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Taunt</b>\n<b>Deathrattle:</b> Get 2\nSpitescale Specials.",
+    "type": "MINION"
+  },
+  "127566": {
+    "artist": "Chris Rahn",
+    "attack": 20,
+    "battlegroundsNormalDbfId": 127446,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 2,
+    "dbfId": 127566,
+    "health": 20,
+    "id": "BG34_Giant_332_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Embalmer",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "Give a friendly Undead <b>Reborn</b>.",
+    "techLevel": 3,
+    "text": "[x]Two minions you summon\neach turn gain <b>Reborn</b>.\n<i>(2 left!)</i>",
+    "type": "MINION"
+  },
+  "127567": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 127577,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARLOCK",
+    "cost": 2,
+    "dbfId": 127567,
+    "health": 2,
+    "id": "BG34_Giant_311",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Shivarra",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever a minion is\nconsumed, this gains\nits stats.",
+    "type": "MINION"
+  },
+  "127568": {
+    "attack": 12,
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ],
+    "battlegroundsPremiumDbfId": 127569,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 127568,
+    "elite": true,
+    "health": 8,
+    "id": "BG34_Giant_328",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Tide Razor",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Deathrattle:</b> Summon and get 4 random Pirates.",
+    "type": "MINION"
+  },
+  "127569": {
+    "attack": 24,
+    "battlegroundsNormalDbfId": 127568,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 127569,
+    "elite": true,
+    "health": 16,
+    "id": "BG34_Giant_328_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Timewarped Tide Razor",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Deathrattle:</b> Summon and get 8 random Pirates.",
+    "type": "MINION"
+  },
+  "127577": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 127567,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARLOCK",
+    "cost": 2,
+    "dbfId": 127577,
+    "health": 4,
+    "id": "BG34_Giant_311_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Shivarra",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever a minion is\nconsumed, this gains\ndouble its stats.",
+    "type": "MINION"
+  },
+  "127647": {
+    "artist": "Todd Harris",
+    "attack": 8,
+    "battlegroundsPremiumDbfId": 127712,
+    "battlegroundsRelatedCard": 117670,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 2,
+    "dbfId": 127647,
+    "health": 8,
+    "id": "BG34_PreMadeChamp_032",
+    "name": "Timewarped Substrate",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]At the end of your turn,\nget a Temperature Shift.",
+    "type": "MINION",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "127696": {
+    "armor": 12,
+    "artist": "Zoltan Boros",
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 127696,
+    "health": 30,
+    "heroPowerDbfId": 127697,
+    "id": "BG34_HERO_000",
+    "name": "Murozond, Unbounded",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "127712": {
+    "attack": 16,
+    "battlegroundsNormalDbfId": 127647,
+    "battlegroundsRelatedCard": 117670,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 2,
+    "dbfId": 127712,
+    "health": 16,
+    "id": "BG34_PreMadeChamp_032_G",
+    "name": "Timewarped Substrate",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]At the end of your turn,\nget 2 Temperature Shifts.",
+    "type": "MINION",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "127723": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 127724,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARLOCK",
+    "cost": 1,
+    "dbfId": 127723,
+    "elite": true,
+    "health": 7,
+    "id": "BG34_Giant_584",
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Timewarped Kil'rek",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Taunt</b>\n<b>Deathrattle:</b> Get a\nrandom Demon.",
+    "type": "MINION"
+  },
+  "127724": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 127723,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARLOCK",
+    "cost": 1,
+    "dbfId": 127724,
+    "elite": true,
+    "health": 14,
+    "id": "BG34_Giant_584_G",
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Timewarped Kil'rek",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Taunt</b>\n<b>Deathrattle:</b> Get 2\nrandom Demons.",
+    "type": "MINION"
+  },
+  "127727": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 127728,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 2,
+    "dbfId": 127727,
+    "health": 5,
+    "id": "BG34_Giant_586",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Snow Elemental",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]The Tavern offers an extra\n<b>Frozen</b> Elemental\n whenever it is <b>Refreshed</b>.",
+    "type": "MINION"
+  },
+  "127728": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 127727,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 2,
+    "dbfId": 127728,
+    "health": 10,
+    "id": "BG34_Giant_586_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Snow Elemental",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]The Tavern offers 2 extra\n<b>Frozen</b> Elementals\n whenever it is <b>Refreshed</b>.",
+    "type": "MINION"
+  },
+  "127739": {
+    "artist": "Kevin Sidharta",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 127741,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 2,
+    "dbfId": 127739,
+    "health": 8,
+    "id": "BG34_Giant_120",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Interpreter",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you play or\n<b>Magnetize</b> a Mech, give\nyour Mechs +3/+3.",
+    "type": "MINION"
+  },
+  "127741": {
+    "artist": "Kevin Sidharta",
+    "attack": 12,
+    "battlegroundsNormalDbfId": 127739,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 2,
+    "dbfId": 127741,
+    "health": 16,
+    "id": "BG34_Giant_120_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Interpreter",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you play or\n<b>Magnetize</b> a Mech, give\nyour Mechs +6/+6.",
+    "type": "MINION"
+  },
+  "127761": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 127762,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 2,
+    "dbfId": 127761,
+    "health": 6,
+    "id": "BG34_Giant_591",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Acolyte",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "At the start of your turn, spin the Wheel of\nYogg-Saron.",
+    "type": "MINION"
+  },
+  "127762": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 127761,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 2,
+    "dbfId": 127762,
+    "health": 12,
+    "id": "BG34_Giant_591_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Acolyte",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]At the start of your turn, spin\nthe Wheel of Yogg-Saron\nand double its effect.",
+    "type": "MINION"
+  },
+  "127776": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 127777,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 1,
+    "dbfId": 127776,
+    "health": 7,
+    "id": "BG34_Giant_598",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Timewarped Mothership",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Avenge (5):</b> Get a random Protoss minion.",
+    "type": "MINION"
+  },
+  "127777": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 127776,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 1,
+    "dbfId": 127777,
+    "health": 14,
+    "id": "BG34_Giant_598_G",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Timewarped Mothership",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Avenge (5):</b> Get 2 random Protoss minions.",
+    "type": "MINION"
+  },
+  "127799": {
+    "attack": 12,
+    "battlegroundsPremiumDbfId": 127803,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 1,
+    "dbfId": 127799,
+    "elite": true,
+    "health": 5,
+    "id": "BG34_Giant_318",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Murk-Eye",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "At the end of your turn, trigger all friendly <b>Battlecries</b>.",
+    "type": "MINION"
+  },
+  "127801": {
+    "artist": "Ira Fidler",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 127804,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 1,
+    "dbfId": 127801,
+    "health": 6,
+    "id": "BG34_Giant_320",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Mystic",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you sell 3 Murlocs,\nyour Tavern spells give an\nextra +1/+1 this game.\n<i>(3 left!)</i>",
+    "type": "MINION"
+  },
+  "127803": {
+    "attack": 24,
+    "battlegroundsNormalDbfId": 127799,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 1,
+    "dbfId": 127803,
+    "elite": true,
+    "health": 10,
+    "id": "BG34_Giant_318_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Murk-Eye",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "At the end of your turn, trigger all friendly <b>Battlecries</b> twice.",
+    "type": "MINION"
+  },
+  "127804": {
+    "artist": "Ira Fidler",
+    "attack": 12,
+    "battlegroundsNormalDbfId": 127801,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "SHAMAN",
+    "cost": 1,
+    "dbfId": 127804,
+    "health": 12,
+    "id": "BG34_Giant_320_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Mystic",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you sell 3 Murlocs,\nyour Tavern spells give an\nextra +2/+2 this game.\n<i>(3 left!)</i>",
+    "type": "MINION"
+  },
+  "127948": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 127949,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 127948,
+    "health": 4,
+    "id": "BG34_Giant_604",
+    "name": "Timewarped Tipper",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]If you have any unspent Gold\nat the end of your turn,\nincrease your maximum\nGold by 1.",
+    "type": "MINION",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "127949": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 127948,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 127949,
+    "health": 8,
+    "id": "BG34_Giant_604_G",
+    "name": "Timewarped Tipper",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]If you have any unspent Gold\nat the end of your turn,\nincrease your maximum\nGold by 2.",
+    "type": "MINION",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "127965": {
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 127965,
+    "id": "BG34_Treasure_606",
+    "isBattlegroundsPoolSpell": false,
+    "name": "Timewarped Big Winner!",
+    "referencedTags": [
+      "DISCOVER"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Discover</b> a Tier 3 Darkmoon Prize.\nRepeat at the start of every three turns.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "127974": {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 127975,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "HUNTER",
+    "cost": 1,
+    "dbfId": 127974,
+    "health": 10,
+    "id": "BG34_PreMadeChamp_090",
+    "name": "Timewarped Clefthoof",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]At the end of your turn,\ngive your Beasts +2/+2\nand deal 1 damage to\nthem, three times.",
+    "type": "MINION",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "127975": {
+    "attack": 2,
+    "battlegroundsNormalDbfId": 127974,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "HUNTER",
+    "cost": 1,
+    "dbfId": 127975,
+    "health": 20,
+    "id": "BG34_PreMadeChamp_090_G",
+    "name": "Timewarped Clefthoof",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]At the end of your turn,\ngive your Beasts +2/+2\nand deal 1 damage to\nthem, six times.",
+    "type": "MINION",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "128003": {
+    "artist": "Valeria Styajkina",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 128005,
+    "battlegroundsRelatedCard": 105276,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARLOCK",
+    "cost": 1,
+    "dbfId": 128003,
+    "health": 5,
+    "id": "BG34_Giant_360",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER",
+      "TAUNT"
+    ],
+    "name": "Timewarped Shadowdancer",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Taunt</b>\nAt the end of your turn, cast\nStaff of Enrichment.",
+    "type": "MINION"
+  },
+  "128005": {
+    "artist": "Valeria Styajkina",
+    "attack": 12,
+    "battlegroundsNormalDbfId": 128003,
+    "battlegroundsRelatedCard": 105276,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "WARLOCK",
+    "cost": 1,
+    "dbfId": 128005,
+    "health": 10,
+    "id": "BG34_Giant_360_G",
+    "mechanics": [
+      "END_OF_TURN_TRIGGER",
+      "TAUNT"
+    ],
+    "name": "Timewarped Shadowdancer",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]<b>Taunt</b>\nAt the end of your turn, cast\n  Staff of Enrichment twice.",
+    "type": "MINION"
+  },
+  "128006": {
+    "artist": "Lea Faske",
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 128009,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 1,
+    "dbfId": 128006,
+    "health": 7,
+    "id": "BG34_Giant_361",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Upstart",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After the Tavern is\n<b>Refreshed</b>, double the\nHealth of its right-most\nminion.",
+    "type": "MINION"
+  },
+  "128009": {
+    "artist": "Lea Faske",
+    "attack": 8,
+    "battlegroundsNormalDbfId": 128006,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "MAGE",
+    "cost": 1,
+    "dbfId": 128009,
+    "health": 14,
+    "id": "BG34_Giant_361_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Upstart",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After the Tavern is\n<b>Refreshed</b>, double the stats\n  of its right-most minion.",
+    "type": "MINION"
+  },
+  "128050": {
+    "attack": 18,
+    "battlegroundsNormalDbfId": 128049,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 2,
+    "dbfId": 128050,
+    "elite": true,
+    "health": 18,
+    "id": "BG34_Giant_610_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Electron",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "referencedTags": [
+      "MAGNETIC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you cast 2 Tavern\nspells, <b>Magnetize</b> a 4/4\nSatellite to all your Mechs\ntwice. <i>(2 left!)</i>",
+    "type": "MINION"
+  },
+  "128086": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 128087,
+    "classes": [
+      "DEATHKNIGHT",
+      "ROGUE"
+    ],
+    "cost": 0,
+    "dbfId": 128086,
+    "health": 4,
+    "id": "BG34_521",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Plankwalker",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]Whenever you cast a Tavern\nspell, give three random\nfriendly minions +2/+1.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD",
+      "PIRATE"
+    ]
+  },
+  "128087": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 128086,
+    "classes": [
+      "DEATHKNIGHT",
+      "ROGUE"
+    ],
+    "cost": 0,
+    "dbfId": 128087,
+    "health": 8,
+    "id": "BG34_521_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Plankwalker",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]Whenever you cast a Tavern\nspell, give three random\nfriendly minions +4/+2.",
+    "type": "MINION"
+  },
+  "128172": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 128173,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 2,
+    "dbfId": 128172,
+    "health": 12,
+    "id": "BG34_Giant_656",
+    "mechanics": [
+      "DIVINE_SHIELD",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Grease Bot",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Divine Shield</b>. After a friendly\nminion loses <b>Divine Shield</b>,\ngive your minions +2/+2\npermanently.",
+    "type": "MINION"
+  },
+  "128173": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 128172,
+    "battlegroundsTimewarpCard": 1,
+    "cardClass": "PALADIN",
+    "cost": 2,
+    "dbfId": 128173,
+    "health": 24,
+    "id": "BG34_Giant_656_G",
+    "mechanics": [
+      "DIVINE_SHIELD",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Grease Bot",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Divine Shield</b>. After a friendly\nminion loses <b>Divine Shield</b>,\ngive your minions +4/+4\npermanently.",
+    "type": "MINION"
+  },
+  "128175": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 128176,
+    "battlegroundsTimewarpCard": 1,
+    "classes": [
+      "DEATHKNIGHT",
+      "HUNTER"
+    ],
+    "cost": 2,
+    "dbfId": 128175,
+    "health": 12,
+    "id": "BG34_Giant_654",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Deadstomper",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you summon a minion,\ngive your minions\n+4 Attack permanently.",
+    "type": "MINION"
+  },
+  "128176": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 128175,
+    "battlegroundsTimewarpCard": 1,
+    "classes": [
+      "DEATHKNIGHT",
+      "HUNTER"
+    ],
+    "cost": 2,
+    "dbfId": 128176,
+    "health": 24,
+    "id": "BG34_Giant_654_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Timewarped Deadstomper",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After you summon a minion,\ngive your minions\n+8 Attack permanently.",
+    "type": "MINION"
+  }
+}

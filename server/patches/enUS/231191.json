@@ -1,0 +1,2093 @@
+{
+  "57893": {
+    "armor": 15,
+    "artist": "Steve Ellis",
+    "battlegroundsBuddyDbfId": 77843,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 57893,
+    "health": 30,
+    "heroPowerDbfId": 63127,
+    "id": "TB_BaconShop_HERO_12",
+    "name": "The Rat King",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "57924": {
+    "armor": 14,
+    "artist": "L. Lullabi & K. Turovec",
+    "battlegroundsBuddyDbfId": 77629,
+    "cardClass": "NEUTRAL",
+    "dbfId": 57924,
+    "health": 30,
+    "heroPowerDbfId": 59863,
+    "id": "TB_BaconShop_HERO_14",
+    "name": "Queen Wagtoggle",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsHero": true
+  },
+  "57947": {
+    "armor": 17,
+    "artist": "James Ryman",
+    "battlegroundsBuddyDbfId": 77815,
+    "cardClass": "NEUTRAL",
+    "dbfId": 57947,
+    "health": 30,
+    "heroPowerDbfId": 62243,
+    "id": "TB_BaconShop_HERO_18",
+    "name": "Patches the Pirate",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "battlegroundsHero": true,
+    "battlegroundsAssociatedRaces": [
+      "PIRATE"
+    ]
+  },
+  "58435": {
+    "armor": 10,
+    "artist": "Alex Horley Orlandelli",
+    "battlegroundsBuddyDbfId": 77724,
+    "cardClass": "NEUTRAL",
+    "dbfId": 58435,
+    "health": 30,
+    "heroPowerDbfId": 57945,
+    "id": "TB_BaconShop_HERO_27",
+    "name": "Sindragosa",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsHero": true
+  },
+  "59805": {
+    "armor": 12,
+    "artist": "Tooth",
+    "battlegroundsBuddyDbfId": 77853,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 59805,
+    "health": 30,
+    "heroPowerDbfId": 122958,
+    "id": "TB_BaconShop_HERO_35",
+    "name": "Yogg-Saron, Hope's End",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "59955": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 59956,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 59955,
+    "elite": true,
+    "health": 6,
+    "id": "BGS_018",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Goldrinn, the Great Wolf",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>Deathrattle:</b> For the rest of this combat, your Beasts have +6/+6.",
+    "type": "MINION",
+    "associatedTribes": [
+      "BEAST"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "59956": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 59955,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 59956,
+    "elite": true,
+    "health": 12,
+    "id": "TB_BaconUps_085",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Goldrinn, the Great Wolf",
+    "race": "BEAST",
+    "rarity": "LEGENDARY",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "<b>Deathrattle:</b> For the rest of this combat, your Beasts have +12/+12.",
+    "type": "MINION",
+    "races": [
+      "BEAST"
+    ]
+  },
+  "60212": {
+    "armor": 14,
+    "artist": "Eric Braddock",
+    "battlegroundsBuddyDbfId": 77825,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 60212,
+    "health": 30,
+    "heroPowerDbfId": 60216,
+    "id": "TB_BaconShop_HERO_41",
+    "name": "Reno Jackson",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "60214": {
+    "armor": 18,
+    "artist": "L. Lullabi & K. Turovec",
+    "battlegroundsBuddyDbfId": 77784,
+    "cardClass": "NEUTRAL",
+    "dbfId": 60214,
+    "health": 30,
+    "heroPowerDbfId": 60218,
+    "id": "TB_BaconShop_HERO_43",
+    "name": "Dinotamer Brann",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsHero": true
+  },
+  "60372": {
+    "armor": 15,
+    "artist": "Arthur Bozonnet",
+    "battlegroundsBuddyDbfId": 77786,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 60372,
+    "health": 30,
+    "heroPowerDbfId": 60448,
+    "id": "TB_BaconShop_HERO_55",
+    "name": "Fungalmancer Flurgl",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "MURLOC"
+    ],
+    "battlegroundsAssociatedRaces": [
+      "MURLOC"
+    ]
+  },
+  "71454": {
+    "armor": 18,
+    "artist": "Glenn Rane",
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 71454,
+    "health": 30,
+    "heroPowerDbfId": 71455,
+    "id": "BG20_HERO_102",
+    "name": "Overlord Saurfang",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsBuddyDbfId": 77813,
+    "battlegroundsAssociatedRaces": [
+      "DEMON",
+      "MECHANICAL",
+      "ELEMENTAL"
+    ]
+  },
+  "77479": {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 77538,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77479,
+    "health": 2,
+    "id": "TB_BaconShop_HERO_01_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "SI:7 Scout",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "After you buy a card, gain +2/+2.",
+    "type": "MINION",
+    "heroDbfId": "57633",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77495": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 77543,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77495,
+    "elite": true,
+    "health": 4,
+    "id": "TB_BaconShop_HERO_15_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Karl the Lost",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "After you use your Hero Power, give your <b>Divine Shield</b> minions +2 Attack.",
+    "type": "MINION",
+    "bannedFromFoaF": true,
+    "heroDbfId": "57929",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77502": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 77545,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77502,
+    "health": 9,
+    "id": "TB_BaconShop_HERO_95_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Wandering Treant",
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]Whenever a friendly <b>Taunt</b>\nminion is attacked, give\nyour minions +1/+1\npermanently.",
+    "type": "MINION",
+    "heroDbfId": "67553",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77510": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 77546,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 77510,
+    "health": 5,
+    "id": "TB_BaconShop_HERO_25_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Unearthed Underling",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "Whenever your hero takes damage, rewind it and gain stats equal to that amount.",
+    "type": "MINION",
+    "bannedFromFoaF": true,
+    "heroDbfId": "58044",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77538": {
+    "attack": 4,
+    "battlegroundsNormalDbfId": 77479,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77538,
+    "health": 4,
+    "id": "TB_BaconShop_HERO_01_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "SI:7 Scout",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "After you buy a card, gain +4/+4.",
+    "type": "MINION"
+  },
+  "77543": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 77495,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77543,
+    "elite": true,
+    "health": 8,
+    "id": "TB_BaconShop_HERO_15_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Karl the Lost",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "After you use your Hero Power, give your <b>Divine Shield</b> minions +4 Attack.",
+    "type": "MINION"
+  },
+  "77545": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 77502,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77545,
+    "health": 18,
+    "id": "TB_BaconShop_HERO_95_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Wandering Treant",
+    "referencedTags": [
+      "TAUNT"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]Whenever a friendly <b>Taunt</b>\nminion is attacked, give\nyour minions +2/+2\npermanently.",
+    "type": "MINION"
+  },
+  "77546": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 77510,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 77546,
+    "health": 10,
+    "id": "TB_BaconShop_HERO_25_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Unearthed Underling",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "[x]Whenever your hero takes\ndamage, rewind it and gain\nstats equal to double\nthat amount.",
+    "type": "MINION"
+  },
+  "77723": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 77802,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77723,
+    "health": 6,
+    "id": "TB_BaconShop_HERO_58_Buddy",
+    "isBattlegroundsBuddy": true,
+    "name": "Nexus Lord",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "'Arcane Alteration' replaces with a card from one Tier higher.",
+    "type": "MINION",
+    "bannedFromFoaF": true,
+    "heroDbfId": "61490",
+    "mechanics": [
+      "AURA"
+    ],
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77780": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 77781,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 77780,
+    "health": 4,
+    "id": "TB_BaconShop_HERO_78_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Snow Elemental",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]The Tavern offers an extra\n<b>Frozen</b> Elemental\n whenever it is <b>Refreshed</b>.",
+    "type": "MINION",
+    "heroDbfId": "64475",
+    "associatedTribes": [
+      "ELEMENTAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ]
+  },
+  "77781": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 77780,
+    "cardClass": "MAGE",
+    "cost": 0,
+    "dbfId": 77781,
+    "health": 8,
+    "id": "TB_BaconShop_HERO_78_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Snow Elemental",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]The Tavern offers 2 extra\n<b>Frozen</b> Elementals\n whenever it is <b>Refreshed</b>.",
+    "type": "MINION",
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ]
+  },
+  "77798": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 77799,
+    "cardClass": "WARLOCK",
+    "cost": 0,
+    "dbfId": 77798,
+    "elite": true,
+    "health": 6,
+    "id": "TB_BaconShop_HERO_37_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Kil'rek",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Taunt</b>\n<b>Deathrattle:</b> Get a\nrandom Demon.",
+    "type": "MINION",
+    "heroDbfId": "59807",
+    "associatedTribes": [
+      "DEMON"
+    ]
+  },
+  "77799": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 77798,
+    "cardClass": "WARLOCK",
+    "cost": 0,
+    "dbfId": 77799,
+    "elite": true,
+    "health": 12,
+    "id": "TB_BaconShop_HERO_37_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE",
+      "TAUNT"
+    ],
+    "name": "Kil'rek",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Taunt</b>\n<b>Deathrattle:</b> Get 2\nrandom Demons.",
+    "type": "MINION"
+  },
+  "77802": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 77723,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77802,
+    "health": 12,
+    "id": "TB_BaconShop_HERO_58_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "name": "Nexus Lord",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "'Arcane Alteration' replaces with a card from two Tiers higher.",
+    "type": "MINION",
+    "mechanics": [
+      "AURA"
+    ]
+  },
+  "77805": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 77806,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77805,
+    "health": 4,
+    "id": "TB_BaconShop_HERO_17_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Elementium Squirrel Bomb",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Deathrattle:</b> Deal 4 damage\nto a random enemy minion\nfor each of your Mechs that\ndied this combat.",
+    "type": "MINION",
+    "heroDbfId": "57946",
+    "associatedTribes": [
+      "MECHANICAL"
+    ],
+    "classes": [
+      "HUNTER",
+      "PALADIN"
+    ]
+  },
+  "77806": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 77805,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77806,
+    "health": 8,
+    "id": "TB_BaconShop_HERO_17_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Elementium Squirrel Bomb",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Deathrattle:</b> Deal 8 damage\nto a random enemy minion\nfor each of your Mechs that\ndied this combat.",
+    "type": "MINION",
+    "classes": [
+      "HUNTER",
+      "PALADIN"
+    ]
+  },
+  "77835": {
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 77836,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77835,
+    "health": 3,
+    "id": "TB_BaconShop_HERO_50_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Hunter of Old",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "At the start of your turn,\nget your last opponent's <b>Buddy</b>.",
+    "type": "MINION",
+    "heroDbfId": "60367",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77836": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 77835,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77836,
+    "health": 6,
+    "id": "TB_BaconShop_HERO_50_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Hunter of Old",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "At the start of your turn,\nget 2 of your last opponent's <b>Buddy</b>.",
+    "type": "MINION"
+  },
+  "77851": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 77852,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 77851,
+    "health": 4,
+    "id": "BG20_HERO_101_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Baby Elekk",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "Whenever you play a minion with less Attack than this, give it +1/+1 and improve this.",
+    "type": "MINION",
+    "heroDbfId": "70956",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77852": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 77851,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 77852,
+    "health": 8,
+    "id": "BG20_HERO_101_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Baby Elekk",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "Whenever you play a minion with less Attack than this, give it +2/+2 and improve this.",
+    "type": "MINION"
+  },
+  "77857": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 77858,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77857,
+    "elite": true,
+    "health": 6,
+    "id": "TB_BaconShop_HERO_92_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Baby Y'Shaarj",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you summon a minion of your Tier, give your minions +1/+1.",
+    "type": "MINION",
+    "heroDbfId": "66196",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77858": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 77857,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77858,
+    "elite": true,
+    "health": 12,
+    "id": "TB_BaconShop_HERO_92_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Baby Y'Shaarj",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you summon a minion of your Tier, give your minions +2/+2.",
+    "type": "MINION"
+  },
+  "77874": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 77875,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 77874,
+    "health": 4,
+    "id": "BG21_HERO_030_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Piloted Whirl-O-Tron",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "Copy <b>Deathrattles</b>.",
+    "techLevel": 4,
+    "text": "[x]<b>Start of Combat:</b> Copy your\ntwo left-most <b>Deathrattles</b>\n<i>(except Piloted\nWhirl-O-Tron)</i>.",
+    "type": "MINION",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "heroDbfId": "76521",
+    "bannedFromFoaF": true,
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77875": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 77874,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 77875,
+    "health": 8,
+    "id": "BG21_HERO_030_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Piloted Whirl-O-Tron",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "targetingArrowText": "Copy <b>Deathrattles</b> twice.",
+    "techLevel": 4,
+    "text": "[x]<b>Start of Combat:</b> Copy your\ntwo left-most <b>Deathrattles</b>\ntwice <i>(except Piloted\nWhirl-O-Tron)</i>.",
+    "type": "MINION",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ]
+  },
+  "77876": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 77877,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 77876,
+    "elite": true,
+    "health": 2,
+    "id": "BG20_HERO_100_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Icesnarl the Mighty",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After a friendly minion\nkills an enemy, gain\n+3 Health permanently.",
+    "type": "MINION",
+    "heroDbfId": "70838",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77877": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 77876,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 77877,
+    "elite": true,
+    "health": 4,
+    "id": "BG20_HERO_100_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Icesnarl the Mighty",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After a friendly minion\nkills an enemy, gain\n+6 Health permanently.",
+    "type": "MINION"
+  },
+  "77880": {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 77881,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 77880,
+    "elite": true,
+    "health": 3,
+    "id": "BG22_HERO_000_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Crabby",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you remove a minion with 'Lock and Load,' get a plain copy of it.",
+    "type": "MINION",
+    "bannedFromFoaF": true,
+    "heroDbfId": "77987",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "77881": {
+    "attack": 4,
+    "battlegroundsNormalDbfId": 77880,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 77881,
+    "elite": true,
+    "health": 6,
+    "id": "BG22_HERO_000_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Crabby",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you remove a minion with 'Lock and Load,' get 2 plain copies of it.",
+    "type": "MINION"
+  },
+  "77882": {
+    "artist": "Hideaki Takamura",
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 77883,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77882,
+    "health": 2,
+    "id": "BG22_HERO_001_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Spirit Raptor",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "[x]After you call upon a new\nElement, this remembers it.\n<b>Deathrattle:</b> Call upon\nthose Elements.",
+    "type": "MINION",
+    "bannedFromFoaF": true,
+    "heroDbfId": "79719",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "classes": [
+      "DEATHKNIGHT",
+      "HUNTER"
+    ]
+  },
+  "77883": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 77882,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 77883,
+    "health": 4,
+    "id": "BG22_HERO_001_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Spirit Raptor",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD",
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "[x]After you call upon a new\nElement, this remembers it.\n<b>Deathrattle:</b> Call upon those\nElements twice.",
+    "type": "MINION",
+    "classes": [
+      "DEATHKNIGHT",
+      "HUNTER"
+    ]
+  },
+  "79618": {
+    "armor": 14,
+    "artist": "Alex Garner",
+    "battlegroundsBuddyDbfId": 77894,
+    "cardClass": "NEUTRAL",
+    "dbfId": 79618,
+    "health": 30,
+    "heroPowerDbfId": 79619,
+    "id": "BG22_HERO_007",
+    "name": "Queen Azshara",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "NAGA"
+    ],
+    "relatedCards": [
+      89992
+    ],
+    "battlegroundsHero": true,
+    "battlegroundsAssociatedRaces": [
+      "NAGA"
+    ]
+  },
+  "80247": {
+    "armor": 17,
+    "artist": "A.J. Nazzaro",
+    "battlegroundsBuddyDbfId": 77886,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 80247,
+    "health": 30,
+    "heroPowerDbfId": 80248,
+    "id": "BG22_HERO_003",
+    "name": "Vanndar Stormpike",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "81569": {
+    "armor": 14,
+    "artist": "Anton Zemskov",
+    "battlegroundsBuddyDbfId": 82604,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 81569,
+    "health": 30,
+    "heroPowerDbfId": 81570,
+    "id": "BG22_HERO_201",
+    "name": "Ambassador Faelin",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "82600": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 82603,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 82600,
+    "health": 6,
+    "id": "BG22_HERO_200_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Sub Scrubber",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you play a Mech,\ngain +3/+3.",
+    "type": "MINION",
+    "heroDbfId": "80832",
+    "associatedTribes": [
+      "MECHANICAL"
+    ]
+  },
+  "82603": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 82600,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 82603,
+    "health": 12,
+    "id": "BG22_HERO_200_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Sub Scrubber",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "After you play a Mech,\ngain +6/+6.",
+    "type": "MINION"
+  },
+  "87084": {
+    "attack": 9,
+    "battlegroundsPremiumDbfId": 87086,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 87084,
+    "elite": true,
+    "health": 6,
+    "id": "BG22_403",
+    "mechanics": [
+      "TRIGGER_VISUAL",
+      "END_OF_TURN"
+    ],
+    "name": "Young Murk-Eye",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\ntrigger the <b>Battlecry</b> of\nan adjacent minion.",
+    "type": "MINION",
+    "associatedTribes": [
+      "MURLOC"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "87086": {
+    "attack": 18,
+    "battlegroundsNormalDbfId": 87084,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 87086,
+    "elite": true,
+    "health": 12,
+    "id": "BG22_403_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Young Murk-Eye",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "referencedTags": [
+      "BATTLECRY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\ntrigger the <b>Battlecries</b> of\nadjacent minions.",
+    "type": "MINION"
+  },
+  "95261": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 95262,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 95261,
+    "health": 1,
+    "id": "BG25_008",
+    "mechanics": [
+      "AURA",
+      "InvisibleDeathrattle"
+    ],
+    "name": "Eternal Knight",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]Has +3/+1 for each friendly\nEternal Knight that died this\n  game <i>(wherever this is)</i>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "95262": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 95261,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 95262,
+    "health": 2,
+    "id": "BG25_008_G",
+    "mechanics": [
+      "AURA",
+      "InvisibleDeathrattle"
+    ],
+    "name": "Eternal Knight",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]Has +6/+2 for each friendly\nEternal Knight that died this\n  game <i>(wherever this is)</i>.",
+    "type": "MINION"
+  },
+  "97535": {
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 97536,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 97535,
+    "elite": true,
+    "health": 2,
+    "id": "BG25_032",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Peggy Sturdybone",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever a card is added to\nyour hand, give another\nfriendly Pirate +1/+1.",
+    "type": "MINION",
+    "associatedTribes": [
+      "PIRATE"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "97536": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 97535,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 97536,
+    "elite": true,
+    "health": 4,
+    "id": "BG25_032_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Peggy Sturdybone",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]Whenever a card is added to\nyour hand, give another\nfriendly Pirate +2/+2.",
+    "type": "MINION"
+  },
+  "101345": {
+    "armor": 12,
+    "artist": "Edgar Hidalgo",
+    "battlegroundsBuddyDbfId": 101349,
+    "cardClass": "NEUTRAL",
+    "dbfId": 101345,
+    "flavor": "I Am Murloc... but they're not in this lobby.",
+    "health": 30,
+    "heroPowerDbfId": 101346,
+    "id": "BG25_HERO_105",
+    "name": "E.T.C., Band Manager",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsHero": true
+  },
+  "101442": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 101443,
+    "cost": 0,
+    "dbfId": 101442,
+    "elite": true,
+    "health": 2,
+    "id": "BG25_HERO_100_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Festergut",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "<b>Deathrattle:</b> Summon and get a random Undead Creation.",
+    "type": "MINION",
+    "heroDbfId": "97813",
+    "cardClass": "DEATHKNIGHT",
+    "associatedTribes": [
+      "UNDEAD"
+    ]
+  },
+  "101443": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 101442,
+    "cost": 0,
+    "dbfId": 101443,
+    "elite": true,
+    "health": 4,
+    "id": "BG25_HERO_100_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Festergut",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Deathrattle:</b> Summon\nand get 2 random\nUndead Creations.",
+    "type": "MINION",
+    "cardClass": "DEATHKNIGHT"
+  },
+  "103692": {
+    "artist": "Konstantin Porubov",
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 103693,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 103692,
+    "health": 4,
+    "id": "BG27_013",
+    "mechanics": [
+      "BACON_RALLY"
+    ],
+    "name": "Transmuted Bramblewitch",
+    "race": "ELEMENTAL",
+    "races": [
+      "ELEMENTAL",
+      "QUILBOAR"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Rally:</b> Set the target's stats\nto 3/3. <i>(Once per combat.)</i>",
+    "type": "MINION",
+    "associatedTribes": [
+      "ELEMENTAL",
+      "QUILBOAR"
+    ],
+    "classes": [
+      "DRUID",
+      "MAGE"
+    ]
+  },
+  "104628": {
+    "cardClass": "NEUTRAL",
+    "collectionText": "[x]<b><b>Passive</b>.</b> At the start of the\ngame, <b>Discover</b> a Tier 7\nminion to get after you\n  spend 55 Gold. <i>(Done!)</i>",
+    "cost": 0,
+    "dbfId": 104628,
+    "hideCost": true,
+    "id": "BG27_HERO_801p2",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Choose Your Champion",
+    "set": "BATTLEGROUNDS",
+    "text": "[x]<b><b>Passive</b>.</b> At the start of the\ngame, <b>Discover</b> a Tier 7\nminion to get after you\n  spend 55 Gold. <i>(55 left!)</i>",
+    "type": "HERO_POWER",
+    "heroDbfId": "103477",
+    "referencedTags": [
+      "DISCOVER"
+    ]
+  },
+  "106501": {
+    "attack": 12,
+    "battlegroundsPremiumDbfId": 106503,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 106501,
+    "elite": true,
+    "health": 3,
+    "id": "BG27_081",
+    "mechanics": [
+      "STEALTH"
+    ],
+    "name": "Cultist S'Thara",
+    "referencedTags": [
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]<b><b>Stealth</b>.</b> <b>Deathrattle:</b>\nSummon your first Demon\nthat died this combat\n with its maximum stats.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DEMON"
+    ],
+    "battlegroundsAssociatedRaces": [
+      "DEMON"
+    ]
+  },
+  "109232": {
+    "artist": "Anzka Nguyen",
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 109232,
+    "id": "BG28_169",
+    "name": "Azerite Empowerment",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 6,
+    "text": "Give your minions +2/+2 twice.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isBattlegroundsPoolSpell": true
+  },
+  "113629": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 113630,
+    "cardClass": "HUNTER",
+    "collectionText": "[x]At the end of every 2\nturns, get a plain copy of the\nleft-most card in your hand.\n<i>(End of this turn!)</i>",
+    "cost": 0,
+    "dbfId": 113629,
+    "elite": true,
+    "health": 6,
+    "id": "BG26_HERO_104_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Akali, Rock Rhino",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]At the end of every 2\n turns, get a plain copy of the\nleft-most card in your hand.\n<i>(2 turns left!)</i>",
+    "type": "MINION",
+    "heroDbfId": 99033,
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "artist": "Alex Horley Orlandelli"
+  },
+  "113630": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 113629,
+    "cardClass": "HUNTER",
+    "cost": 0,
+    "dbfId": 113630,
+    "elite": true,
+    "health": 12,
+    "id": "BG26_HERO_104_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Akali, Rock Rhino",
+    "race": "BEAST",
+    "races": [
+      "BEAST"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "At the end of every turn, get a plain copy of the left-most card in your hand.",
+    "type": "MINION"
+  },
+  "114379": {
+    "artist": "Alex Horley Orlandelli",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 114380,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 114379,
+    "health": 10,
+    "id": "BG30_129",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Catacomb Crasher",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you would summon\na minion that doesn't fit in your\nwarband, give your minions\n+2/+1 permanently.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "isBattlegroundsPoolMinion": true
+  },
+  "114380": {
+    "artist": "Vlad Botos",
+    "attack": 12,
+    "battlegroundsNormalDbfId": 114379,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 114380,
+    "health": 20,
+    "id": "BG30_129_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Catacomb Crasher",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]Whenever you would summon\na minion that doesn't fit in your\nwarband, give your minions\n+4/+2 permanently.",
+    "type": "MINION"
+  },
+  "116920": {
+    "armor": 17,
+    "artist": "James Ryman",
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 116920,
+    "health": 30,
+    "heroPowerDbfId": 116921,
+    "id": "BG32_HERO_001",
+    "name": "Forest Lord Cenarius",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "battlegroundsBuddyDbfId": 122335,
+    "battlegroundsAssociatedRaces": [
+      "BEAST"
+    ]
+  },
+  "118509": {
+    "armor": 14,
+    "battlegroundsHero": true,
+    "cardClass": "NEUTRAL",
+    "dbfId": 118509,
+    "health": 30,
+    "heroPowerDbfId": 118681,
+    "id": "BG31_HERO_801",
+    "name": "Jim Raynor",
+    "rarity": "FREE",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "artist": "Alex Horley Orlandelli",
+    "battlegroundsBuddyDbfId": 122369,
+    "battlegroundsAssociatedRaces": [
+      "MECHANICAL"
+    ]
+  },
+  "119758": {
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 119759,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 119758,
+    "health": 12,
+    "id": "BG31_HERO_802pt",
+    "mechanics": [
+      "BACON_RALLY",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Colossus",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Rally:</b> Deal 2 damage\nto the target's neighbors.\n<i>(Upgrades when you\nspend Gold!)</i>",
+    "type": "MINION"
+  },
+  "119760": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 119761,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 119760,
+    "health": 12,
+    "id": "BG31_HERO_802pt1",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Carrier",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Avenge (4):</b> Summon a\n5/5 Interceptor.\nThen improve this\npermanently.",
+    "type": "MINION",
+    "relatedCards": [
+      119762
+    ]
+  },
+  "119761": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 119760,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 119761,
+    "health": 24,
+    "id": "BG31_HERO_802pt1_G",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Carrier",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Avenge (4):</b> Summon a\n10/10 Interceptor.\nThen improve this\npermanently.",
+    "type": "MINION"
+  },
+  "120106": {
+    "artist": "Alex Horley Orlandelli",
+    "attack": 3,
+    "battlegroundsPremiumDbfId": 120107,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 120106,
+    "elite": true,
+    "health": 9,
+    "id": "BG32_325",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Noisul of the Many Faces",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever you summon an\nUndead, give all your\nUndead +3/+2\npermanently.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ]
+  },
+  "120107": {
+    "attack": 6,
+    "battlegroundsNormalDbfId": 120106,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 120107,
+    "elite": true,
+    "health": 18,
+    "id": "BG32_325_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Noisul of the Many Faces",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]Whenever you summon an\nUndead, give all your\nUndead +6/+4\npermanently.",
+    "type": "MINION"
+  },
+  "120301": {
+    "attack": 9,
+    "battlegroundsPremiumDbfId": 120302,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 120301,
+    "health": 6,
+    "id": "BG32_822",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Fire-forged Evoker",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]<b>Start of Combat:</b> Give your\n Dragons +1/+1.\nAfter you cast a Tavern\nspell, improve this.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ]
+  },
+  "120302": {
+    "attack": 18,
+    "battlegroundsNormalDbfId": 120301,
+    "cardClass": "WARRIOR",
+    "cost": 0,
+    "dbfId": 120302,
+    "health": 12,
+    "id": "BG32_822_G",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Fire-forged Evoker",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]<b>Start of Combat:</b> Give your\n Dragons +2/+2.\nAfter you cast a Tavern\nspell, improve this.",
+    "type": "MINION"
+  },
+  "120362": {
+    "artist": "BOSi Studio",
+    "cardClass": "NEUTRAL",
+    "cost": 7,
+    "dbfId": 120362,
+    "id": "BG31_HERO_811p",
+    "name": "Spawning Pool",
+    "set": "BATTLEGROUNDS",
+    "text": "[x]Unlock Tier 2 Zerg.\nCosts (1) less each turn.\n<b>Passive:</b> Start the game\nwith a 2/2 Larva.",
+    "type": "HERO_POWER"
+  },
+  "120363": {
+    "cardClass": "NEUTRAL",
+    "cost": 9,
+    "dbfId": 120363,
+    "id": "BG31_HERO_811p2",
+    "name": "Evolution Chamber",
+    "set": "BATTLEGROUNDS",
+    "text": "[x]Unlock Tier 3 Zerg.\nCosts (1) less each turn.\n<b>Passive:</b> Your Zerg can\nmorph into Tier 2 Zerg.",
+    "type": "HERO_POWER"
+  },
+  "120375": {
+    "artist": "Juan Calle",
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 120377,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 120375,
+    "health": 2,
+    "id": "BG31_HERO_811t6",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Mutalisk",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]After a friendly minion\nkills an enemy, gain\n+3 Attack permanently.\n<i>(Morphs each turn!)</i>",
+    "type": "MINION",
+    "collectionText": "[x]After a friendly minion\nkills an enemy, gain\n+3 Attack permanently."
+  },
+  "120377": {
+    "artist": "Juan Calle",
+    "attack": 4,
+    "battlegroundsNormalDbfId": 120375,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 120377,
+    "health": 4,
+    "id": "BG31_HERO_811t6_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Mutalisk",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 2,
+    "text": "[x]After a friendly minion\nkills an enemy, gain\n+6 Attack permanently.\n<i>(Morphs each turn!)</i>",
+    "type": "MINION",
+    "collectionText": "[x]After a friendly minion\nkills an enemy, gain\n+6 Attack permanently."
+  },
+  "120905": {
+    "artist": "Caroline Gariba",
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 120906,
+    "cardClass": "DEMONHUNTER",
+    "cost": 0,
+    "dbfId": 120905,
+    "health": 9,
+    "id": "BG32_837",
+    "isBattlegroundsPoolMinion": true,
+    "name": "Fauna Whisperer",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\ncast Natural Blessing on\nadjacent minions.",
+    "type": "MINION",
+    "associatedTribes": [
+      "NAGA"
+    ],
+    "battlegroundsRelatedCard": 104472
+  },
+  "120906": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 120905,
+    "cardClass": "DEMONHUNTER",
+    "cost": 0,
+    "dbfId": 120906,
+    "health": 18,
+    "id": "BG32_837_G",
+    "name": "Fauna Whisperer",
+    "race": "NAGA",
+    "races": [
+      "NAGA"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]At the end of your turn,\ncast Natural Blessing on\n  adjacent minions twice.",
+    "type": "MINION"
+  },
+  "122104": {
+    "artist": "Laura Galiano",
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 122105,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 122104,
+    "health": 1,
+    "id": "BG33_300",
+    "mechanics": [
+      "START_OF_COMBAT",
+      "TRIGGER_VISUAL"
+    ],
+    "name": "All-Seeing Elder",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "[x]<b>Start of Combat:</b> Gain the\nAttack of your left-most\n  minion and the Health of\n    your right-most minion.",
+    "type": "MINION",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "122116": {
+    "artist": "Alex Horley Orlandelli",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 122117,
+    "cardClass": "WARLOCK",
+    "cost": 0,
+    "dbfId": 122116,
+    "health": 6,
+    "id": "BG33_154",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lord of the Ruins",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "After a friendly Demon deals damage, give friendly minions other than it +2/+1.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DEMON"
+    ]
+  },
+  "122117": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 122116,
+    "cardClass": "WARLOCK",
+    "cost": 0,
+    "dbfId": 122117,
+    "health": 12,
+    "id": "BG33_154_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Lord of the Ruins",
+    "race": "DEMON",
+    "races": [
+      "DEMON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 6,
+    "text": "After a friendly Demon deals damage, give friendly minions other than it +4/+2.",
+    "type": "MINION"
+  },
+  "122175": {
+    "artist": "Caroline Gariba",
+    "attack": 5,
+    "battlegroundsPremiumDbfId": 122176,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 122175,
+    "health": 5,
+    "id": "BG33_820",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TAUNT"
+    ],
+    "name": "Lost City Looter",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Taunt</b>\nAt the end of your turn,\nget a random <b>Bounty</b>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "PIRATE"
+    ]
+  },
+  "122176": {
+    "attack": 10,
+    "battlegroundsNormalDbfId": 122175,
+    "cardClass": "ROGUE",
+    "cost": 0,
+    "dbfId": 122176,
+    "health": 10,
+    "id": "BG33_820_G",
+    "mechanics": [
+      "TAUNT"
+    ],
+    "name": "Lost City Looter",
+    "race": "PIRATE",
+    "races": [
+      "PIRATE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Taunt</b>\n At the end of your turn,\n   get 2 random <b>Bounties</b>.",
+    "type": "MINION"
+  },
+  "122283": {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 122284,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 122283,
+    "health": 1,
+    "id": "BG33_894",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "BATTLECRY",
+      "DEATHRATTLE"
+    ],
+    "name": "Coldlight Diver",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry and Deathrattle:</b> Get a random Tier 1 Tavern spell.",
+    "type": "MINION",
+    "associatedTribes": [
+      "MURLOC"
+    ]
+  },
+  "122284": {
+    "attack": 2,
+    "battlegroundsNormalDbfId": 122283,
+    "cardClass": "SHAMAN",
+    "cost": 0,
+    "dbfId": 122284,
+    "health": 2,
+    "id": "BG33_894_G",
+    "mechanics": [
+      "BATTLECRY",
+      "DEATHRATTLE"
+    ],
+    "name": "Coldlight Diver",
+    "race": "MURLOC",
+    "races": [
+      "MURLOC"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "<b>Battlecry and Deathrattle:</b> Get two random Tier 1 Tavern spells.",
+    "type": "MINION"
+  },
+  "122369": {
+    "artist": "Alex Horley Orlandelli",
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 122370,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 122369,
+    "elite": true,
+    "health": 6,
+    "id": "BG31_HERO_801_Buddy",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Tychus Findlay",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After you cast two Tavern\nspells, get a random\nBattlecruiser Upgrade.\n<i>(2 left!)</i>",
+    "type": "MINION"
+  },
+  "122370": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 122369,
+    "cardClass": "NEUTRAL",
+    "cost": 0,
+    "dbfId": 122370,
+    "elite": true,
+    "health": 12,
+    "id": "BG31_HERO_801_Buddy_G",
+    "isBattlegroundsBuddy": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Tychus Findlay",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "[x]After you cast two Tavern\nspells, get 2 random\nBattlecruiser Upgrades.\n<i>(2 left!)</i>",
+    "type": "MINION"
+  },
+  "122479": {
+    "artist": "Grace Liu",
+    "attack": 6,
+    "battlegroundsPremiumDbfId": 122480,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 122479,
+    "health": 3,
+    "id": "BG33_111",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Carapace Raiser",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Deathrattle</b>: Get a\nHaunted Carapace.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "battlegroundsRelatedCard": 122489
+  },
+  "122480": {
+    "attack": 12,
+    "battlegroundsNormalDbfId": 122479,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 122480,
+    "health": 6,
+    "id": "BG33_111_G",
+    "mechanics": [
+      "DEATHRATTLE"
+    ],
+    "name": "Carapace Raiser",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 4,
+    "text": "[x]<b>Deathrattle</b>: Get 2\nHaunted Carapaces.",
+    "type": "MINION"
+  },
+  "122487": {
+    "attack": 2,
+    "battlegroundsPremiumDbfId": 122488,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 122487,
+    "elite": true,
+    "health": 8,
+    "id": "BG33_116",
+    "isBattlegroundsPoolMinion": true,
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Oranomonos, the Wilted",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After a friendly minion is\n<b>Reborn</b>, your Undead have\n+2 Attack this game\n<i>(wherever they are)</i>.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ]
+  },
+  "122488": {
+    "attack": 4,
+    "battlegroundsNormalDbfId": 122487,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 122488,
+    "elite": true,
+    "health": 16,
+    "id": "BG33_116_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Oranomonos, the Wilted",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]After a friendly minion is\n<b>Reborn</b>, your Undead have\n+4 Attack this game\n<i>(wherever they are)</i>.",
+    "type": "MINION"
+  }
+}

@@ -50,7 +50,6 @@ function getLastPatchInPatchObj(patches){
 function saveNewPatches(oldPatches, newPatches){
     let updatedPatches = {...oldPatches, ...newPatches};
     saveJsonToFile("../server/patches.json", updatedPatches);
-    console.log(`in saveNewPatches: ${Object.keys(updatedPatches).length}`);
     return updatedPatches;
 }
 
@@ -298,8 +297,6 @@ async function updatePatchJson(patchesObj, title) {
     if (patchData && patchData.build) {
         newPatch[patchData.build] = patchData;
     }
-
-    console.log(`in updatePatchJson: ${Object.keys(patchesObj).length}`);
 
     return saveNewPatches(patchesObj, newPatch);
 

@@ -1,0 +1,60 @@
+{
+  "119760": {
+    "attack": 4,
+    "battlegroundsPremiumDbfId": 119761,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 119760,
+    "health": 12,
+    "id": "BG31_HERO_802pt1",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Carrier",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Avenge (4):</b> Summon a\n7/7 Interceptor.\nThen improve this\npermanently.",
+    "type": "MINION",
+    "relatedCards": [
+      119762
+    ]
+  },
+  "119761": {
+    "attack": 8,
+    "battlegroundsNormalDbfId": 119760,
+    "cardClass": "PALADIN",
+    "cost": 0,
+    "dbfId": 119761,
+    "health": 24,
+    "id": "BG31_HERO_802pt1_G",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Carrier",
+    "race": "MECHANICAL",
+    "races": [
+      "MECHANICAL"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "[x]<b>Avenge (4):</b> Summon a\n14/14 Interceptor.\nThen improve this\npermanently.",
+    "type": "MINION"
+  },
+  "128092": {
+    "artist": "TOPDOG Entertainment",
+    "battlegroundsSkinParentId": 81569,
+    "cardClass": "NEUTRAL",
+    "dbfId": 128092,
+    "health": 30,
+    "heroPowerDbfId": 81570,
+    "id": "BG22_HERO_201_SKIN_F",
+    "name": "Zin-Azshari Faelin",
+    "rarity": "EPIC",
+    "set": "BATTLEGROUNDS",
+    "type": "HERO"
+  }
+}
