@@ -5,12 +5,12 @@
     {
       "action": "shell",
       "resource": "git *",
-      "effect": "ask"
+      "effect": "allow"
     },
     {
       "action": "shell",
-      "resource": "git status",
-      "effect": "allow"
+      "resource": "git push",
+      "effect": "deny"
     },
     {
       "action": "external_directory",

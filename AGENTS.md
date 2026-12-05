@@ -1,1 +1,2 @@
-- Always leave changes unstaged for my review.
+- Only work in git branches starting with "ai/"
+- Add [AI] at the start of every commit
