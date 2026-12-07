@@ -3170,6 +3170,30 @@
     "undeadCreationPool": 1,
     "battlegroundsRelatedCard": 95261
   },
+  "95271": {
+    "attack": 1,
+    "battlegroundsPremiumDbfId": 95272,
+    "cardClass": "DEATHKNIGHT",
+    "cost": 0,
+    "dbfId": 95271,
+    "health": 4,
+    "id": "BG25_013",
+    "name": "Rot Hide Gnoll",
+    "race": "UNDEAD",
+    "races": [
+      "UNDEAD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "Has +1 Attack for each friendly minion that died this combat.",
+    "type": "MINION",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "mechanics": [
+      "AURA"
+    ]
+  },
   "95280": {
     "attack": 2,
     "battlegroundsPremiumDbfId": 95281,
@@ -6254,6 +6278,21 @@
       "NAGA"
     ]
   },
+  "112884": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 112884,
+    "id": "BG30_800",
+    "name": "Cry Foul",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "Get a plain copy of a random minion from your last opponent's warband.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "spellSchool": "TAVERN"
+  },
   "113126": {
     "artist": "Tanamaes Leejierasaes",
     "attack": 6,
@@ -8059,6 +8098,21 @@
       "BACON_SPELLCRAFT_ID"
     ]
   },
+  "120608": {
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 120608,
+    "id": "BG32_811",
+    "name": "High Tea Service",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 5,
+    "text": "<b>Refresh</b> the Tavern with Tier 5 cards.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "120634": {
     "artist": "Topdog Entertainment",
     "attack": 7,
@@ -9191,6 +9245,26 @@
     ],
     "battlegroundsRelatedCard": 122448
   },
+  "122448": {
+    "cardClass": "NEUTRAL",
+    "collectionText": "[x]Give a Dragon +{0}/+{1}\nand <b>Windfury</b>.",
+    "cost": 2,
+    "dbfId": 122448,
+    "id": "BG33_248",
+    "name": "Nimble Wingbeat",
+    "referencedTags": [
+      "WINDFURY"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 3,
+    "text": "Give a Dragon +8 Health and <b>Windfury</b>.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "targetingArrowText": "Give +{0}/+{1} and <b>Windfury</b>."
+  },
   "122479": {
     "artist": "Grace Liu",
     "attack": 6,
@@ -10109,6 +10183,22 @@
     "type": "MINION",
     "mechanics": [
       "BACON_RALLY"
+    ]
+  },
+  "123643": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 123643,
+    "id": "BG33_898",
+    "name": "Murky's Fish",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "targetingArrowText": "Give a Murloc +{0}/+{1}. Repeat for each Murloc you control.",
+    "techLevel": 4,
+    "text": "Give a Murloc +1/+1. Repeat for each Murloc you control.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
     ]
   },
   "123644": {

@@ -613,6 +613,22 @@
     "text": "[x]At the end of your turn,\ngive your other Naga +2/+2.\n<i>(Improved by each different\n     spell you've cast this turn!)</i>   ",
     "type": "MINION"
   },
+  "107943": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 107943,
+    "id": "BGDUO_124",
+    "name": "Recruitment Program",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 2,
+    "text": "[x]Get a random minion of\nyour teammate's most\ncommon type, then <b>Pass</b> it.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "isDuoCard": true
+  },
   "110666": {
     "attack": 3,
     "battlegroundsPremiumDbfId": 110667,
@@ -661,6 +677,30 @@
     "techLevel": 6,
     "text": "After you summon a minion in combat, give your minions +8 Attack.",
     "type": "MINION"
+  },
+  "110679": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 110679,
+    "id": "BG28_641",
+    "name": "Toxic Tumbleweed",
+    "referencedTags": [
+      "VENOMOUS"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "<b>Start of Combat:</b> Summon a 1/1 Tumbling Assassin with <b>Venomous</b>.\nIt attacks immediately.",
+    "type": "BATTLEGROUND_SPELL",
+    "relatedCards": [
+      110680
+    ],
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "mechanics": [
+      "START_OF_COMBAT"
+    ]
   },
   "112882": {
     "attack": 5,

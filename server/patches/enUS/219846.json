@@ -3019,6 +3019,22 @@
     ],
     "isBattlegroundsPoolSpell": true
   },
+  "105269": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 105269,
+    "id": "BG28_885",
+    "name": "Lantern Light",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "targetingArrowText": "Give a minion stats equal to your Tier.",
+    "techLevel": 2,
+    "text": "Give a minion stats equal to your Tier.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "105271": {
     "artist": "Inès (Ourka) Rotzinger",
     "cardClass": "NEUTRAL",
@@ -6085,6 +6101,25 @@
     "techLevel": 5,
     "text": "When you sell this, <b>Refresh</b> the Tavern with Pirates, then steal one.",
     "type": "MINION",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "116596": {
+    "artist": "Kleston Marques",
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 116596,
+    "id": "BG31_893",
+    "mechanics": [
+      "CHOOSE_ONE"
+    ],
+    "name": "Gem Day",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 3,
+    "text": "<b>Choose One - </b>Your <b>Blood Gems</b> give an extra +1 Attack this game;\nor +1 Health.",
+    "type": "BATTLEGROUND_SPELL",
     "associatedTribes": [
       "GENERAL"
     ]

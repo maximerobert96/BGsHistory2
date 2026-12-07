@@ -6103,6 +6103,22 @@
       "MURLOC"
     ]
   },
+  "115900": {
+    "artist": "Charlene Le Scanff",
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 115900,
+    "id": "BG31_891",
+    "name": "Marauder's Contract",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "Steal a random Pirate from the Tavern.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "116035": {
     "artist": "Anna Perci",
     "attack": 6,
@@ -6476,6 +6492,28 @@
       "BEAST"
     ]
   },
+  "117592": {
+    "artist": "Tanamaes Leejierasaes",
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 117592,
+    "id": "BG31_884",
+    "mechanics": [
+      "CHOOSE_ONE"
+    ],
+    "name": "The Road Less Traveled",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 6,
+    "text": "[x]<b>Choose One - </b>Get a\nrandom Tier 6 minion; or\nGet two random Tier 5\nminions.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "relatedCards": [
+      117593
+    ]
+  },
   "117667": {
     "artist": "Marta Vives Poch",
     "attack": 3,
@@ -6498,6 +6536,23 @@
       "ELEMENTAL"
     ],
     "isBattlegroundsPoolMinion": true
+  },
+  "117670": {
+    "artist": "Marta Vives Poch",
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 117670,
+    "id": "BG31_819",
+    "isBattlegroundsPoolSpell": true,
+    "name": "Temperature Shift",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "Get a Fire Baller and a Snow Baller.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
   },
   "117854": {
     "cardClass": "NEUTRAL",

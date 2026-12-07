@@ -1436,6 +1436,21 @@
     ],
     "isBattlegroundsPoolMinion": true
   },
+  "119603": {
+    "cardClass": "NEUTRAL",
+    "cost": 7,
+    "dbfId": 119603,
+    "id": "BG31_895",
+    "name": "Blade of Ambition",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 7,
+    "text": "Choose a friendly minion. Set its Attack and Health to match the highest in your warband.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "119762": {
     "attack": 5,
     "battlegroundsPremiumDbfId": 119763,
@@ -2170,6 +2185,24 @@
       "BACON_RALLY"
     ]
   },
+  "123553": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 123553,
+    "id": "BG33_819",
+    "mechanics": [
+      "AVENGE"
+    ],
+    "name": "Raptor's Revenge",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "[x]<b>Avenge (4):</b> Get a\nrandom Beast.\nLasts 1 turn.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "123594": {
     "attack": 12,
     "battlegroundsNormalDbfId": 123593,
@@ -2623,6 +2656,29 @@
     "techLevel": 5,
     "text": "Whenever a card is added to your hand, give your Pirates +1/+1 twice.",
     "type": "MINION"
+  },
+  "127642": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 127642,
+    "id": "BG34_991",
+    "mechanics": [
+      "START_OF_COMBAT"
+    ],
+    "name": "Hand of Deios",
+    "referencedTags": [
+      "BATTLECRY",
+      "BACON_RALLY",
+      "DEATHRATTLE"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 6,
+    "text": "<b>Start of Combat:</b> Trigger a random friendly <b>Battlecry</b>, <b>Deathrattle</b>, and <b>Rally</b>.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
   },
   "127697": {
     "cardClass": "NEUTRAL",

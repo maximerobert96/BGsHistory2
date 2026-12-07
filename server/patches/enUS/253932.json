@@ -1924,6 +1924,23 @@
       "PIRATE"
     ]
   },
+  "120940": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 120940,
+    "id": "BG32_337",
+    "isBattlegroundsPoolSpell": true,
+    "name": "Seafood Stew",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "targetingArrowText": "Give +{0}/+{1} for each <b>Bonus Keyword</b> in your warband.",
+    "techLevel": 3,
+    "text": "Give a minion +1/+1. Repeat for each different <b>Bonus Keyword</b> in your warband.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "120942": {
     "cardClass": "NEUTRAL",
     "cost": 1,
@@ -2192,6 +2209,21 @@
     ],
     "referencedTags": [
       "BACON_BLOOD_GEM_TOOLTIP"
+    ]
+  },
+  "122862": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 122862,
+    "id": "BG33_899",
+    "name": "Mounting Avalanche",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 3,
+    "text": "[x]Sell a friendly minion.\n Give its stats to your\nleft-most Elemental.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
     ]
   },
   "123595": {
@@ -4849,7 +4881,8 @@
     "rarity": "FREE",
     "set": "BATTLEGROUNDS",
     "type": "HERO",
-    "battlegroundsHero": true
+    "battlegroundsHero": true,
+    "associatedTribes": "ABERRATION"
   },
   "134504": {
     "armor": 8,
@@ -4863,7 +4896,8 @@
     "rarity": "FREE",
     "set": "BATTLEGROUNDS",
     "type": "HERO",
-    "battlegroundsHero": true
+    "battlegroundsHero": true,
+    "associatedTribes": "ABERRATION"
   },
   "134633": {
     "attack": 2,
@@ -4973,7 +5007,8 @@
     "text": "[x]After you discard a card,\n<b>Pass</b> a plain copy of it.\n<i>(Once per turn.)</i>",
     "type": "MINION",
     "isDuoCard": true,
-    "isBattlegroundsPoolMinion": true
+    "isBattlegroundsPoolMinion": true,
+    "associatedTribes": "ABERRATION"
   },
   "134694": {
     "attack": 10,
@@ -5026,7 +5061,32 @@
     "text": "<b>Battlecry, Deathrattle, and Rally:</b> Give your team's <b>Deities</b> +4/+4.",
     "type": "MINION",
     "isDuoCard": true,
-    "isBattlegroundsPoolMinion": true
+    "isBattlegroundsPoolMinion": true,
+    "associatedTribes": "ABERRATION"
+  },
+  "134696": {
+    "attack": 16,
+    "battlegroundsNormalDbfId": 134695,
+    "cardClass": "PRIEST",
+    "cost": 0,
+    "dbfId": 134696,
+    "health": 16,
+    "id": "BGDUO_701_G",
+    "mechanics": [
+      "BATTLECRY",
+      "BACON_RALLY",
+      "DEATHRATTLE"
+    ],
+    "name": "C'Thrax Wrecker",
+    "race": "ABERRATION",
+    "races": [
+      "ABERRATION"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 5,
+    "text": "<b>Battlecry, Deathrattle, and Rally:</b> Give your team's <b>Deities</b> +8/+8.",
+    "type": "MINION",
+    "isDuoCard": true
   },
   "134704": {
     "attack": 2,

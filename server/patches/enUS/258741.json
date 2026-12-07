@@ -1546,6 +1546,51 @@
       "END_OF_TURN"
     ]
   },
+  "105523": {
+    "attack": 0,
+    "battlegroundsPremiumDbfId": 105529,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 105523,
+    "health": 3,
+    "id": "BG28_590",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Emerald Proto-Whelp",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "At the end of your turn, gain +1/+1.",
+    "type": "MINION",
+    "associatedTribes": [
+      "DRAGON"
+    ]
+  },
+  "105529": {
+    "attack": 0,
+    "battlegroundsNormalDbfId": 105523,
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 105529,
+    "health": 6,
+    "id": "BG28_590_G",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Emerald Proto-Whelp",
+    "race": "DRAGON",
+    "races": [
+      "DRAGON"
+    ],
+    "set": "BATTLEGROUNDS",
+    "techLevel": 1,
+    "text": "At the end of your turn, gain +2/+2.",
+    "type": "MINION"
+  },
   "105852": {
     "attack": 8,
     "battlegroundsPremiumDbfId": 105853,
@@ -1766,7 +1811,6 @@
     "associatedTribes": [
       "BEAST"
     ],
-    "isBattlegroundsPoolSpell": false,
     "battlegroundsAssociatedRaces": [
       "BEAST"
     ],
@@ -1796,6 +1840,24 @@
     "collectionText": "[x]At the end of your turn,\ngive your Dragons\n+{0}/+{1}. Lasts 3 turns.",
     "battlegroundsAssociatedRaces": [
       "DRAGON"
+    ]
+  },
+  "110412": {
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 110412,
+    "id": "BG28_604",
+    "name": "Butchering",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 5,
+    "text": "Destroy a friendly Undead. Your Undead have +8 Attack this game <i>(wherever they are).</i>8Destroy a friendly Undead. Your Undead have +8/+0 this game <i>(wherever they are).</i>",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "UNDEAD"
+    ],
+    "battlegroundsAssociatedRaces": [
+      "UNDEAD"
     ]
   },
   "110664": {
@@ -2526,6 +2588,30 @@
     "text": "[x]<b>Battlecry:</b> Give your other\nminions +6/+4. Repeat for\neach different <b>Bonus Keyword</b>\nin your warband.",
     "type": "MINION"
   },
+  "115910": {
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 115910,
+    "id": "BG31_890",
+    "mechanics": [
+      "CHOOSE_ONE"
+    ],
+    "name": "Boundless Potential",
+    "referencedTags": [
+      "DISCOVER"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "[x]<b><b>Choose One - </b>Discover</b> a\nminion of your Tier; or a\nTavern spell of your Tier.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "relatedCards": [
+      115911
+    ]
+  },
   "116023": {
     "artist": "Kevin Sidharta",
     "attack": 2,
@@ -2762,6 +2848,25 @@
       "BACON_BLOOD_GEM_TOOLTIP"
     ]
   },
+  "116221": {
+    "artist": "Valeria Styajkina",
+    "cardClass": "NEUTRAL",
+    "cost": 3,
+    "dbfId": 116221,
+    "id": "BG31_892",
+    "name": "Fandral's Fortune",
+    "referencedTags": [
+      "DISCOVER"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 6,
+    "text": "<b>Discover</b> a <b>Choose One</b> card. It has both effects combined.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "116240": {
     "attack": 1,
     "battlegroundsPremiumDbfId": 116241,
@@ -2898,6 +3003,28 @@
     "isBattlegroundsDuosExclusive": true,
     "referencedTags": [
       "BACON_PASS_TOOLTIP"
+    ]
+  },
+  "117567": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 117567,
+    "id": "BG31_880",
+    "mechanics": [
+      "CHOOSE_ONE"
+    ],
+    "name": "Alliance Flag",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "targetingArrowText": "Give a minion stats.",
+    "techLevel": 1,
+    "text": "<b>Choose One - </b>Give a minion +4Attack; or\n+4 Health.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "relatedCards": [
+      117568
     ]
   },
   "119255": {
@@ -4349,6 +4476,29 @@
     ],
     "mechanics": [
       "END_OF_TURN_TRIGGER"
+    ]
+  },
+  "126676": {
+    "artist": "Tiffany Chiu",
+    "battlegroundsAssociatedRaces": [
+      "QUILBOAR"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 126676,
+    "id": "BG34_689",
+    "name": "Blood Gem Barrage",
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP",
+      "BACON_BLOOD_GEM_TOOLTIP"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "After the Tavern is\n <b>Refreshed</b> this game, give its minions +2/+2 worth of <b>Blood Gems</b>.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
     ]
   },
   "126756": {
@@ -6411,6 +6561,24 @@
       "BACON_ACTIVATE_TOOLTIP"
     ]
   },
+  "132140": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 132140,
+    "id": "BG36_301t",
+    "mechanics": [
+      "InvisibleDeathrattle"
+    ],
+    "name": "Sludge Corrosion",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "Give your minions +1/+1. If you discard this, cast it twice.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "132156": {
     "artist": "Alex Alexandrov",
     "attack": 2,
@@ -7529,6 +7697,27 @@
       "MURLOC"
     ]
   },
+  "132995": {
+    "battlegroundsAssociatedRaces": [
+      "DRAGON"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 132995,
+    "id": "BG36_246",
+    "name": "Mighty Dragonbreath",
+    "referencedTags": [
+      "DIVINE_SHIELD"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "[x]Give your minions +3/+2.\nRepeat for your Dragons.\nRepeat for your minions\nwith <b>Divine Shield</b>.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "133028": {
     "artist": "Kleston Marques",
     "attack": 5,
@@ -8369,6 +8558,24 @@
     "techLevel": 6,
     "text": "<b>Rally:</b> Gain <b>Divine Shield</b>. <b>Start of Combat:</b> Attack immediately.",
     "type": "MINION"
+  },
+  "134496": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 134496,
+    "id": "BG36_371",
+    "mechanics": [
+      "InvisibleDeathrattle"
+    ],
+    "name": "Energizing Chamber",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 5,
+    "text": "[x]Give your <b>Deity</b> +7/+7.\nIf you discard this,\ncast it twice.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
   },
   "134497": {
     "attack": 7,

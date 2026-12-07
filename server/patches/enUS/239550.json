@@ -5980,6 +5980,24 @@
     ],
     "battlegroundsRelatedCard": 122489
   },
+  "122489": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 122489,
+    "id": "BG33_112",
+    "name": "Haunted Carapace",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 3,
+    "text": "Your minions have +3/+1 until next turn.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "relatedCards": [
+      122748
+    ]
+  },
   "122516": {
     "attack": 4,
     "battlegroundsPremiumDbfId": 122517,
@@ -6344,6 +6362,21 @@
     "techLevel": 5,
     "text": "[x]<b>Battlecry:</b> Get 2 <b>Blood\nGems</b> that also give a\n  Quilboar <b>Divine Shield</b>.",
     "type": "MINION"
+  },
+  "122748": {
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 122748,
+    "hideCost": true,
+    "id": "BG33_112t",
+    "name": "Haunted Carapace",
+    "set": "BATTLEGROUNDS",
+    "techLevel": 3,
+    "text": "Your minions have +0/+0 until next turn.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
   },
   "122780": {
     "attack": 6,
@@ -8583,6 +8616,25 @@
     ],
     "relatedCards": [
       129424
+    ]
+  },
+  "129430": {
+    "artist": "Akkapoj T.",
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 129430,
+    "id": "BG34_270",
+    "name": "Time Snap",
+    "referencedTags": [
+      "DISCOVER"
+    ],
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 7,
+    "text": "<b>Discover</b> a 1-Cost minion from the Major <b>Timewarp</b>.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
     ]
   },
   "129437": {

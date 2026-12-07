@@ -1693,6 +1693,25 @@
       "UNDEAD"
     ]
   },
+  "105665": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 105665,
+    "id": "BG28_519",
+    "name": "Fleeting Vigor",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "targetingArrowText": "Give +7/+7 until next turn.",
+    "techLevel": 3,
+    "text": "<b>Start of Combat:</b> Give your minions +2/+1.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "mechanics": [
+      "START_OF_COMBAT"
+    ]
+  },
   "106487": {
     "attack": 2,
     "battlegroundsPremiumDbfId": 106488,
@@ -2140,6 +2159,28 @@
       "DRAGON"
     ],
     "isBattlegroundsPoolMinion": true
+  },
+  "113902": {
+    "artist": "Tanamaes Leejierasaes",
+    "cardClass": "NEUTRAL",
+    "cost": 4,
+    "dbfId": 113902,
+    "id": "BG30_802",
+    "mechanics": [
+      "TRIGGER_VISUAL"
+    ],
+    "name": "Knockoff Wisdomball",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 6,
+    "text": "Your next 2 <b>Refreshes</b> are helpful! <i>(2 left!)</i>",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ],
+    "referencedTags": [
+      "BACON_REFRESH_TOOLTIP"
+    ]
   },
   "114099": {
     "attack": 4,
@@ -4883,6 +4924,42 @@
       "ELEMENTAL"
     ]
   },
+  "130310": {
+    "battlegroundsAssociatedRaces": [
+      "ELEMENTAL"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 2,
+    "dbfId": 130310,
+    "id": "BG35_910",
+    "name": "Conflagration",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "Give a minion +4/+4. <i>(Improved by each Elemental you played this turn!)</i>",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
+  "130311": {
+    "battlegroundsAssociatedRaces": [
+      "ELEMENTAL"
+    ],
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 130311,
+    "id": "BG35_911",
+    "name": "Arcane Absorption",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "Give a friendly Elemental half the stats of the highest-Health minion in the Tavern.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
+  },
   "130552": {
     "attack": 5,
     "battlegroundsPremiumDbfId": 130553,
@@ -5110,6 +5187,21 @@
     "set": "BATTLEGROUNDS",
     "type": "HERO",
     "isDuoCard": true
+  },
+  "131153": {
+    "cardClass": "NEUTRAL",
+    "cost": 1,
+    "dbfId": 131153,
+    "id": "BG35_952",
+    "name": "Back to Back",
+    "set": "BATTLEGROUNDS",
+    "spellSchool": "TAVERN",
+    "techLevel": 4,
+    "text": "[x]Give a minion +4/+4.\nYour future Back to Backs\ngive an extra +4/+4.",
+    "type": "BATTLEGROUND_SPELL",
+    "associatedTribes": [
+      "GENERAL"
+    ]
   },
   "131606": {
     "attack": 9,
