@@ -12,7 +12,7 @@ The original idea was very hard to sustain alone. The data I have from the game 
 ## AI disclosure
 As of December 2026, an AI agent has been added to the project. Every commit done by AI will have [AI] at the start, and every branch where an AI implements a feature will have ai/ at the start of the branch name. Otherwise everything else is written on my own.
 
-## Features (TODO: add images)
+## Features (TODO: add images to this readme)
 * Access all the cards currently in the game
 * Quick glance of what got changed with the most recent patch
 * Rich filters
@@ -37,7 +37,13 @@ The admin page at `/admin/changes` lets you search cards by name or dbfId and ap
 Staged changes go to the reserved upcoming build `999999999`. Once the real build number is known, use the "Finalize upcoming" action on the admin page to rename it. Public views for the latest real build and the upcoming build are available at `/latest/cards` and `/upcoming/cards` (and their `/patch-changes` variants).
 
 ## Future of the project
-I didn't work much on this project in the last year because of my full-time job requiring more focus, my interest in Hearthstone Battlegrounds fading a bit and also other personal life changes. I still want to continue working on it, maybe with collaborators.
+I didn't work much on this project in the last year because of my full-time job requiring more focus, and recently some better projects have already released doing most of the features I was working on (notably nomi.gg and hsbg.cards). I'll still continue as a passion project and to implement features that others haven't thought about.
 
 ## How to run the project?
-TODO
+in the client directory and in the server directory, do in the command line:
+```shell
+npm run start
+```
+Or npm run dev in the server directory if you want the server to refresh with changes.  
+
+There might be no simple way for a collaborator to download the images at the moment. This is not a feature on my radar for short-term, so feel free to implement something. My images are stored in `client/public/cards/[locale]/[buildNumber]/[imagedbfId].png` and I have images for whenever a card got changed (so like if card A gets changed in patches 11, 13, I'll have cards/en_US/11/A.png and cards/en_US/13/A.png)
