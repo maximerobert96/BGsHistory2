@@ -1295,7 +1295,7 @@
     "text": "[x]Gain 2 Gold.\nIf you discard this,\nincrease your maximum\nGold by 2.",
     "type": "BATTLEGROUND_SPELL",
     "associatedTribes": [
-      "GENERAL"
+      "ABERRATION"
     ]
   },
   "132182": {
@@ -2856,7 +2856,9 @@
     "rarity": "FREE",
     "set": "BATTLEGROUNDS",
     "type": "HERO",
-    "associatedTribes": "ABERRATION"
+    "associatedTribes": [
+      "ABERRATION"
+    ]
   },
   "134503": {
     "cardClass": "NEUTRAL",
@@ -2881,7 +2883,9 @@
     "rarity": "FREE",
     "set": "BATTLEGROUNDS",
     "type": "HERO",
-    "associatedTribes": "ABERRATION"
+    "associatedTribes": [
+      "ABERRATION"
+    ]
   },
   "134505": {
     "cardClass": "NEUTRAL",
@@ -3096,7 +3100,9 @@
     "text": "[x]Whenever you discard a\ncard, <b>Pass</b> a copy of it.\n<i>(2 times per turn.)</i>",
     "type": "MINION",
     "isDuoCard": true,
-    "associatedTribes": "ABERRATION"
+    "associatedTribes": [
+      "ABERRATION"
+    ]
   },
   "134694": {
     "attack": 8,
@@ -3149,7 +3155,9 @@
     "text": "<b>Battlecry, Deathrattle, and Rally:</b> Give your team's <b>Deities</b> +4/+4.",
     "type": "MINION",
     "isDuoCard": true,
-    "associatedTribes": "ABERRATION"
+    "associatedTribes": [
+      "ABERRATION"
+    ]
   },
   "134696": {
     "attack": 16,

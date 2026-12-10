@@ -1938,7 +1938,7 @@
     "text": "Give a minion +1/+1. Repeat for each different <b>Bonus Keyword</b> in your warband.",
     "type": "BATTLEGROUND_SPELL",
     "associatedTribes": [
-      "GENERAL"
+      "MURLOC"
     ]
   },
   "120942": {
@@ -2583,7 +2583,7 @@
     "text": "[x]After the Tavern\nis <b>Refreshed</b> this game,\ngive a random minion\nin it +9/+9.",
     "type": "BATTLEGROUND_SPELL",
     "associatedTribes": [
-      "GENERAL"
+      "ELEMENTAL"
     ]
   },
   "129263": {
@@ -4882,7 +4882,9 @@
     "set": "BATTLEGROUNDS",
     "type": "HERO",
     "battlegroundsHero": true,
-    "associatedTribes": "ABERRATION"
+    "associatedTribes": [
+      "ABERRATION"
+    ]
   },
   "134504": {
     "armor": 8,
@@ -4897,7 +4899,9 @@
     "set": "BATTLEGROUNDS",
     "type": "HERO",
     "battlegroundsHero": true,
-    "associatedTribes": "ABERRATION"
+    "associatedTribes": [
+      "ABERRATION"
+    ]
   },
   "134633": {
     "attack": 2,
@@ -5008,7 +5012,9 @@
     "type": "MINION",
     "isDuoCard": true,
     "isBattlegroundsPoolMinion": true,
-    "associatedTribes": "ABERRATION"
+    "associatedTribes": [
+      "ABERRATION"
+    ]
   },
   "134694": {
     "attack": 10,
@@ -5062,7 +5068,9 @@
     "type": "MINION",
     "isDuoCard": true,
     "isBattlegroundsPoolMinion": true,
-    "associatedTribes": "ABERRATION"
+    "associatedTribes": [
+      "ABERRATION"
+    ]
   },
   "134696": {
     "attack": 16,

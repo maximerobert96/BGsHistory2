@@ -15,7 +15,7 @@ export default function MainPage() {
     const [cards, setCards] = useState([]);
     const params = useParams();
     const [selectedCard, setSelectedCard] = useState(null);
-    const [activeFilters, setActiveFilters] = useState( {tribes: ["GENERAL", "BEAST", "DEMON", "DRAGON", "ELEMENTAL", "MECHANICAL", "MURLOC", "NAGA", "PIRATE", "QUILBOAR", "UNDEAD"], cardFilterFcs: [], sortFc: defaultSortFc, showChanges: false } );
+    const [activeFilters, setActiveFilters] = useState( {tribes: ["GENERAL", "ABERRATION", "BEAST", "DEMON", "DRAGON", "ELEMENTAL", "MECHANICAL", "MURLOC", "NAGA", "PIRATE", "QUILBOAR", "UNDEAD"], cardFilterFcs: [], sortFc: defaultSortFc, showChanges: false } );
 
     let activeCards = getActiveCards(activeFilters, cards);
 
