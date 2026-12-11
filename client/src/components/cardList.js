@@ -162,131 +162,131 @@ function defaultSortFc (cards) {
     });
 }
 
-// export function BuddyPage() {
-//     const [cards, setCards] = useState([]);
-//     const [activeCards, setActiveCards] = useState([]);
-//     const params = useParams();
-//     const [selectedCard, setSelectedCard] = useState(null);
+export function BuddyPage() {
+    const [cards, setCards] = useState([]);
+    const [activeCards, setActiveCards] = useState([]);
+    const params = useParams();
+    const [selectedCard, setSelectedCard] = useState(null);
 
-//     let patchId;
-//     if(params.patchId !== undefined) {
-//         patchId = params.patchId.toString();
-//     }
+    let patchId;
+    if(params.patchId !== undefined) {
+        patchId = params.patchId.toString();
+    }
 
-//     useEffect(() => {
-//         async function getCards(){
-//             let response;
-//             if(params.patchId !== undefined) {
-//                 let patchId = params.patchId.toString();
-//                 response = await fetch(`http://localhost:5000/${patchId}/buddy-pool/`);
-//             }
-//             if(!response.ok){
-//                 const message = `an error has occurred: ${response.statusText}`;
-//                 window.alert(message);
-//                 return;
-//             }
-//             const cards = await response.json();
-//             setActiveCards(cards);
+    useEffect(() => {
+        async function getCards(){
+            let response;
+            if(params.patchId !== undefined) {
+                let patchId = params.patchId.toString();
+                response = await fetch(`http://localhost:5000/${patchId}/buddy-pool/`);
+            }
+            if(!response.ok){
+                const message = `an error has occurred: ${response.statusText}`;
+                window.alert(message);
+                return;
+            }
+            const cards = await response.json();
+            setActiveCards(cards);
 
-//             setCards(c => cards.filter((card) => !card.hasOwnProperty("bannedFromFoaF")));
-
-
-            
-//         }
-        
-//         getCards();
-//         return;
-//     }, [params.patchId]);
-
-//     useEffect(() => {
-//         async function getSelectedId(){
-//             if(params.id !== undefined) {
-//                 setSelectedCard(params.id);
-//             } else {
-//                 setSelectedCard(null);
-//             }
-//         }
-//         getSelectedId();
-
-//     }, [params.id]);
-
-
-//         return (
-//         <>
-//             { selectedCard &&
-//             (<DisplayCardInfo card={selectedCard} />)}
-//             <PatchInfo patchId={patchId}/>
-//             {cards.length && 
-//             (<CardList cards={cards} patchId={patchId} />)}
-           
-//         </>
-//         );
-// }
-
-// export function PutriPage() {
-//     const [cards, setCards] = useState([]);
-//     // const [activeCards, setActiveCards] = useState([]);
-//     // const [pool1, setPool1] = useState([]);
-//     // const [pool2, setPool2] = useState([]);
-//     const params = useParams();
-//     const [selectedCard, setSelectedCard] = useState(null);
-
-//     let patchId;
-//     if(params.patchId !== undefined) {
-//         patchId = params.patchId.toString();
-//     }
-
-//     useEffect(() => {
-//         async function getCards(){
-//             let response;
-//             if(params.patchId !== undefined) {
-//                 let patchId = params.patchId.toString();
-//                 response = await fetch(`http://localhost:5000/${patchId}/putricide-pool/`);
-//             }
-//             if(!response.ok){
-//                 const message = `an error has occurred: ${response.statusText}`;
-//                 window.alert(message);
-//                 return;
-//             }
-//             const cards = await response.json();
-//             // setActiveCards(cards);
-//             setCards(c => cards);
-//             // applyFilter(setCards, withoutDuosFilter);
-//             // applyFilter(setCards, onlyDuosFilter);
-//             // applyFilter(setCards, faelinFilter);
+            setCards(c => cards.filter((card) => !card.hasOwnProperty("bannedFromFoaF")));
 
 
             
-//         }
+        }
         
-//         getCards();
-//         return;
-//     }, [params.patchId]);
+        getCards();
+        return;
+    }, [params.patchId]);
 
-//     useEffect(() => {
-//         async function getSelectedId(){
-//             if(params.id !== undefined) {
-//                 setSelectedCard(params.id);
-//             } else {
-//                 setSelectedCard(null);
-//             }
-//         }
-//         getSelectedId();
+    useEffect(() => {
+        async function getSelectedId(){
+            if(params.id !== undefined) {
+                setSelectedCard(params.id);
+            } else {
+                setSelectedCard(null);
+            }
+        }
+        getSelectedId();
 
-//     }, [params.id]);
+    }, [params.id]);
 
 
-//         return (
-//         <>
-//             { selectedCard &&
-//             (<DisplayCardInfo patchId={patchId} />)}
-//             <PatchInfo patchId={patchId}/>
-//             {cards.length && 
-//             (<CardList cards={cards} patchId={patchId} rule={"putricide"} />)}
+        return (
+        <>
+            { selectedCard &&
+            (<DisplayCardInfo card={selectedCard} />)}
+            <PatchInfo patchId={patchId}/>
+            {cards.length && 
+            (<CardList activeCards={cards} patchId={patchId} />)}
            
-//         </>
-//         );
-// }
+        </>
+        );
+}
+
+export function PutriPage() {
+    const [cards, setCards] = useState([]);
+    // const [activeCards, setActiveCards] = useState([]);
+    // const [pool1, setPool1] = useState([]);
+    // const [pool2, setPool2] = useState([]);
+    const params = useParams();
+    const [selectedCard, setSelectedCard] = useState(null);
+
+    let patchId;
+    if(params.patchId !== undefined) {
+        patchId = params.patchId.toString();
+    }
+
+    useEffect(() => {
+        async function getCards(){
+            let response;
+            if(params.patchId !== undefined) {
+                let patchId = params.patchId.toString();
+                response = await fetch(`http://localhost:5000/${patchId}/putricide-pool/`);
+            }
+            if(!response.ok){
+                const message = `an error has occurred: ${response.statusText}`;
+                window.alert(message);
+                return;
+            }
+            const cards = await response.json();
+            // setActiveCards(cards);
+            setCards(c => cards);
+            // applyFilter(setCards, withoutDuosFilter);
+            // applyFilter(setCards, onlyDuosFilter);
+            // applyFilter(setCards, faelinFilter);
+
+
+            
+        }
+        
+        getCards();
+        return;
+    }, [params.patchId]);
+
+    useEffect(() => {
+        async function getSelectedId(){
+            if(params.id !== undefined) {
+                setSelectedCard(params.id);
+            } else {
+                setSelectedCard(null);
+            }
+        }
+        getSelectedId();
+
+    }, [params.id]);
+
+
+        return (
+        <>
+            { selectedCard &&
+            (<DisplayCardInfo patchId={patchId} />)}
+            <PatchInfo patchId={patchId}/>
+            {cards.length && 
+            (<CardList activeCards={cards} patchId={patchId} rule={"putricide"} />)}
+           
+        </>
+        );
+}
 
 function CardInfoOverlay({ card, patchId, setSelectedCard, activeCards }){
     

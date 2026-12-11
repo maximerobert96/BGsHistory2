@@ -6,7 +6,7 @@ import MainPage, { BuddyPage, PutriPage } from "./components/cardList";
 import DisplayCardInfo from './components/cardInfo';
 import Practice from './components/practice';
 // import PatchChangesArchive from './components/PatchChangesArchive';
-import CardPool from './components/cardPoolPage';
+// import CardPool from './components/cardPoolPage';
 import PatchChanges from './components/PatchChanges';
 import AdminChanges from './components/AdminChanges';
 
@@ -17,11 +17,11 @@ function App() {
         <Route exact path="/" element={<Practice />} />
         <Route path="/admin/changes" element={<AdminChanges />} />
         <Route path="/:patchId/cards/" element={<MainPage  />} />
-        {/* <Route path="/:patchId/putricide-pool/" element={<PutriPage  />} />
-        <Route path="/:patchId/buddy-pool/" element={<BuddyPage  />} /> */}
+        <Route path="/:patchId/putricide-pool/" element={<PutriPage  />} />
+        <Route path="/:patchId/buddy-pool/" element={<BuddyPage  />} />
         {/* <Route path="/:patchId/patch-changes/" element={<PatchChanges />} /> */}
         <Route path="/:patchId/patch-changes/" element={<PatchChanges />} />
-        <Route path="/:patchId/card-pool/:poolId" element={<CardPool />} />
+        {/* <Route path="/:patchId/card-pool/:poolId" element={<CardPool />} /> (I don't think it's useful anymore) */}
       </Routes>
     </div>
   );

@@ -34,7 +34,7 @@ export default function CardPool() {
     }, [params.poolId]);
 
     if(cards.length) {
-        return <CardList cards={cards} patchId={patchId} />
+        return <CardList activeCards={cards} patchId={patchId} />
     } else {
         return <p>Loading</p>;
     }
